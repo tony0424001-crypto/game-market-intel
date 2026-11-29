@@ -44205,34 +44205,49 @@
     "region": "CN",
     "model": "F2P",
     "stage": "announced",
-    "threat": "high",
-    "threatReason": "網易大廠新作，末日廢土射擊題材在中國市場有廣泛受眾，具備高市場潛力。",
+    "threat": "medium",
+    "threatReason": "遊戲研發方向重大調整，原核心團隊離職，項目實質上已重啟，短期內市場威脅降低。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 40,
     "launchEst": "2026",
     "desc": "網易推出的末日廢土題材射擊手遊，採用中式風格，強調武器搭配與箱庭式秘境探索。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】網易大廠新作，末日廢土射擊題材在中國市場有廣泛受眾，具備高市場潛力。",
+    "threatAnalysis": "【威脅類型】中等威脅\n\n《破碎之地》作為網易的廢土射擊項目，近期宣布研發方向重大調整，並對所有付費測試玩家提供全額退款，這表明項目已進入實質性的重啟階段。原核心團隊成員已大量離職，由新團隊接手重做。雖然持有版號，但玩法框架可能完全重構，導致上線時間變得不明確。短期內其市場威脅大幅降低，但作為網易出品，長期潛力仍需觀察。\n\n▶ 建議行動：\n(1). 持續追蹤網易官方關於《破碎之地》新版本的開發進度與測試消息。\n(2). 關注新團隊的組成與其對遊戲方向的具體規劃，評估其潛在市場影響力。\n(3). 暫時將其視為中長期項目，無需投入過多即時資源進行競品分析。",
     "verified": "Agent 發現 (2026-11-27)",
     "category": "active",
     "testType": "待確認",
     "testDateStart": "待確認",
-    "testDateEnd": "待確認",
-    "sourceLinks": [],
-    "launchRegions": [],
+    "testDateEnd": "2026-12-18",
+    "sourceLinks": [
+      {
+        "label": "官網",
+        "url": "https://landofbroken.163.com/"
+      }
+    ],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "status": "announced"
+      }
+    ],
     "history": [
+      {
+        "date": "2026-11",
+        "s": "announced"
+      },
       {
         "date": "2026-11",
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "addedAt": "2026-11-27",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-11-29",
     "autoDiscovered": true,
-    "sourceType": "新聞報導"
+    "sourceType": "新聞報導",
+    "currentEvent": "網易宣布《破碎之地》研發方向重大調整，終止原測試充值返利並開放全額退款，原核心團隊已大量離職，項目實質上已重啟。"
   },
   {
     "id": 823,
@@ -44462,5 +44477,366 @@
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
+  },
+  {
+    "id": 828,
+    "name": "Aether Dawn",
+    "nameEn": "Aether Dawn",
+    "developer": "Jin Universe Studios",
+    "studio": "Jin Universe Studios",
+    "publisher": "Jin Universe Studios",
+    "genre": "動作角色扮演",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "由知名大廠前開發者組成的新工作室，二次元動作RPG，潛力高。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "待確認",
+    "desc": "一款賽博龐克奇幻風格的3D砍殺動作RPG，由前Kuro Games和Hypergryph開發者組成。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】由知名大廠前開發者組成的新工作室，二次元動作RPG，潛力高。",
+    "verified": "Agent 發現 (2026-11-29)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "addedAt": "2026-11-29",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 829,
+    "name": "Burn Nor Blaze",
+    "nameEn": "Burn Nor Blaze",
+    "developer": "Kuro Games",
+    "studio": "Kuro Games",
+    "publisher": "Kuro Games",
+    "genre": "動作角色扮演",
+    "platform": [
+      "PC",
+      "Mobile",
+      "Console"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "由知名開發商Kuro Games開發，動作多人線上RPG，潛力高。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "待確認",
+    "desc": "Kuro Games開發的動作多人線上RPG，設定在機器與魔法時代，計畫全球同步發行。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】由知名開發商Kuro Games開發，動作多人線上RPG，潛力高。",
+    "verified": "Agent 發現 (2026-11-29)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "addedAt": "2026-11-29",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 830,
+    "name": "Ordinary Oddness",
+    "nameEn": "Ordinary Oddness",
+    "developer": "Sowasis Studios",
+    "studio": "Sowasis Studios",
+    "publisher": "Sowasis Studios",
+    "genre": "開放世界角色扮演",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global/CN",
+    "model": "F2P",
+    "stage": "cbt",
+    "threat": "medium",
+    "threatReason": "開放世界動作RPG，玩法機制獨特，已在中國進行測試，具備一定潛力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027",
+    "desc": "一款開放世界動作RPG，核心玩法是42天時間循環機制，受桌面遊戲影響。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】開放世界動作RPG，玩法機制獨特，已在中國進行測試，具備一定潛力。",
+    "verified": "Agent 發現 (2026-11-29)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "cbt"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "addedAt": "2026-11-29",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 831,
+    "name": "貓戰士手遊",
+    "nameEn": "Warrior Cats mobile game",
+    "developer": "Red Games Co.",
+    "studio": "Red Games Co.",
+    "publisher": "Red Games Co.",
+    "genre": "角色扮演",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "知名IP改編，擁有大量粉絲基礎，預期市場關注度高。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027",
+    "desc": "改編自暢銷小說《貓戰士》的官方手機RPG遊戲，預計2027年推出。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】知名IP改編，擁有大量粉絲基礎，預期市場關注度高。",
+    "verified": "Agent 發現 (2026-11-29)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "addedAt": "2026-11-29",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 832,
+    "name": "燼火王冠",
+    "nameEn": "Cinder and Crowns",
+    "developer": "Sky Vanilla Games",
+    "studio": "Sky Vanilla Games",
+    "publisher": "Sky Vanilla Games",
+    "genre": "策略",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "cbt",
+    "threat": "medium",
+    "threatReason": "4X策略手遊，已進入付費刪檔測試，具備一定市場潛力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-Q1",
+    "desc": "一款歷史題材的4X策略手遊，玩家扮演繼承者重建城市，集結歷史英雄。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】4X策略手遊，已進入付費刪檔測試，具備一定市場潛力。",
+    "verified": "Agent 發現 (2026-11-29)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "封測中",
+        "date": "2026-12-01"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "cbt"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "addedAt": "2026-11-29",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 833,
+    "name": "憤怒的小鳥：經典歸來",
+    "nameEn": "Angry Birds: Classic Return",
+    "developer": "Rovio",
+    "studio": "Rovio",
+    "publisher": "Rovio",
+    "genre": "休閒",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "CN",
+    "model": "F2P",
+    "stage": "pre-reg",
+    "threat": "critical",
+    "threatReason": "國民級IP重啟，全球累計下載量超50億次，預期會大規模搶佔市場注意力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-12",
+    "desc": "經典休閒手遊《憤怒的小鳥》重返中國大陸市場，採用3D引擎並加入新玩法。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】國民級IP重啟，全球累計下載量超50億次，預期會大規模搶佔市場注意力。",
+    "verified": "Agent 發現 (2026-11-29)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "status": "預註冊",
+        "date": "2026-12-30"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "pre-reg"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "addedAt": "2026-11-29",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 834,
+    "name": "永恆之軸",
+    "nameEn": "Axis of Eternity",
+    "developer": "Tianshu Studio",
+    "studio": "Tianshu Studio",
+    "publisher": "Tianshu Studio",
+    "genre": "開放世界角色扮演",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "開放世界二次元抽卡RPG，直接對標《原神》類競品，潛力高。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027",
+    "desc": "一款高奇幻開放世界動作二次元抽卡RPG，強調快節奏戰鬥、角色武器元素多樣性。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】開放世界二次元抽卡RPG，直接對標《原神》類競品，潛力高。",
+    "verified": "Agent 發現 (2026-11-29)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "addedAt": "2026-11-29",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 835,
+    "name": "潮玩三國",
+    "nameEn": "",
+    "developer": "北京数位加盛科技有限公司 / 厦门珊瑚潮玩科技有限公司",
+    "studio": "北京数位加盛科技有限公司 / 厦门珊瑚潮玩科技有限公司",
+    "publisher": "北京数位加盛科技有限公司 / 厦门珊瑚潮玩科技有限公司",
+    "genre": "策略/休閒益智",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "CN",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "三國IP改編遊戲在中國市場有廣泛受眾，儘管是休閒玩法。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "待定",
+    "desc": "一款以三國IP為背景的潮流風格策略休閒遊戲。",
+    "tags": [
+      "版號公示"
+    ],
+    "threatAnalysis": "【自動發現・版號公示】三國IP改編遊戲在中國市場有廣泛受眾，儘管是休閒玩法。",
+    "verified": "版號雷達 (2026-11-29)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "addedAt": "2026-11-29",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "版號公示"
   }
 ]

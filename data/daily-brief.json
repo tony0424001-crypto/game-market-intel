@@ -1,7 +1,95 @@
 {
-  "lastUpdated": "2026-11-28T08:19:28.931544+00:00",
-  "fetchCount": 199,
+  "lastUpdated": "2026-11-29T07:48:54.991830+00:00",
+  "fetchCount": 200,
   "items": [
+    {
+      "id": "brief-20261129-f90f85ff",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "永恆之軸（新發現・高威脅）",
+      "detail": "開放世界二次元抽卡RPG，直接對標《原神》類競品，潛力高。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
+    },
+    {
+      "id": "brief-20261129-38deda6e",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "憤怒的小鳥：經典歸來（新發現・高威脅）",
+      "detail": "國民級IP重啟，全球累計下載量超50億次，預期會大規模搶佔市場注意力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
+    },
+    {
+      "id": "brief-20261129-d0c55b1e",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "貓戰士手遊（新發現・高威脅）",
+      "detail": "知名IP改編，擁有大量粉絲基礎，預期市場關注度高。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
+    },
+    {
+      "id": "brief-20261129-494be366",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "Burn Nor Blaze（新發現・高威脅）",
+      "detail": "由知名開發商Kuro Games開發，動作多人線上RPG，潛力高。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
+    },
+    {
+      "id": "brief-20261129-7d99c7ed",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "Aether Dawn（新發現・高威脅）",
+      "detail": "由知名大廠前開發者組成的新工作室，二次元動作RPG，潛力高。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
+    },
+    {
+      "id": "brief-20261129-14240edf",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "異度神劍3 Switch2版",
+      "detail": "Switch 2版展示4K/60fps畫面，新增英雄迦具夜。",
+      "action": "關注Switch 2性能",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-11-29T07:46:12.993003+00:00"
+    },
+    {
+      "id": "brief-20261129-599f8145",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "魔物獵人荒野體驗版",
+      "detail": "Switch 2商店推出體驗版，存檔可繼承至正式版。",
+      "action": "立即下載試玩",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-11-29T07:46:12.993003+00:00"
+    },
+    {
+      "id": "brief-20261129-46344f83",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "絲之歌「悲傷之海」",
+      "detail": "首個大型更新「悲傷之海」12/11免費上線。",
+      "action": "準備迎接新內容",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-11-29T07:46:12.993003+00:00"
+    },
     {
       "id": "brief-20261128-b1f841aa",
       "priority": "urgent",
@@ -133,94 +221,6 @@
       "platform": "mobile",
       "source": "巴哈姆特GNN",
       "fetchedAt": "2026-11-27T08:52:00.018372+00:00"
-    },
-    {
-      "id": "brief-20261127-42aec6b1",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "三國志戰棋版上市",
-      "detail": "12/1全球多地同步上市，揭露營運規劃。",
-      "action": "準備遊戲上市",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-27T08:52:00.018372+00:00"
-    },
-    {
-      "id": "brief-20261126-822fc83d",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "FunPlus 捉寵開放世界（新發現・高威脅）",
-      "detail": "知名出海大廠FunPlus的新作，結合寶可夢式捉寵和開放世界玩法，具備全球市場潛力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-26T08:49:42.365512+00:00"
-    },
-    {
-      "id": "brief-20261126-fae4d7fa",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "天樞（新發現・高威脅）",
-      "detail": "暢遊在二次元領域的開放世界新作，日式幻想風格和動作RPG玩法，具備一定市場潛力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-26T08:49:42.365512+00:00"
-    },
-    {
-      "id": "brief-20261126-4ffd4106",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "星布谷地（新發現・高威脅）",
-      "detail": "米哈遊新作，雖然類型為模擬經營，但作為大廠新IP，且有AI互動等新穎玩法，預期會吸引大量玩家。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-26T08:49:42.365512+00:00"
-    },
-    {
-      "id": "brief-20261126-080cf002",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "LOL電競經理停運",
-      "detail": "英雄聯盟電競經理2027/1/26停運",
-      "action": "留意停運資訊",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-26T08:40:57.208815+00:00"
-    },
-    {
-      "id": "brief-20261126-2269e3fe",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "數碼寶貝卡牌手遊",
-      "detail": "手機版《Digimon Alysion》全球上線",
-      "action": "下載體驗遊戲",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-26T08:40:57.208815+00:00"
-    },
-    {
-      "id": "brief-20261126-4cef21dc",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "三角洲行動聯動",
-      "detail": "聯動潛龍諜影，裸蛇傳說造型登場",
-      "action": "參與聯動活動",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-26T08:40:57.208815+00:00"
-    },
-    {
-      "id": "brief-20261128-9ea63c7b",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "GTA 6熱賣破紀錄",
-      "detail": "《俠盜獵車手 6》創下熱賣紀錄，帶動 PS5 主機銷量。",
-      "action": "關注市場動態",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-28T08:12:04.019297+00:00"
     }
   ]
 }
