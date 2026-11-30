@@ -44262,35 +44262,60 @@
     ],
     "region": "Global",
     "model": "F2P",
-    "stage": "cbt",
-    "threat": "medium",
-    "threatReason": "莉莉絲大廠新作，融合射擊與休閒SLG的創新嘗試，具備一定市場潛力。",
+    "stage": "live-ops",
+    "threat": "high",
+    "threatReason": "遊戲已全球正式上線並進入長期營運階段，由大型發行商Farlight Games（莉莉絲遊戲子公司）持續投入資源更新與舉辦活動，具備顯著的市場競爭力。",
     "prereg": null,
-    "sentiment": 70,
-    "launchEst": "2026-H2",
+    "sentiment": 65,
+    "launchEst": "2026-06-11",
     "desc": "莉莉絲遊戲開發的融合射擊玩法的休閒策略SLG，測試迭代時間長達一年，預計2026年下半年公測。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】莉莉絲大廠新作，融合射擊與休閒SLG的創新嘗試，具備一定市場潛力。",
+    "threatAnalysis": "【威脅類型】高威脅\n\n這是一款由莉莉絲遊戲旗下Farlight Games發行的4X策略射擊手遊，已於2026年6月全球上線。遊戲結合了狙擊射擊與基地建設、軍隊管理等4X策略元素。儘管有部分玩家評論指出其付費壓力較大，但遊戲持續進行內容更新，並推出跨伺服器活動，顯示開發商仍投入大量資源營運。作為大型發行商的產品，其市場競爭力與潛在營收規模不容小覷。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的營收表現與玩家活躍度數據。\n(2). 分析其更新內容與活動策略，特別是跨伺服器戰鬥的設計。\n(3). 關注玩家社群對遊戲付費機制和長期可玩性的反饋。",
     "verified": "Agent 發現 (2026-11-27)",
     "category": "active",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
-    "sourceLinks": [],
-    "launchRegions": [],
+    "sourceLinks": [
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.farlightgames.warline.gp.global"
+      },
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/us/app/warline-sniper-strike/id6742809194"
+      },
+      {
+        "label": "官網",
+        "url": "https://warline.powerfantasygames.com/"
+      }
+    ],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "Live",
+        "date": "2026-06-11",
+        "platform": "Android, iOS"
+      }
+    ],
     "history": [
       {
         "date": "2026-11",
         "s": "cbt"
+      },
+      {
+        "date": "2026-11",
+        "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-30",
     "addedAt": "2026-11-27",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-11-30",
     "autoDiscovered": true,
-    "sourceType": "新聞報導"
+    "sourceType": "新聞報導",
+    "currentEvent": "遊戲已於2026年6月11日全球正式上線，並持續進行內容更新與跨伺服器活動。"
   },
   {
     "id": 824,
@@ -44838,5 +44863,91 @@
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示"
+  },
+  {
+    "id": 836,
+    "name": "俠者風華錄",
+    "nameEn": "Xia Zhe Feng Hua Lu",
+    "developer": "待確認",
+    "studio": "待確認",
+    "publisher": "待確認",
+    "genre": "MMORPG",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "CN",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "雖然被列為2026年必玩MMORPG，但缺乏詳細開發商和玩法資訊，威脅等級暫定中等。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026",
+    "desc": "被列為2026年中國市場必玩MMORPG手遊之一，具體資訊待查。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】雖然被列為2026年必玩MMORPG，但缺乏詳細開發商和玩法資訊，威脅等級暫定中等。",
+    "verified": "Agent 發現 (2026-11-30)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "addedAt": "2026-11-30",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 837,
+    "name": "零度曙光",
+    "nameEn": "Ling Du Shu Guang",
+    "developer": "待確認",
+    "studio": "待確認",
+    "publisher": "待確認",
+    "genre": "MMORPG",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "CN",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "雖然被列為2026年必玩MMORPG，但缺乏詳細開發商和玩法資訊，威脅等級暫定中等。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026",
+    "desc": "被列為2026年中國市場必玩MMORPG手遊之一，具體資訊待查。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】雖然被列為2026年必玩MMORPG，但缺乏詳細開發商和玩法資訊，威脅等級暫定中等。",
+    "verified": "Agent 發現 (2026-11-30)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-11",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-11-30",
+    "addedAt": "2026-11-30",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
   }
 ]
