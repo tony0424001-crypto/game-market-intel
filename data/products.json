@@ -7961,35 +7961,46 @@
     "platform": [
       "Mobile"
     ],
-    "region": "待確認",
+    "region": "CN/Global",
     "model": "F2P",
     "stage": "live-ops",
     "threat": "critical",
     "threatReason": "國民級懷念IP《洛克王國》改編，騰訊大廠出品，已證明為熱門產品，預期會大規模搶佔市場注意力。",
     "prereg": null,
-    "sentiment": 70,
-    "launchEst": "2026-03-26",
+    "sentiment": 80,
+    "launchEst": "2026-03-26 (CN), 2026-Q4 (Global CBT)",
     "desc": "騰訊基於經典IP《洛克王國》開發的新作，被騰訊財報稱為今年新手遊中日活躍用戶和收入最高的熱門產品。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【威脅類型】玩家信任危機\n\n▶ 描述：遊戲在S2賽季更新中未經公告進行內容調整（俗稱「暗改」）並出現大量BUG，導致玩家社群強烈不滿，官方雖已致歉並發放補償，但仍需時間重建玩家信任。此事件可能影響遊戲的長期口碑與玩家留存率。\n\n▶ 建議行動：\n(1). 建立更透明的更新溝通機制，提前公布所有內容調整細節。\n(2). 加強測試流程，確保版本穩定性，減少BUG發生。\n(3). 持續與玩家社群互動，積極回應問題並提供實質性改進。",
+    "threatAnalysis": "【威脅類型】critical\n\n▶ 建議行動：\n(1). 密切監測其全球封閉測試的進度與玩家反饋，評估其全球市場潛力。\n(2). 分析其在中國大陸市場的營收與玩家活躍數據，特別是衰退後的運營調整效果。\n(3). 關注其對玩家反饋的響應速度和內容更新策略，判斷其能否有效解決玩家痛點，維持長期熱度。",
     "verified": "Agent 發現 (2026-08-21)",
-    "category": "active",
+    "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
-    "testDateEnd": "2025-11-07 (推測結束)",
+    "testDateEnd": "2026-10-27 (Global CBT start)",
     "sourceLinks": [
       {
         "label": "官網",
-        "url": "https://roco.qq.com/"
+        "url": "https://rocom.qq.com/"
       },
       {
         "label": "TapTap",
-        "url": "https://www.taptap.cn/app/221190"
+        "url": "https://www.taptap.cn/app/234718"
       }
     ],
-    "launchRegions": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "platform": "Windows/Android/iOS/HarmonyOS NEXT",
+        "date": "2026-03-26"
+      },
+      {
+        "region": "Global",
+        "platform": "Windows/PlayStation 5/Xbox Series X/S/iOS/Android",
+        "date": "待公布 (Global CBT 2026-10-27)"
+      }
+    ],
     "history": [
       {
         "date": "2026-08",
@@ -7998,13 +8009,18 @@
       {
         "date": "2026-08",
         "s": "live-ops"
+      },
+      {
+        "date": "2026-12",
+        "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-08-24",
-    "lastChecked": "2026-08-24",
+    "updatedAt": "2026-12-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
-    "currentEvent": "遊戲已於2026年3月26日正式上線，支援PC、安卓、iOS、鴻蒙多端遊玩。遊戲在5月進行了S2賽季更新，但因內容暗改和BUG引發玩家爭議，官方已發布致歉公告。目前遊戲已進入S3賽季。"
+    "currentEvent": "遊戲已於2026年3月26日在中國大陸上線，支持Windows、Android、iOS及HarmonyOS NEXT平台。 騰訊於2026年8月25日在科隆遊戲展公布全球發行計劃，首次全球封閉測試「Quack Quack Test」計劃於2026年10月27日在PC及移動平台開啟。",
+    "eventNote": "遊戲已於2026年3月26日在中國大陸上線，支持Windows、Android、iOS及HarmonyOS NEXT平台。 騰訊於2026年8月25日在科隆遊戲展公布全球發行計劃，首次全球封閉測試「Quack Quack Test」計劃於2026年10月27日在PC及移動平台開啟。"
   },
   {
     "id": 137,
@@ -44340,7 +44356,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】日本戰國IP策略SLG，已在台港澳地區進行封測，對該地區玩家具備吸引力。",
+    "threatAnalysis": "【威脅類型】medium\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，確認CBT進度與上線計畫。\n(2). 追蹤開發商「星河遊戲」的其他產品動態，評估其開發實力與市場策略。\n(3). 在有更多測試或上線資訊後，重新評估其市場潛力與威脅等級。",
     "verified": "Agent 發現 (2026-11-27)",
     "category": "active",
     "testType": "待確認",
@@ -44360,9 +44376,9 @@
         "s": "cbt"
       }
     ],
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-27",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -44379,35 +44395,47 @@
     ],
     "region": "CN",
     "model": "F2P",
-    "stage": "pre-reg",
+    "stage": "live-ops",
     "threat": "high",
     "threatReason": "中國神話IP妖靈收集策略手遊，符合二次元/抽卡品類，在中國市場具備高潛力。",
     "prereg": null,
-    "sentiment": 70,
-    "launchEst": "2027",
+    "sentiment": 75,
+    "launchEst": "2025-12-25",
     "desc": "仙俠題材妖靈收集策略手遊，妖靈設計靈感來自《搜神記》、《山海經》等中國神話著作。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】中國神話IP妖靈收集策略手遊，符合二次元/抽卡品類，在中國市場具備高潛力。",
+    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 密切監測其營收表現與玩家活躍數據，特別是新服開啟和聯動活動後的數據變化。\n(2). 分析其版本更新內容與運營策略，了解其如何維持玩家留存與付費。\n(3). 關注其在國風仙俠MMO市場的競爭態勢，評估其長期威脅。",
     "verified": "Agent 發現 (2026-11-27)",
-    "category": "active",
+    "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
     "sourceLinks": [],
-    "launchRegions": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "platform": "Android/iOS",
+        "date": "2025-12-25"
+      }
+    ],
     "history": [
       {
         "date": "2026-11",
         "s": "pre-reg"
+      },
+      {
+        "date": "2026-12",
+        "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-27",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
-    "sourceType": "新聞報導"
+    "sourceType": "新聞報導",
+    "currentEvent": "遊戲已於2025年12月25日正式上線，並於2026年11月27日開啟新服，11月12日開啟仙逆聯動版本。",
+    "eventNote": "⚡ 遊戲已於2025年12月25日正式上線，並於2026年11月27日開啟新服，11月12日開啟仙逆聯動版本。"
   },
   {
     "id": 826,
@@ -44434,7 +44462,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】疊紙大廠新作，採用UE5引擎，預計為高畫質敘事導向作品，符合女性向/二次元品類，具備高市場關注度。",
+    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續關注疊紙遊戲官方發布的任何關於此UE5項目的新消息，特別是遊戲名稱、類型和測試計畫。\n(2). 追蹤疊紙遊戲在研的其他項目，評估其整體研發進度與資源投入。\n(3). 由於是UE5項目，需特別留意其技術展示和美術風格，判斷其在市場上的潛在影響力。",
     "verified": "Agent 發現 (2026-11-27)",
     "category": "active",
     "testType": "待確認",
@@ -44448,9 +44476,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-27",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -44465,43 +44493,68 @@
     "platform": [
       "Mobile"
     ],
-    "region": "CN/Global",
+    "region": "Global",
     "model": "F2P",
     "stage": "live-ops",
     "threat": "high",
     "threatReason": "網易大廠開發的開放世界生存沙盒遊戲，具備大廠資源和市場潛力，預期會大規模搶佔市場注意力。",
     "prereg": null,
     "sentiment": 70,
-    "launchEst": "2026-Q1",
+    "launchEst": "2024-07-09 (Windows), 2025-04-23 (iOS/Android), 2026-08-25 (PS5/Xbox Series X/S)",
     "desc": "網易開發的開放世界生存沙盒遊戲，主打開放創造與生存建造結合，畫面精美。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】網易大廠開發的開放世界生存沙盒遊戲，具備大廠資源和市場潛力，預期會大規模搶佔市場注意力。",
+    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續監測其多平台營收與玩家活躍數據，特別是新內容和聯動活動對玩家回流的影響。\n(2). 分析其衰退原因，評估其是否能透過後續更新有效挽回玩家。\n(3). 關注其在開放世界生存遊戲賽道的競爭力，特別是與其他同類大作的表現對比。",
     "verified": "Agent 發現 (2026-11-28)",
-    "category": "active",
+    "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
-    "sourceLinks": [],
+    "sourceLinks": [
+      {
+        "label": "官網",
+        "url": "https://www.badlanders.game/"
+      },
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/2208770/_/"
+      }
+    ],
     "launchRegions": [
       {
-        "region": "CN",
-        "status": "已上線",
-        "date": "2026-Q1"
+        "region": "Global",
+        "platform": "Windows",
+        "date": "2024-07-09"
+      },
+      {
+        "region": "Global",
+        "platform": "iOS/Android",
+        "date": "2025-04-23"
+      },
+      {
+        "region": "Global",
+        "platform": "PlayStation 5/Xbox Series X/S",
+        "date": "2026-08-25"
       }
     ],
     "history": [
       {
         "date": "2026-11",
         "s": "live-ops"
+      },
+      {
+        "date": "2026-12",
+        "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-28",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
-    "sourceType": "新聞報導"
+    "sourceType": "新聞報導",
+    "currentEvent": "遊戲已於2024年7月9日登陸Windows平台，2025年4月23日登陸iOS和Android平台，並於2026年8月25日登陸PlayStation 5和Xbox Series X/S平台。 遊戲持續更新，2026年10月22日上線「禁忌島」新PVE生存劇本，8月6日與《我的世界》展開聯動，9月17日更新3.0.6版本開啟「馭獸時代」。",
+    "eventNote": "⚡ 遊戲已於2024年7月9日登陸Windows平台，2025年4月23日登陸iOS和Android平台，並於2026年8月25日登陸PlayStation 5和Xbox Series X/S平台。 遊戲持續更新，2026年10月22日上線「禁忌島」新PVE生存劇本，8月6日與《我的世界》展開聯動，9月17日更新3.0.6版本開啟「馭獸時代」。"
   },
   {
     "id": 828,
@@ -44527,7 +44580,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】由知名大廠前開發者組成的新工作室，二次元動作RPG，潛力高。",
+    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，尋找任何關於遊戲進度、測試或上線計畫的資訊。\n(2). 追蹤開發商「Jin Universe Studios」的動態，評估其開發實力與市場策略。\n(3). 在有更多具體資訊後，重新評估其市場潛力與威脅等級。",
     "verified": "Agent 發現 (2026-11-29)",
     "category": "active",
     "testType": "待確認",
@@ -44541,9 +44594,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-29",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -44572,7 +44625,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】由知名開發商Kuro Games開發，動作多人線上RPG，潛力高。",
+    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，尋找任何關於遊戲進度、測試或上線計畫的資訊。\n(2). 追蹤開發商「Kuro Games」的動態，特別是其在二次元遊戲領域的表現，評估其開發實力與市場策略。\n(3). 在有更多具體資訊後，重新評估其市場潛力與威脅等級。",
     "verified": "Agent 發現 (2026-11-29)",
     "category": "active",
     "testType": "待確認",
@@ -44586,9 +44639,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-29",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -44616,7 +44669,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】開放世界動作RPG，玩法機制獨特，已在中國進行測試，具備一定潛力。",
+    "threatAnalysis": "【威脅類型】medium\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，確認CBT進度與上線計畫。\n(2). 追蹤開發商「Sowasis Studios」的其他產品動態，評估其開發實力與市場策略。\n(3). 在有更多測試或上線資訊後，重新評估其市場潛力與威脅等級。",
     "verified": "Agent 發現 (2026-11-29)",
     "category": "active",
     "testType": "待確認",
@@ -44630,9 +44683,9 @@
         "s": "cbt"
       }
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-29",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -44659,7 +44712,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】知名IP改編，擁有大量粉絲基礎，預期市場關注度高。",
+    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，尋找任何關於遊戲進度、測試或上線計畫的資訊。\n(2). 追蹤開發商「Red Games Co.」的動態，評估其開發實力與市場策略。\n(3). 由於是知名IP改編，需特別留意其IP粉絲群體的反應和期待，判斷其在市場上的潛在影響力。",
     "verified": "Agent 發現 (2026-11-29)",
     "category": "active",
     "testType": "待確認",
@@ -44673,9 +44726,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-29",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -44702,7 +44755,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】4X策略手遊，已進入付費刪檔測試，具備一定市場潛力。",
+    "threatAnalysis": "【威脅類型】medium\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，確認CBT進度與上線計畫。\n(2). 追蹤開發商「Sky Vanilla Games」的其他產品動態，評估其開發實力與市場策略。\n(3). 在有更多測試或上線資訊後，重新評估其市場潛力與威脅等級。",
     "verified": "Agent 發現 (2026-11-29)",
     "category": "active",
     "testType": "待確認",
@@ -44722,9 +44775,9 @@
         "s": "cbt"
       }
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-29",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -44741,27 +44794,32 @@
     ],
     "region": "CN",
     "model": "F2P",
-    "stage": "pre-reg",
+    "stage": "soft-launch",
     "threat": "critical",
     "threatReason": "國民級IP重啟，全球累計下載量超50億次，預期會大規模搶佔市場注意力。",
     "prereg": null,
-    "sentiment": 70,
-    "launchEst": "2026-12",
+    "sentiment": 90,
+    "launchEst": "2026-12-30",
     "desc": "經典休閒手遊《憤怒的小鳥》重返中國大陸市場，採用3D引擎並加入新玩法。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】國民級IP重啟，全球累計下載量超50億次，預期會大規模搶佔市場注意力。",
+    "threatAnalysis": "【威脅類型】critical\n\n▶ 建議行動：\n(1). 密切關注其正式上線後的市場表現，特別是下載量、營收和用戶評價。\n(2). 分析其在中國大陸市場的推廣策略和本地化內容，評估其對當地玩家的吸引力。\n(3). 由於是經典IP回歸，需特別留意其對老玩家情懷的喚醒程度以及對新玩家的吸引力。",
     "verified": "Agent 發現 (2026-11-29)",
     "category": "active",
     "testType": "待確認",
     "testDateStart": "待確認",
-    "testDateEnd": "待確認",
+    "testDateEnd": "2026-12-04",
     "sourceLinks": [],
     "launchRegions": [
       {
         "region": "CN",
-        "status": "預註冊",
+        "platform": "iOS",
+        "date": "2026-12-30"
+      },
+      {
+        "region": "CN",
+        "platform": "Android",
         "date": "2026-12-30"
       }
     ],
@@ -44769,13 +44827,18 @@
       {
         "date": "2026-11",
         "s": "pre-reg"
+      },
+      {
+        "date": "2026-12",
+        "s": "soft-launch"
       }
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-29",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
-    "sourceType": "新聞報導"
+    "sourceType": "新聞報導",
+    "currentEvent": "遊戲已上架蘋果App Store，預計於2026年12月30日正式推出。 安卓平台於2026年11月26日開啟「終極搗蛋測試」，預計於12月4日11:00結束。"
   },
   {
     "id": 834,
@@ -44801,7 +44864,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】開放世界二次元抽卡RPG，直接對標《原神》類競品，潛力高。",
+    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，尋找任何關於遊戲進度、測試或上線計畫的資訊。\n(2). 追蹤開發商「Tianshu Studio」的動態，評估其開發實力與市場策略。\n(3). 在有更多具體資訊後，重新評估其市場潛力與威脅等級。",
     "verified": "Agent 發現 (2026-11-29)",
     "category": "active",
     "testType": "待確認",
@@ -44815,9 +44878,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-29",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -44844,7 +44907,7 @@
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【自動發現・版號公示】三國IP改編遊戲在中國市場有廣泛受眾，儘管是休閒玩法。",
+    "threatAnalysis": "【威脅類型】medium\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，尋找任何關於遊戲進度、測試或上線計畫的資訊。\n(2). 追蹤開發商「北京数位加盛科技有限公司 / 厦门珊瑚潮玩科技有限公司」的動態，評估其開發實力與市場策略。\n(3). 在有更多具體資訊後，重新評估其市場潛力與威脅等級。",
     "verified": "版號雷達 (2026-11-29)",
     "category": "active",
     "testType": "待確認",
@@ -44858,9 +44921,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-29",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -44877,35 +44940,47 @@
     ],
     "region": "CN",
     "model": "F2P",
-    "stage": "announced",
+    "stage": "live-ops",
     "threat": "medium",
     "threatReason": "雖然被列為2026年必玩MMORPG，但缺乏詳細開發商和玩法資訊，威脅等級暫定中等。",
     "prereg": null,
-    "sentiment": 70,
-    "launchEst": "2026",
+    "sentiment": 60,
+    "launchEst": "2025-12-05",
     "desc": "被列為2026年中國市場必玩MMORPG手遊之一，具體資訊待查。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】雖然被列為2026年必玩MMORPG，但缺乏詳細開發商和玩法資訊，威脅等級暫定中等。",
+    "threatAnalysis": "【威脅類型】medium\n\n▶ 建議行動：\n(1). 監測其上線後的營收與玩家活躍數據，評估其在仙俠RPG市場的表現。\n(2). 分析其版本更新頻率與內容，判斷其長期運營能力。\n(3). 關注其在玩家社群中的口碑與討論度，評估其市場地位。",
     "verified": "Agent 發現 (2026-11-30)",
-    "category": "active",
+    "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
-    "testDateEnd": "待確認",
+    "testDateEnd": "2025-10-17",
     "sourceLinks": [],
-    "launchRegions": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "platform": "Mobile",
+        "date": "2025-12-05"
+      }
+    ],
     "history": [
       {
         "date": "2026-11",
         "s": "announced"
+      },
+      {
+        "date": "2026-12",
+        "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-30",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
-    "sourceType": "新聞報導"
+    "sourceType": "新聞報導",
+    "currentEvent": "遊戲已於2025年12月5日全平台正式上線。 曾於2025年10月17日進行刪檔測試。",
+    "eventNote": "遊戲已於2025年12月5日全平台正式上線。 曾於2025年10月17日進行刪檔測試。"
   },
   {
     "id": 837,
@@ -44930,7 +45005,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】雖然被列為2026年必玩MMORPG，但缺乏詳細開發商和玩法資訊，威脅等級暫定中等。",
+    "threatAnalysis": "【威脅類型】medium\n\n▶ 建議行動：\n(1). 持續關注遊戲官方社群及媒體報導，尋找任何關於遊戲進度、測試或上線計畫的資訊。\n(2). 追蹤開發商的動態，評估其開發實力與市場策略。\n(3). 在有更多具體資訊後，重新評估其市場潛力與威脅等級。",
     "verified": "Agent 發現 (2026-11-30)",
     "category": "active",
     "testType": "待確認",
@@ -44944,10 +45019,54 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "addedAt": "2026-11-30",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
+  },
+  {
+    "id": 838,
+    "name": "Higame",
+    "nameEn": "Higame (Tencent 3A Open World RPG)",
+    "developer": "騰訊",
+    "studio": "騰訊",
+    "publisher": "騰訊",
+    "genre": "開放世界RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "CN",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "騰訊大廠的3A級開放世界RPG新作，雖然處於早期開發階段，但潛力巨大。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "待確認",
+    "desc": "騰訊正在開發的3A級開放世界RPG，致力於打造一個人與怪談共存的奇幻世界。",
+    "tags": [
+      "官方公告/新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・官方公告/新聞報導】騰訊大廠的3A級開放世界RPG新作，雖然處於早期開發階段，但潛力巨大。",
+    "verified": "Agent 發現 (2026-12-01)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-01",
+    "addedAt": "2026-12-01",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "官方公告/新聞報導"
   }
 ]

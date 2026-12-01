@@ -1,7 +1,84 @@
 {
-  "lastUpdated": "2026-11-30T08:46:45.141972+00:00",
-  "fetchCount": 201,
+  "lastUpdated": "2026-12-01T16:25:01.341501+00:00",
+  "fetchCount": 202,
   "items": [
+    {
+      "id": "brief-20261201-2dc88a50",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "Higame（新發現・高威脅）",
+      "detail": "騰訊大廠的3A級開放世界RPG新作，雖然處於早期開發階段，但潛力巨大。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "官方公告/新聞報導",
+      "fetchedAt": "2026-12-01T16:25:01.341501+00:00"
+    },
+    {
+      "id": "brief-20261201-d3a845c3",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "雷頓教授新三部曲",
+      "detail": "新作12/10發售，日野晃博宣布打造全新三部曲",
+      "action": "關注新作發售",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
+    },
+    {
+      "id": "brief-20261201-7e3d2c5c",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "Devolver Direct發表會",
+      "detail": "12月4日登場，將公開多款遊戲情報",
+      "action": "準時收看直播",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
+    },
+    {
+      "id": "brief-20261201-5a3df888",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "燕雲十六聲大型更新",
+      "detail": "江南版本12/25上線，新江湖故事展開",
+      "action": "準備體驗新內容",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
+    },
+    {
+      "id": "brief-20261201-42c4dac8",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "戰鎚：破曉之戰 4",
+      "detail": "即時戰略遊戲，指揮官版玩家可搶先遊玩",
+      "action": "立即體驗遊戲",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
+    },
+    {
+      "id": "brief-20261201-526118a4",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "忍者連結-閃亂神樂-",
+      "detail": "全新手機遊戲今日於日本上線",
+      "action": "立即下載體驗",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
+    },
+    {
+      "id": "brief-20261201-90a19381",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "進擊的巨人 3體驗版",
+      "detail": "體驗版今日發布，創建角色可沿用至正式版",
+      "action": "立即下載體驗",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
+    },
     {
       "id": "brief-20261130-9ce7e0ef",
       "priority": "urgent",
@@ -144,83 +221,6 @@
       "platform": "console",
       "source": "巴哈姆特GNN",
       "fetchedAt": "2026-11-28T08:12:04.019297+00:00"
-    },
-    {
-      "id": "brief-20261128-6100ce6e",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "絲之歌大型更新",
-      "detail": "《空洞騎士：絲之歌》首個大型更新「悲傷之海」12/11 免費上線。",
-      "action": "準備體驗新內容",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-28T08:12:04.019297+00:00"
-    },
-    {
-      "id": "brief-20261128-9ad0a40f",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "異度神劍3登Switch2",
-      "detail": "《異度神劍 3》Switch 2 版展示 4K/60fps 畫面與新英雄。",
-      "action": "期待次世代體驗",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-28T08:12:04.019297+00:00"
-    },
-    {
-      "id": "brief-20261128-90dc4193",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "魔物獵人荒野試玩",
-      "detail": "《魔物獵人 荒野》Switch 2 體驗版上線，可繼承存檔。",
-      "action": "立即下載試玩",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-28T08:12:04.019297+00:00"
-    },
-    {
-      "id": "brief-20261127-4043d3bc",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "疊紙UE5在研項目（新發現・高威脅）",
-      "detail": "疊紙大廠新作，採用UE5引擎，預計為高畫質敘事導向作品，符合女性向/二次元品類，具備高市場關注度。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-27T08:58:01.917323+00:00"
-    },
-    {
-      "id": "brief-20261130-2a1155cb",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "Supermassive心理恐懼新作",
-      "detail": "《直到黎明》團隊將打造心理恐怖新作，與知名大廠合作。",
-      "action": "期待新作資訊",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-30T08:46:45.141972+00:00"
-    },
-    {
-      "id": "brief-20261130-dbe21bb7",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "龍心傳奇Beta測",
-      "detail": "免費奇幻MMORPG《龍心傳奇：火裔》12/19展開Beta測試。",
-      "action": "準備參與測試",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-30T08:46:45.141972+00:00"
-    },
-    {
-      "id": "brief-20261130-eff0c1d1",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "影之強者發售日",
-      "detail": "《我想成為影之強者！》Rogue-lite動作遊戲2027/5/14發售。",
-      "action": "標記發售日期",
-      "platform": "console",
-      "source": "4Gamers",
-      "fetchedAt": "2026-11-30T08:46:45.141972+00:00"
     }
   ]
 }
