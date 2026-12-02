@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-01T16:25:01.341501+00:00",
-  "fetchCount": 202,
+  "lastUpdated": "2026-12-02T21:47:37.585260+00:00",
+  "fetchCount": 203,
   "items": [
+    {
+      "id": "brief-20261202-a17a9bff",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "台灣霹靂火Re:Burn發售",
+      "detail": "經典八點檔改編互動遊戲Steam上線，專業台語配音。",
+      "action": "立即前往Steam購買",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+    },
+    {
+      "id": "brief-20261202-0ddb5d99",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "深海迷航2焦油迷航上線",
+      "detail": "搶先體驗首波大型改版，探索全新海底與外星生物。",
+      "action": "更新遊戲體驗新內容",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+    },
+    {
+      "id": "brief-20261202-5fee6b21",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "天堂經典版特里亞上線",
+      "detail": "Season2首篇章節與原創職業盜賊同步登場。",
+      "action": "登入遊戲體驗新職業",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+    },
+    {
+      "id": "brief-20261202-a321af45",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "漫威瞬戰超能新賽季",
+      "detail": "推出靈感源自末日崛起的解放賽季與雙人卡牌。",
+      "action": "登入遊戲解鎖新卡牌",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+    },
     {
       "id": "brief-20261201-2dc88a50",
       "priority": "urgent",
@@ -157,70 +201,26 @@
       "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
     },
     {
-      "id": "brief-20261129-7d99c7ed",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "Aether Dawn（新發現・高威脅）",
-      "detail": "由知名大廠前開發者組成的新工作室，二次元動作RPG，潛力高。",
-      "action": "加入追蹤並評估上線時程",
+      "id": "brief-20261202-8033ff69",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "血酬積分真人冒險曝光",
+      "detail": "台灣團隊打造詐騙園區題材犯罪懸疑真人實拍遊戲。",
+      "action": "關注後續上市消息",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+    },
+    {
+      "id": "brief-20261202-a1d4a14b",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "雨過天晴少女12月上市",
+      "detail": "GAME FREAK開發的手機遊戲宣布12/17推出。",
+      "action": "預備下載體驗新作",
       "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
-    },
-    {
-      "id": "brief-20261129-14240edf",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "異度神劍3 Switch2版",
-      "detail": "Switch 2版展示4K/60fps畫面，新增英雄迦具夜。",
-      "action": "關注Switch 2性能",
-      "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-29T07:46:12.993003+00:00"
-    },
-    {
-      "id": "brief-20261129-599f8145",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "魔物獵人荒野體驗版",
-      "detail": "Switch 2商店推出體驗版，存檔可繼承至正式版。",
-      "action": "立即下載試玩",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-29T07:46:12.993003+00:00"
-    },
-    {
-      "id": "brief-20261129-46344f83",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "絲之歌「悲傷之海」",
-      "detail": "首個大型更新「悲傷之海」12/11免費上線。",
-      "action": "準備迎接新內容",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-29T07:46:12.993003+00:00"
-    },
-    {
-      "id": "brief-20261128-b1f841aa",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "七日世界（新發現・高威脅）",
-      "detail": "網易大廠開發的開放世界生存沙盒遊戲，具備大廠資源和市場潛力，預期會大規模搶佔市場注意力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-28T08:19:28.931544+00:00"
-    },
-    {
-      "id": "brief-20261128-067c167e",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "Team Cherry新作亮相",
-      "detail": "《空洞騎士》團隊揭露冒險新作《植物學家與譯者》首部宣傳片。",
-      "action": "關注新作動態",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-28T08:12:04.019297+00:00"
+      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
     }
   ]
 }

@@ -1,57 +1,26 @@
 {
-  "lastAudit": "2026-12-01T16:21:26.881172+00:00",
-  "totalProducts": 834,
-  "updatesApplied": 45,
-  "issuesFound": 5,
+  "lastAudit": "2026-12-02T21:47:39.011924+00:00",
+  "totalProducts": 835,
+  "updatesApplied": 0,
+  "issuesFound": 0,
   "nextAudit": "下次執行時將檢查：無限大, 異環, 明日方舟：終末地, 失控進化, 王者榮耀：世界, 鳴潮, 遺忘之海, 卡厄思夢境, 藍色星原：旅謠, 破界：界限終零, 締造者：放逐之境, 原神, 絕區零, 崩壞：星穹鐵道, 白銀之城",
-  "findings": [
-    {
-      "name": "靈妖劫",
-      "status": "warning",
-      "issue": "狀態: pre-reg→live-ops",
-      "autoFixed": true
-    },
-    {
-      "name": "七日世界",
-      "status": "warning",
-      "issue": "狀態: live-ops→live-ops",
-      "autoFixed": true
-    },
-    {
-      "name": "憤怒的小鳥：經典歸來",
-      "status": "warning",
-      "issue": "狀態: pre-reg→soft-launch",
-      "autoFixed": true
-    },
-    {
-      "name": "俠者風華錄",
-      "status": "warning",
-      "issue": "狀態: announced→live-ops",
-      "autoFixed": true
-    },
-    {
-      "name": "洛克王國：世界",
-      "status": "warning",
-      "issue": "狀態: live-ops→live-ops",
-      "autoFixed": true
-    }
-  ],
+  "findings": [],
   "checked": [
-    "戰國X 天下布武",
-    "靈妖劫",
-    "疊紙UE5在研項目",
-    "七日世界",
-    "Aether Dawn",
-    "Burn Nor Blaze",
-    "Ordinary Oddness",
-    "貓戰士手遊",
-    "燼火王冠",
-    "憤怒的小鳥：經典歸來",
-    "永恆之軸",
-    "潮玩三國",
-    "俠者風華錄",
-    "零度曙光",
-    "洛克王國：世界"
+    "Higame",
+    "DNF 養成",
+    "瑪奇M",
+    "異獸衝突",
+    "夢戰：劍之海",
+    "賽爾號：巔峰之戰",
+    "物華彌新",
+    "失樂枷鎖",
+    "千年之旅：ELF",
+    "阿索拉：星之祈願",
+    "伊克萊普斯：覺醒",
+    "鐳明閃擊",
+    "異人之下",
+    "恐龍快打·起源",
+    "AION 2"
   ],
   "nextBatch": [
     "無限大",

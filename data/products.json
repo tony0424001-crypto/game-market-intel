@@ -45068,5 +45068,187 @@
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "官方公告/新聞報導"
+  },
+  {
+    "id": 839,
+    "name": "餘燼與刃",
+    "nameEn": "Embers and Blades",
+    "developer": "未公開",
+    "studio": "未公開",
+    "publisher": "未公開",
+    "genre": "動作RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "pre-reg",
+    "threat": "medium",
+    "threatReason": "動作生存砍殺玩法具一定吸引力，但跨平台競爭激烈。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q2",
+    "desc": "黑暗奇幻風格的生存砍殺類新作，結合硬核動作與冒險要素。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】動作生存砍殺玩法具一定吸引力，但跨平台競爭激烈。",
+    "verified": "Agent 發現 (2026-12-02)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "預註冊",
+        "date": "2025-12-04"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "pre-reg"
+      }
+    ],
+    "updatedAt": "2026-12-02",
+    "addedAt": "2026-12-02",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 840,
+    "name": "牽念星芒",
+    "nameEn": "Kinen Seimou",
+    "developer": "FuRyu",
+    "studio": "FuRyu",
+    "publisher": "FuRyu",
+    "genre": "動作RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "JP/Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "結合美少女與類魂動作玩法，題材切中核心玩家。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q4",
+    "desc": "FuRyu 公開的美少女類魂動作新作，主打雙人合體與記憶喪失的獨特機制。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】結合美少女與類魂動作玩法，題材切中核心玩家。",
+    "verified": "Agent 發現 (2026-12-02)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-02",
+    "addedAt": "2026-12-02",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 841,
+    "name": "拂曉之光",
+    "nameEn": "Dawn Light",
+    "developer": "艾可米遊戲",
+    "studio": "艾可米遊戲",
+    "publisher": "艾可米遊戲",
+    "genre": "動作RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "TW/Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "台灣本土團隊打造的動作共鬥遊戲，具備水準之上的開發實力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q3",
+    "desc": "《失落迷城》開發團隊打造的煉金動作 Roguelite 四人共鬥新作。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】台灣本土團隊打造的動作共鬥遊戲，具備水準之上的開發實力。",
+    "verified": "Agent 發現 (2026-12-02)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-02",
+    "addedAt": "2026-12-02",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 842,
+    "name": "Holy_Denpa_Girl.cult",
+    "nameEn": "Holy_Denpa_Girl.cult",
+    "developer": "HazeDenki",
+    "studio": "HazeDenki",
+    "publisher": "HazeDenki",
+    "genre": "二次元",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "前作具有極高話題性，續作風格強烈且備受獨立遊戲圈期待。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2028-01",
+    "desc": "《主播女孩重度依賴》創作者 HazeDenki 推出的末日邪教少女題材新作。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】前作具有極高話題性，續作風格強烈且備受獨立遊戲圈期待。",
+    "verified": "Agent 發現 (2026-12-02)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-02",
+    "addedAt": "2026-12-02",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
   }
 ]
