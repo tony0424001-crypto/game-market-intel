@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-02T21:47:37.585260+00:00",
-  "fetchCount": 203,
+  "lastUpdated": "2026-12-04T01:16:54.622033+00:00",
+  "fetchCount": 204,
   "items": [
+    {
+      "id": "brief-20261204-d84818d7",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "丹豪瑟開放世界新作（新發現・高威脅）",
+      "detail": "由 GTA 核心編劇領銜打造的大型開放世界，發行規模與話題性極高。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-04T01:16:54.622033+00:00"
+    },
+    {
+      "id": "brief-20261204-9e5fcaa5",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "雷射超人重製版上市",
+      "detail": "經典橫向卷軸動作遊戲重製版《雷射超人：傳奇重述》今日正式上市。",
+      "action": "立即購買體驗經典",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
+    },
+    {
+      "id": "brief-20261204-0449a17e",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "異度神劍3NS2版發售",
+      "detail": "《異度神劍 3 Nintendo Switch 2 Edition》盒裝與下載版正式發售。",
+      "action": "購買NS2升級版",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
+    },
+    {
+      "id": "brief-20261204-6a4c121c",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "傑仕登自研ARPG定海",
+      "detail": "傑仕登首款山海經背景的ARPG《定海》於今日正式上市。",
+      "action": "支援國產新作開玩",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
+    },
     {
       "id": "brief-20261202-a17a9bff",
       "priority": "urgent",
@@ -157,70 +201,26 @@
       "fetchedAt": "2026-11-30T08:46:45.141972+00:00"
     },
     {
-      "id": "brief-20261129-f90f85ff",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "永恆之軸（新發現・高威脅）",
-      "detail": "開放世界二次元抽卡RPG，直接對標《原神》類競品，潛力高。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
-    },
-    {
-      "id": "brief-20261129-38deda6e",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "憤怒的小鳥：經典歸來（新發現・高威脅）",
-      "detail": "國民級IP重啟，全球累計下載量超50億次，預期會大規模搶佔市場注意力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
-    },
-    {
-      "id": "brief-20261129-d0c55b1e",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "貓戰士手遊（新發現・高威脅）",
-      "detail": "知名IP改編，擁有大量粉絲基礎，預期市場關注度高。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
-    },
-    {
-      "id": "brief-20261129-494be366",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "Burn Nor Blaze（新發現・高威脅）",
-      "detail": "由知名開發商Kuro Games開發，動作多人線上RPG，潛力高。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-11-29T07:48:54.991830+00:00"
-    },
-    {
-      "id": "brief-20261202-8033ff69",
+      "id": "brief-20261204-dd017881",
       "priority": "watch",
       "icon": "👁",
-      "title": "血酬積分真人冒險曝光",
-      "detail": "台灣團隊打造詐騙園區題材犯罪懸疑真人實拍遊戲。",
-      "action": "關注後續上市消息",
+      "title": "EA鋼鐵人2027發售",
+      "detail": "EA單人動作新作《漫威鋼鐵人》確定2027年登上PS5、Xbox與PC。",
+      "action": "關注後續實機影片",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
     },
     {
-      "id": "brief-20261202-a1d4a14b",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "雨過天晴少女12月上市",
-      "detail": "GAME FREAK開發的手機遊戲宣布12/17推出。",
-      "action": "預備下載體驗新作",
-      "platform": "mobile",
+      "id": "brief-20261204-20174328",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "PlayStation滿32歲",
+      "detail": "PS主機迎來32歲生日，再次獲金氏世界紀錄認證為最暢銷主機。",
+      "action": "參與週年特賣活動",
+      "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
     }
   ]
 }
