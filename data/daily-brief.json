@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-04T01:16:54.622033+00:00",
-  "fetchCount": 204,
+  "lastUpdated": "2026-12-05T08:09:03.013948+00:00",
+  "fetchCount": 205,
   "items": [
+    {
+      "id": "brief-20261205-4877e1b4",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "澤水困預計一月登陸",
+      "detail": "視覺小說教育遊戲澤水困開放試玩，預計1月登上多平台。",
+      "action": "關注手遊推出",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
+    },
     {
       "id": "brief-20261204-d84818d7",
       "priority": "urgent",
@@ -157,70 +168,59 @@
       "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
     },
     {
-      "id": "brief-20261201-90a19381",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "進擊的巨人 3體驗版",
-      "detail": "體驗版今日發布，創建角色可沿用至正式版",
-      "action": "立即下載體驗",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
-    },
-    {
-      "id": "brief-20261130-9ce7e0ef",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "忍者連結延期上市",
-      "detail": "《忍者連結 -閃亂神樂-》因商店審查未過，宣布延期上市。",
-      "action": "留意後續公告",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-30T08:46:45.141972+00:00"
-    },
-    {
-      "id": "brief-20261130-b68b6568",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "餓狼傳說DLC麗奈",
-      "detail": "《餓狼傳說 CotW》×《鐵拳8》DLC角色「麗奈」12/17上線。",
-      "action": "準備購買角色",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-30T08:46:45.141972+00:00"
-    },
-    {
-      "id": "brief-20261130-8e82d4e5",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "妮姬新角色活動",
-      "detail": "《勝利女神：妮姬》公開新妮姬「基里」「布蕾德」及劇情活動。",
-      "action": "登入遊戲查看",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-11-30T08:46:45.141972+00:00"
-    },
-    {
-      "id": "brief-20261204-dd017881",
+      "id": "brief-20261205-52ce9144",
       "priority": "watch",
       "icon": "👁",
-      "title": "EA鋼鐵人2027發售",
-      "detail": "EA單人動作新作《漫威鋼鐵人》確定2027年登上PS5、Xbox與PC。",
-      "action": "關注後續實機影片",
+      "title": "打鬼 降神實機曝光",
+      "detail": "打鬼系列新作降神亮相，以小女鬼為主角帶來全新戰鬥。",
+      "action": "觀看實機試玩影片",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
+      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
     },
     {
-      "id": "brief-20261204-20174328",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "PlayStation滿32歲",
-      "detail": "PS主機迎來32歲生日，再次獲金氏世界紀錄認證為最暢銷主機。",
-      "action": "參與週年特賣活動",
+      "id": "brief-20261205-71659aa1",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "Gido激逗派對",
+      "detail": "台灣團隊Myth&Mortar打造4v4怪獸亂鬥試玩。",
+      "action": "了解亂鬥新作",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
+      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
+    },
+    {
+      "id": "brief-20261205-303d6628",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "完美宿主首度公開",
+      "detail": "PC Gaming Show公開劇情導向潛行戰術射擊新作。",
+      "action": "關注外星末日新作",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
+    },
+    {
+      "id": "brief-20261205-2613acb9",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "王國棋境G8展出",
+      "detail": "奇幻題材異步PVP自走棋王國棋境展出試玩。",
+      "action": "觀看自走棋試玩",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
+    },
+    {
+      "id": "brief-20261205-69687c9c",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "超翼戰騎艾斯提克2",
+      "detail": "日本團隊橫向捲軸射擊續作於G-EIGHT開放試玩。",
+      "action": "了解續作情報",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
     }
   ]
 }
