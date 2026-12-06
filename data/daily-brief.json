@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-05T08:09:03.013948+00:00",
-  "fetchCount": 205,
+  "lastUpdated": "2026-12-06T07:55:03.781636+00:00",
+  "fetchCount": 206,
   "items": [
+    {
+      "id": "brief-20261206-41b017a0",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "Steam營收罕見負成長",
+      "detail": "受GTA6發售影響，Steam11月營收首度負成長。",
+      "action": "關注市場動態",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
+    },
+    {
+      "id": "brief-20261206-fc685002",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "仙劍重製版新作公開",
+      "detail": "仙劍四重製版明年5月上市，並確認開發仙劍三。",
+      "action": "加入願望清單",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
+    },
     {
       "id": "brief-20261205-4877e1b4",
       "priority": "urgent",
@@ -157,70 +179,48 @@
       "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
     },
     {
-      "id": "brief-20261201-526118a4",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "忍者連結-閃亂神樂-",
-      "detail": "全新手機遊戲今日於日本上線",
-      "action": "立即下載體驗",
+      "id": "brief-20261206-c367555a",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "G-Eight 2026開幕",
+      "detail": "多款獨立遊戲如龜墟、全軍出雞等開放現場試玩。",
+      "action": "前往現場體驗",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
+    },
+    {
+      "id": "brief-20261206-a204093c",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "自走棋新作全軍出雞",
+      "detail": "Devolver Digital展出Roguelike自走棋新作。",
+      "action": "觀看實機影片",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
+    },
+    {
+      "id": "brief-20261206-a7b3ebd6",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "藍色星原手遊週報",
+      "detail": "巴哈姆特介紹多款手機遊戲，包含藍色星原等。",
+      "action": "查看手遊介紹",
       "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
+      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
     },
     {
-      "id": "brief-20261205-52ce9144",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "打鬼 降神實機曝光",
-      "detail": "打鬼系列新作降神亮相，以小女鬼為主角帶來全新戰鬥。",
-      "action": "觀看實機試玩影片",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
-    },
-    {
-      "id": "brief-20261205-71659aa1",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "Gido激逗派對",
-      "detail": "台灣團隊Myth&Mortar打造4v4怪獸亂鬥試玩。",
-      "action": "了解亂鬥新作",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
-    },
-    {
-      "id": "brief-20261205-303d6628",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "完美宿主首度公開",
-      "detail": "PC Gaming Show公開劇情導向潛行戰術射擊新作。",
-      "action": "關注外星末日新作",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
-    },
-    {
-      "id": "brief-20261205-2613acb9",
+      "id": "brief-20261206-e6d652a7",
       "priority": "info",
       "icon": "ℹ️",
-      "title": "王國棋境G8展出",
-      "detail": "奇幻題材異步PVP自走棋王國棋境展出試玩。",
-      "action": "觀看自走棋試玩",
+      "title": "苔蘚綠洲團隊新解謎",
+      "detail": "《龜墟》於展場開放試玩，結合甲骨文解謎要素。",
+      "action": "體驗試玩版",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
-    },
-    {
-      "id": "brief-20261205-69687c9c",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "超翼戰騎艾斯提克2",
-      "detail": "日本團隊橫向捲軸射擊續作於G-EIGHT開放試玩。",
-      "action": "了解續作情報",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
+      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
     }
   ]
 }
