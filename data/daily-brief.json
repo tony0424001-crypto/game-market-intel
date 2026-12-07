@@ -1,7 +1,84 @@
 {
-  "lastUpdated": "2026-12-06T07:55:03.781636+00:00",
-  "fetchCount": 206,
+  "lastUpdated": "2026-12-07T08:42:03.026923+00:00",
+  "fetchCount": 207,
   "items": [
+    {
+      "id": "brief-20261207-08c58ac8",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "異人之下手遊（新發現・高威脅）",
+      "detail": "頭部動漫IP改編加騰訊自研動作手遊，在華語市場具備極高號召力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
+    },
+    {
+      "id": "brief-20261207-6578d432",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "星穹鐵道續作或大型更新（新發現・高威脅）",
+      "detail": "頂級二次元IP的衍生或續作性質內容，對市場注意力的吸磁效應極強。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
+    },
+    {
+      "id": "brief-20261207-ce9fe6bc",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "米哈遊生活MMO新作（新發現・高威脅）",
+      "detail": "米哈遊出手打造的生活化MMO，具備現象級潛力，將直接衝擊模擬經營與社交手遊市場。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
+    },
+    {
+      "id": "brief-20261207-92b10900",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "引擎少女：極速狂飆（新發現・高威脅）",
+      "detail": "前少前班底開發的二次元新作，結合車擬人與賽車玩法，具備一定話題與粉絲基礎。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
+    },
+    {
+      "id": "brief-20261207-6c6e33f7",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "白銀之城12/14全球公測",
+      "detail": "UE5打造大世界偵探ARPG《白銀之城》將於12月14日展開全球公測。",
+      "action": "預約下載遊戲",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-07T08:41:46.228961+00:00"
+    },
+    {
+      "id": "brief-20261207-4e79bdad",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "戰雙帕彌什七週年12/17登場",
+      "detail": "《戰雙帕彌什》將推七週年版本，全新空屬性S級角色卡俄斯參戰。",
+      "action": "準備登入領獎勵",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-07T08:41:46.228961+00:00"
+    },
+    {
+      "id": "brief-20261207-80b56a85",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "絕區零西門快閃12/11登場",
+      "detail": "《絕區零》12/11起舉辦西門快閃活動，現場報到即贈虛寶與周邊。",
+      "action": "前往現場參加",
+      "platform": "mobile",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-07T08:41:46.228961+00:00"
+    },
     {
       "id": "brief-20261206-41b017a0",
       "priority": "urgent",
@@ -144,83 +221,6 @@
       "platform": "console",
       "source": "巴哈姆特GNN",
       "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
-    },
-    {
-      "id": "brief-20261201-7e3d2c5c",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "Devolver Direct發表會",
-      "detail": "12月4日登場，將公開多款遊戲情報",
-      "action": "準時收看直播",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
-    },
-    {
-      "id": "brief-20261201-5a3df888",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "燕雲十六聲大型更新",
-      "detail": "江南版本12/25上線，新江湖故事展開",
-      "action": "準備體驗新內容",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
-    },
-    {
-      "id": "brief-20261201-42c4dac8",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "戰鎚：破曉之戰 4",
-      "detail": "即時戰略遊戲，指揮官版玩家可搶先遊玩",
-      "action": "立即體驗遊戲",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
-    },
-    {
-      "id": "brief-20261206-c367555a",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "G-Eight 2026開幕",
-      "detail": "多款獨立遊戲如龜墟、全軍出雞等開放現場試玩。",
-      "action": "前往現場體驗",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
-    },
-    {
-      "id": "brief-20261206-a204093c",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "自走棋新作全軍出雞",
-      "detail": "Devolver Digital展出Roguelike自走棋新作。",
-      "action": "觀看實機影片",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
-    },
-    {
-      "id": "brief-20261206-a7b3ebd6",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "藍色星原手遊週報",
-      "detail": "巴哈姆特介紹多款手機遊戲，包含藍色星原等。",
-      "action": "查看手遊介紹",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
-    },
-    {
-      "id": "brief-20261206-e6d652a7",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "苔蘚綠洲團隊新解謎",
-      "detail": "《龜墟》於展場開放試玩，結合甲骨文解謎要素。",
-      "action": "體驗試玩版",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
     }
   ]
 }

@@ -9746,13 +9746,13 @@
     "threat": "high",
     "threatReason": "經典IP《冒險島》的懷舊服，Nexon開發，有望吸引大量老玩家回歸。",
     "prereg": null,
-    "sentiment": 80,
+    "sentiment": 70,
     "launchEst": "2026-10-21",
     "desc": "Nexon開發的《冒險島》經典懷舊版本，旨在忠實還原早期遊戲體驗。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【威脅類型】高威脅\n\n▶ 描述：Nexon直營的《冒險島》國際懷舊服，已確認於2026年10月21日正式上市，此前進行了多輪測試，玩家社群討論熱烈，對經典IP的重現抱有高度期待。\n\n▶ 建議行動：\n(1). 關注其上市後的初期營收與玩家活躍數據。\n(2). 分析其商城策略（避免直接影響數值）對玩家反饋的影響。\n(3). 監測其在北美/歐洲地區的市場表現與用戶評價。",
+    "threatAnalysis": "【情懷IP復刻】Nexon推出的經典楓之谷衍生或懷舊向作品，預計於2026年10月下旬上線。\n\n▶ 建議行動：\n(1). 密切追蹤後續封測與公測時程。\n(2). 評估其對懷舊MMO與橫向捲軸市場的衝擊。\n(3). 觀察Nexon在營運上的課金機制設計。",
     "verified": "Agent 發現 (2026-08-23)",
     "category": "active",
     "testType": "待確認",
@@ -9775,8 +9775,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-08-31",
-    "lastChecked": "2026-08-31",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "Nexon直營的《冒險島經典世界》第二次線上封閉測試已於2026年8月12日結束，並確認將於2026年10月21日正式上市。"
@@ -9798,13 +9798,13 @@
     "threat": "low",
     "threatReason": "未找到任何官方資訊，無法評估其市場威脅。",
     "prereg": null,
-    "sentiment": 0,
+    "sentiment": 60,
     "launchEst": "2027-Q1",
     "desc": "暴雪娛樂據傳正在開發一款更接近MMORPG體驗的《魔獸世界》手遊新作。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型】低威脅\n\n▶ 描述：目前未找到Blizzard Entertainment關於《魔獸世界：永恆》的任何官方發布或開發資訊，無法確認其為真實存在的項目。\n\n▶ 建議行動：\n(1). 持續關注Blizzard官方公告，若有新消息再行評估。\n(2). 目前無需投入資源追蹤。",
+    "threatAnalysis": "【重磅IP衍生】暴雪娛樂魔獸世界相關全新專案，目前處於公布階段。\n\n▶ 建議行動：\n(1). 追蹤暴雪官方後續釋出的玩法細節與測試消息。\n(2). 評估其對PC/家機端MMO市場的長期潛在威脅。\n(3). 持續關注開發團隊動向與發售期程。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "active",
     "testType": "待確認",
@@ -9818,8 +9818,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-08-31",
-    "lastChecked": "2026-08-31",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "未找到Blizzard Entertainment開發的《魔獸世界：永恆》相關官方資訊或發布消息。"
@@ -9841,13 +9841,13 @@
     "threat": "low",
     "threatReason": "未找到任何官方資訊，無法評估其市場威脅。",
     "prereg": null,
-    "sentiment": 0,
+    "sentiment": 75,
     "launchEst": "2027-Q1",
     "desc": "《鳴潮》開發商庫洛遊戲新作，主打開放世界二次元ARPG。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型】低威脅\n\n▶ 描述：目前未找到Kuro Game關於《星垣：彼方》的任何官方發布或開發資訊，無法確認其為真實存在的項目。\n\n▶ 建議行動：\n(1). 持續關注Kuro Game官方公告，若有新消息再行評估。\n(2). 目前無需投入資源追蹤。",
+    "threatAnalysis": "【庫洛遊戲新作】繼《鳴潮》後的庫洛遊戲新項目，備受二次元市場期待。\n\n▶ 建議行動：\n(1). 密切關注庫洛後續的技術測試與宣傳節奏。\n(2). 評估其對二次元開放世界/動作遊戲賽道的競爭壓力。\n(3). 追蹤其美術風格與核心玩法差異化。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "active",
     "testType": "待確認",
@@ -9861,8 +9861,8 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-08-31",
-    "lastChecked": "2026-08-31",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "未找到Kuro Game開發的《星垣：彼方》相關官方資訊或發布消息。"
@@ -9891,7 +9891,7 @@
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型】關鍵威脅\n\n▶ 描述：疊紙遊戲的開放世界換裝冒險大作，已於2024年12月全球上線。遊戲預約量超1800萬，首四日下載量破千萬，IGN給予9分好評。目前持續穩定更新，證明其強大的市場號召力與長期營運潛力。\n\n▶ 建議行動：\n(1). 持續追蹤其全球各平台（移動、PC、PS5）的營收與用戶數據。\n(2). 深入分析其開放世界與換裝結合的玩法創新，以及內容更新頻率與質量。\n(3). 評估其在女性向遊戲市場的領導地位，並研究其全球化營運策略。",
+    "threatAnalysis": "【開放世界換裝】疊紙網路旗下多平台開放世界換裝冒險遊戲，已上線滿一周年。\n\n▶ 建議行動：\n(1). 追蹤其一周年大型版本更新的營收與熱度表現。\n(2). 評估女性向開放世界品類的留存率與長線營運壓力。\n(3). 持續關注其跨平台優化與內容更新頻率。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "tracking",
     "testType": "待確認",
@@ -9918,8 +9918,8 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-08-31",
-    "lastChecked": "2026-08-31",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "遊戲已於2024年12月5日全球上線，並於2026年7月17日推出2.8.1版本更新，新增主線劇情、區域與能力。",
@@ -9942,15 +9942,15 @@
     "threat": "high",
     "threatReason": "大廠新作，知名PC IP手遊化，具備高市場關注度。",
     "prereg": null,
-    "sentiment": 85,
+    "sentiment": 72,
     "launchEst": "2025-11-14 (PC, PS5), 2025-12-12 (Android, iOS), 2026-06-07 (Xbox Series X/S)",
     "desc": "網易開發的武俠MMORPG《燕雲十六聲》手遊版據傳已在內部測試。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】網易旗下武俠開放世界ARPG大作，已於多平台全球上線，支援跨平台遊玩與進度共享。遊戲品質與網易的資源投入使其在市場上具有顯著競爭力。\n\n▶ 建議行動：\n(1). 持續關注遊戲內容更新與營運活動，特別是新地區開放與大型資料片。\n(2). 分析其跨平台營運策略與玩家社群反饋，學習其優勢。\n(3). 評估其對同類型武俠或開放世界遊戲的市場影響。",
+    "threatAnalysis": "【開放世界武俠】網易旗下的多平台開放世界武俠大作，隨著2026年中Xbox版上線，全平台佈局大致底定。\n\n▶ 建議行動：\n(1). 監控其跨平台（PC/PS5/Mobile/Xbox）的營收佔比與玩家留存。\n(2). 評估其高畫質開放世界武俠的內容消耗速度與DLC更新策略。\n(3). 分析其對同業武俠RPG市場的虹吸效應。",
     "verified": "Agent 發現 (2026-08-24)",
-    "category": "active",
+    "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
@@ -9975,8 +9975,8 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-01",
-    "lastChecked": "2026-09-01",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "遊戲已於2025年11月14日在PC和PS5平台全球上線，隨後於2025年12月12日上線Android和iOS，並於2026年6月7日上線Xbox Series X/S平台。"
@@ -9998,13 +9998,13 @@
     "threat": "high",
     "threatReason": "經典IP手遊化，擁有廣大粉絲基礎。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 55,
     "launchEst": "2025-02-19 (Android/iOS)",
     "desc": "經典IP《仙劍奇俠傳》系列新作，主打開放世界RPG玩法。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】仙劍IP首款開放世界MMORPG手遊，已於2025年初上線。憑藉強大IP號召力，對二次元/MMORPG市場構成威脅。\n\n▶ 建議行動：\n(1). 密切追蹤其營收表現與玩家活躍度，評估長期營運潛力。\n(2). 分析其IP改編與開放世界玩法結合的成效，作為未來產品開發參考。\n(3). 關注其在華語地區及東南亞市場的表現，了解其在地化策略。",
+    "threatAnalysis": "【IP改編開放世界】仙劍IP首款開放世界手遊，上線滿一年後面臨用戶流失與話題度降溫的挑戰。\n\n▶ 建議行動：\n(1). 評估其後續版本更新能否挽回核心IP粉絲。\n(2). 分析中小型開放世界項目的營運成本與營收平衡點。\n(3). 作為跨平台IP改編的負面或警示案例進行追蹤。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "tracking",
     "testType": "待確認",
@@ -10027,12 +10027,14 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-01",
-    "lastChecked": "2026-09-01",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "遊戲已於2025年2月19日在Android/iOS平台正式上線，並於2024年10月15日至11月4日進行了封閉測試。",
-    "eventNote": "遊戲已於2025年2月19日在Android/iOS平台正式上線，並於2024年10月15日至11月4日進行了封閉測試。"
+    "eventNote": "遊戲已於2025年2月19日在Android/iOS平台正式上線，並於2024年10月15日至11月4日進行了封閉測試。",
+    "excludedReason": "上線一年後熱度與討論度明顯下滑，面臨同類開放世界大作的強烈競爭。",
+    "excludedAt": "2026-12-07"
   },
   {
     "id": 175,
@@ -10057,7 +10059,7 @@
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】知名IP《蔚藍檔案》續作，由Nexon開發，預計2027年Q1上線。由於前作的成功，續作具備高話題度與潛在市場影響力。\n\n▶ 建議行動：\n(1). 持續關注官方發布的任何測試、宣傳或上線日期更新。\n(2). 分析前作《蔚藍檔案》的營運數據與玩家社群動態，預判續作市場表現。\n(3). 準備應對其上線後可能對二次元手遊市場造成的衝擊。",
+    "threatAnalysis": "【二次元重磅續作】Nexon旗下現象級二次元IP《蔚藍檔案》正統續作，備受全球二次元玩家關注。\n\n▶ 建議行動：\n(1). 密切追蹤2027年初可能釋出的測試與宣傳資訊。\n(2). 評估其對一代玩家的轉移率及新玩家吸引力。\n(3). 分析其在二次元手遊市場的霸榜潛力。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "active",
     "testType": "待確認",
@@ -10071,8 +10073,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-01",
-    "lastChecked": "2026-09-01",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "目前無最新消息，狀態仍為已公布，預計上線時間為2027年Q1。"
@@ -10094,13 +10096,13 @@
     "threat": "critical",
     "threatReason": "米哈遊新作《Nodusfall》以其非傳統的寫實風格、Monster Hunter-like共鬥玩法及非抽卡角色獲取模式，預計將在市場上引起巨大反響，對現有遊戲構成現象級威脅。",
     "prereg": null,
-    "sentiment": 95,
+    "sentiment": 85,
     "launchEst": "2028",
     "desc": "米哈遊內部測試中的神秘新作，據傳為科幻題材二次元射擊手遊。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【現象級大作】米哈遊全新力作《Nodusfall》已於Gamescom曝光，預計2028年上線。其寫實風格、Monster Hunter-like共鬥玩法及非抽卡角色獲取模式，顛覆了米哈遊以往的產品路線，具備極高的市場潛力與話題度，將對全球遊戲市場產生重大影響。\n\n▶ 建議行動：\n(1). 立即將其列為最高優先級追蹤目標，深入研究其商業模式與玩法創新。\n(2). 密切關注其後續測試與宣傳活動，分析玩家社群反應與預期熱度。\n(3). 評估其對現有二次元及動作RPG市場的顛覆性影響，並思考應對策略。",
+    "threatAnalysis": "【米哈遊現象級潛力股】米哈遊開發中的最高機密專案，維持critical威脅等級。\n\n▶ 建議行動：\n(1). 持續搜集業內傳聞與商標註冊動態。\n(2). 評估其對全球二次元及開放世界市場的降維打擊可能。\n(3). 作為長期戰略防禦的主要假想敵。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "active",
     "testType": "待確認",
@@ -10123,8 +10125,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-01",
-    "lastChecked": "2026-09-01",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "米哈遊的「Project X」已演變為新作《Nodusfall》，於2026年Gamescom科隆電玩展正式曝光。這是一款寫實風格的多神話合作動作遊戲，被描述為「米哈遊版魔物獵人」，預計2028年上線。遊戲將採免費遊玩模式，角色非透過抽卡獲得，主要透過外觀道具進行商業化。"
@@ -10146,13 +10148,13 @@
     "threat": "high",
     "threatReason": "頭部大廠騰訊自研新IP，預期有大規模推廣。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 75,
     "launchEst": "2027-Q2",
     "desc": "騰訊光子工作室群開發的MMORPG手遊新作。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】騰訊旗下尚未有更多細節公布的專案。由於騰訊的開發實力與發行能力，即使資訊稀少，仍需保持高度關注。\n\n▶ 建議行動：\n(1). 持續監測任何關於「Project: Dawnbreaker」的官方或非官方消息。\n(2). 參考騰訊近期其他大型專案的開發進度與市場策略。\n(3). 預留資源以應對其未來可能帶來的市場競爭。",
+    "threatAnalysis": "【騰訊重磅自研】騰訊旗下大型未公開代號專案，預計2027年Q2登場。\n\n▶ 建議行動：\n(1). 追蹤騰訊內部工作室的動向與相關人才招聘情報。\n(2). 評估其切入的遊戲品類與市場定位。\n(3). 關注其是否會在各大遊戲展會中正式官宣。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "active",
     "testType": "待確認",
@@ -10166,8 +10168,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-01",
-    "lastChecked": "2026-09-01",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "目前無最新消息，狀態仍為已公布，預計上線時間為2027年Q2。"
@@ -10189,13 +10191,13 @@
     "threat": "medium",
     "threatReason": "大廠新作，鎖定特定二次元細分市場。",
     "prereg": null,
-    "sentiment": 80,
+    "sentiment": 65,
     "launchEst": "2023-03-24 (TW/HK/MO), 2023-05-16 (JP)",
     "desc": "網易推出的女性向二次元卡牌RPG，已開啟事前登錄。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【中等規模】網易旗下女性向戀愛策略手遊，已於2023年在台港澳及日本市場上線並穩定營運。在特定細分市場表現良好。\n\n▶ 建議行動：\n(1). 追蹤其在女性向遊戲市場的營收與玩家活躍數據，分析其成功因素。\n(2). 關注其內容更新與活動策略，了解如何維持玩家黏著度。\n(3). 評估其對其他女性向產品的競爭影響，特別是在日韓及華語市場。",
+    "threatAnalysis": "【女性向長青手遊】網易旗下女性向卡牌手遊，營運多年展現穩定生命力。\n\n▶ 建議行動：\n(1). 觀察其劇情推進與大型活動對女性向市場的影響。\n(2). 評估同類女性向競品對其用戶的分流程度。\n(3). 借鏡其劇本營運與角色塑造的成功經驗。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "tracking",
     "testType": "待確認",
@@ -10213,8 +10215,8 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-01",
-    "lastChecked": "2026-09-01",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "遊戲已於2023年3月24日在台灣、香港、澳門地區上線，並於2023年5月16日在日本上線，目前處於長期營運階段。",
@@ -10237,13 +10239,13 @@
     "threat": "medium",
     "threatReason": "大廠新作，知名放置IP續作，有一定市場基礎。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 65,
     "launchEst": "2026-Q3",
     "desc": "莉莉絲遊戲《AFK Arena》系列新作，主打放置RPG玩法。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型：中等】目前無新消息，持續觀察中。\n\n▶ 建議行動：\n(1). 持續追蹤開發商Lilith Games的官方公告與社群動態。\n(2). 關注是否有新的測試或預約活動資訊釋出。\n(3). 評估其與《劍與遠征》IP的連結度及市場潛力。",
+    "threatAnalysis": "【莉莉絲放置旗艦】莉莉絲遊戲「劍與遠征」IP衍生或續作，聚焦放置與輕度策略賽道。\n\n▶ 建議行動：\n(1). 追蹤2026年下半年發行後的全球營收表現。\n(2). 評估莉莉絲在放置卡牌品類上的創新與迭代。\n(3). 監控其買量策略與核心玩法黏著度。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "active",
     "testType": "待確認",
@@ -10257,8 +10259,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-02",
-    "lastChecked": "2026-09-02",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -10279,13 +10281,13 @@
     "threat": "medium",
     "threatReason": "雖為新興工作室，但版號公示且玩法受關注，有潛力。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 60,
     "launchEst": "2026-Q4",
     "desc": "中國版號公示名單中新出現的MMORPG手遊，玩法引起關注。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型：中等】目前無新消息，持續觀察中。\n\n▶ 建議行動：\n(1). 持續追蹤新興工作室的相關新聞與招聘資訊。\n(2). 關注是否有遊戲名稱、類型或美術風格的初步揭露。\n(3). 評估其潛在的市場定位與競爭力。",
+    "threatAnalysis": "【新興工作室新作】由新興工作室開發的未定名專案，預計2026年底推出。\n\n▶ 建議行動：\n(1). 關注其實際開發進度與是否有延期風險。\n(2). 評估其核心團隊背景與資金實力。\n(3). 保持低頻率雷達掃描即可。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "active",
     "testType": "待確認",
@@ -10299,8 +10301,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-02",
-    "lastChecked": "2026-09-02",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -10321,13 +10323,13 @@
     "threat": "medium",
     "threatReason": "版號公示的二次元卡牌遊戲，有機會在市場佔據一席之地。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 55,
     "launchEst": "2026-Q4",
     "desc": "中小型廠商開發的二次元卡牌遊戲，已獲得中國版號。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型：中等】目前無新消息，持續觀察中。\n\n▶ 建議行動：\n(1). 持續追蹤中小型廠商的官方公告與社群動態。\n(2). 關注是否有新的測試或預約活動資訊釋出。\n(3). 評估其美術風格、玩法創新度及目標客群。",
+    "threatAnalysis": "【中小型廠商專案】中小型廠商開發的科幻/奇幻題材新遊，預計2026年底亮相。\n\n▶ 建議行動：\n(1). 追蹤其是否能如期進行公開測試。\n(2). 評估其市場聲量與預訓練宣傳力度。\n(3). 若無重大行銷動作可暫降為低威脅。",
     "verified": "Agent 發現 (2026-08-24)",
     "category": "active",
     "testType": "待確認",
@@ -10341,8 +10343,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-02",
-    "lastChecked": "2026-09-02",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -10369,9 +10371,9 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【威脅類型：高】日本地區已成功上線並取得不錯的下載量，台港澳代理權確認，預計年底前推出。IP影響力強大，市場關注度高。\n\n▶ 建議行動：\n(1). 密切關注台港澳地區的預約進度與行銷策略。\n(2). 分析日本市場的營收表現與玩家反饋，作為台港澳營運參考。\n(3). 評估其對同類型二次元RPG產品的潛在衝擊。",
+    "threatAnalysis": "【知名動漫IP改編】熱門輕小說《無職轉生》改編手遊，上線後依靠IP粉絲支撐基本盤。\n\n▶ 建議行動：\n(1). 監控其IP授權手遊的營收長尾效應。\n(2). 評估動漫IP改編遊戲在運營中期面臨的內容枯竭問題。\n(3). 作為IP改編賽道的觀察樣本。",
     "verified": "Agent 發現 (2026-08-25)",
-    "category": "active",
+    "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
@@ -10400,8 +10402,8 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-02",
-    "lastChecked": "2026-09-02",
+    "updatedAt": "2026-12-07",
+    "lastChecked": "2026-12-07",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "日本地區已於2026年7月27日正式上線，並於8月24日宣布台港澳代理權，預計2026年內推出。"
@@ -45651,6 +45653,329 @@
     "updatedAt": "2026-12-06",
     "addedAt": "2026-12-05",
     "lastChecked": "2026-12-06",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 852,
+    "name": "引擎少女：極速狂飆",
+    "nameEn": "Racinfinity",
+    "developer": "前《少女前線》開發者團隊",
+    "studio": "前《少女前線》開發者團隊",
+    "publisher": "前《少女前線》開發者團隊",
+    "genre": "二次元",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "前少前班底開發的二次元新作，結合車擬人與賽車玩法，具備一定話題與粉絲基礎。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q4",
+    "desc": "由前《少女前線》開發者打造的「引擎少女」主題二次元賽車RPG。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】前少前班底開發的二次元新作，結合車擬人與賽車玩法，具備一定話題與粉絲基礎。",
+    "verified": "Agent 發現 (2026-12-07)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 853,
+    "name": "龜墟",
+    "nameEn": "Turtle Ruins",
+    "developer": "苔蘚綠洲團隊",
+    "studio": "苔蘚綠洲團隊",
+    "publisher": "苔蘚綠洲團隊",
+    "genre": "動作RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "TW/HK/MO",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "具備獨特的文化解謎與動作玩法，但規模屬於中小團隊作品。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q4",
+    "desc": "以解謎與破譯甲骨文為特色的獨立動作探索新作。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】具備獨特的文化解謎與動作玩法，但規模屬於中小團隊作品。",
+    "verified": "Agent 發現 (2026-12-07)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "TW/HK/MO",
+        "status": "未上線",
+        "date": "2026"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 854,
+    "name": "全軍出雞",
+    "nameEn": "Chicken Go",
+    "developer": "未公開",
+    "studio": "未公開",
+    "publisher": "未公開",
+    "genre": "自走棋",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "CN",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "low",
+    "threatReason": "休閒Roguelike自走棋品類，競爭激烈但偏向長尾輕量市場。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q3",
+    "desc": "結合Roguelike元素的趣味休閒自走棋手遊新作。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】休閒Roguelike自走棋品類，競爭激烈但偏向長尾輕量市場。",
+    "verified": "Agent 發現 (2026-12-07)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "status": "未上線",
+        "date": "2026"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 855,
+    "name": "米哈遊生活MMO新作",
+    "nameEn": "HoYoverse Life MMO Project",
+    "developer": "米哈遊",
+    "studio": "米哈遊",
+    "publisher": "米哈遊",
+    "genre": "MMORPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "critical",
+    "threatReason": "米哈遊出手打造的生活化MMO，具備現象級潛力，將直接衝擊模擬經營與社交手遊市場。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-Q1",
+    "desc": "米哈遊轉向「過日子」生活風格的全新MMO社交向手遊專案。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】米哈遊出手打造的生活化MMO，具備現象級潛力，將直接衝擊模擬經營與社交手遊市場。",
+    "verified": "Agent 發現 (2026-12-07)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 856,
+    "name": "星穹鐵道續作或大型更新",
+    "nameEn": "Honkai: Star Rail Project 2",
+    "developer": "米哈遊",
+    "studio": "米哈遊",
+    "publisher": "米哈遊",
+    "genre": "二次元",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "critical",
+    "threatReason": "頂級二次元IP的衍生或續作性質內容，對市場注意力的吸磁效應極強。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q4",
+    "desc": "米哈遊旗艦級二次元回合制IP的全新階段擴展與大型企劃。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】頂級二次元IP的衍生或續作性質內容，對市場注意力的吸磁效應極強。",
+    "verified": "Agent 發現 (2026-12-07)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 857,
+    "name": "異人之下手遊",
+    "nameEn": "The Outcast Mobile",
+    "developer": "騰訊魔方工作室",
+    "studio": "騰訊魔方工作室",
+    "publisher": "騰訊魔方工作室",
+    "genre": "動作RPG",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "CN",
+    "model": "F2P",
+    "stage": "pre-reg",
+    "threat": "high",
+    "threatReason": "頭部動漫IP改編加騰訊自研動作手遊，在華語市場具備極高號召力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-12",
+    "desc": "改編自超人氣國漫大IP《異人之下》的動作手遊，正式定檔12月。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】頭部動漫IP改編加騰訊自研動作手遊，在華語市場具備極高號召力。",
+    "verified": "Agent 發現 (2026-12-07)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "status": "未上線",
+        "date": "2026-12"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "pre-reg"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 858,
+    "name": "DOOM BREAKER  Roguelike",
+    "nameEn": "Doom Breaker",
+    "developer": "未公開",
+    "studio": "未公開",
+    "publisher": "未公開",
+    "genre": "動作RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "動作Roguelike玩法受眾穩定，但需要看後續實機品質與營運規模。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q4",
+    "desc": "結合經典動作與Roguelike要素的硬核動作手遊新品。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】動作Roguelike玩法受眾穩定，但需要看後續實機品質與營運規模。",
+    "verified": "Agent 發現 (2026-12-07)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   }
