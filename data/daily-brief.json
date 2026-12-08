@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-07T08:42:03.026923+00:00",
-  "fetchCount": 207,
+  "lastUpdated": "2026-12-08T11:03:43.202947+00:00",
+  "fetchCount": 208,
   "items": [
+    {
+      "id": "brief-20261208-4135ced7",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "麻枝准離世",
+      "detail": "知名劇本家麻枝准因咽喉癌病逝，享年52歲。",
+      "action": "哀悼與回顧經典",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
+    },
+    {
+      "id": "brief-20261208-9fd3160b",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "漫威金鋼狼更新",
+      "detail": "PS5版推出12月更新，追加擴充戰鬥與永久死亡模式。",
+      "action": "立即下載更新",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
+    },
+    {
+      "id": "brief-20261208-5d6cb1d6",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "鬥陣特攻與異塵餘生合作",
+      "detail": "第6賽季明日登場，將聯動異塵餘生並加入新英雄。",
+      "action": "準備迎接新賽季",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
+    },
     {
       "id": "brief-20261207-08c58ac8",
       "priority": "urgent",
@@ -157,70 +190,37 @@
       "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
     },
     {
-      "id": "brief-20261202-a17a9bff",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "台灣霹靂火Re:Burn發售",
-      "detail": "經典八點檔改編互動遊戲Steam上線，專業台語配音。",
-      "action": "立即前往Steam購買",
+      "id": "brief-20261208-93b4f203",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "鬼武者銷量破2百萬",
+      "detail": "劍鬥動作遊戲全球銷售突破200萬套，系列達1100萬。",
+      "action": "關注後續慶祝活動",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
     },
     {
-      "id": "brief-20261202-0ddb5d99",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "深海迷航2焦油迷航上線",
-      "detail": "搶先體驗首波大型改版，探索全新海底與外星生物。",
-      "action": "更新遊戲體驗新內容",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
-    },
-    {
-      "id": "brief-20261202-5fee6b21",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "天堂經典版特里亞上線",
-      "detail": "Season2首篇章節與原創職業盜賊同步登場。",
-      "action": "登入遊戲體驗新職業",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
-    },
-    {
-      "id": "brief-20261202-a321af45",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "漫威瞬戰超能新賽季",
-      "detail": "推出靈感源自末日崛起的解放賽季與雙人卡牌。",
-      "action": "登入遊戲解鎖新卡牌",
+      "id": "brief-20261208-a5879fb2",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "無限大預告與預購",
+      "detail": "都市開放世界RPG公開8分鐘預告，PS5開放預購。",
+      "action": "預購遊戲",
       "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-02T21:47:37.585260+00:00"
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
     },
     {
-      "id": "brief-20261201-2dc88a50",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "Higame（新發現・高威脅）",
-      "detail": "騰訊大廠的3A級開放世界RPG新作，雖然處於早期開發階段，但潛力巨大。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "官方公告/新聞報導",
-      "fetchedAt": "2026-12-01T16:25:01.341501+00:00"
-    },
-    {
-      "id": "brief-20261201-d3a845c3",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "雷頓教授新三部曲",
-      "detail": "新作12/10發售，日野晃博宣布打造全新三部曲",
-      "action": "關注新作發售",
+      "id": "brief-20261208-d139b248",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "喋血復仇2現蹤",
+      "detail": "SteamDB出現封測頁面，外界猜測將於TGA發表。",
+      "action": "關注TGA最新消息",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-01T16:20:58.005948+00:00"
+      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
     }
   ]
 }
