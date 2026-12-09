@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-08T11:03:43.202947+00:00",
-  "fetchCount": 208,
+  "lastUpdated": "2026-12-09T11:46:37.304446+00:00",
+  "fetchCount": 209,
   "items": [
+    {
+      "id": "brief-20261209-80c2d803",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "米哈遊UE5二游大作（新發現・高威脅）",
+      "detail": "米哈遊技術力升級至UE5的次世代二游旗艦，對整體二次元市場具備極大降維打擊威脅。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-09T11:46:37.304446+00:00"
+    },
+    {
+      "id": "brief-20261209-c1b16666",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "無限速（新發現・高威脅）",
+      "detail": "前少前核心團隊操刀，賽車結合美少女二游概念具備話題性與強大潛力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-09T11:46:37.304446+00:00"
+    },
+    {
+      "id": "brief-20261209-4290601d",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "巫師 4 商城頁面外流",
+      "detail": "Xbox商城無預警上架巫師4隨即關閉，預料TGA將正式公開。",
+      "action": "關注TGA直播",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-09T11:46:19.945315+00:00"
+    },
+    {
+      "id": "brief-20261209-47e753f5",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "鬥陣特攻 S6 暗影迷蹤",
+      "detail": "推出新賽季與偵探英雄哈德遜，舉辦耶誕歡慶活動。",
+      "action": "立即登入遊玩",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-09T11:46:19.945315+00:00"
+    },
     {
       "id": "brief-20261208-4135ced7",
       "priority": "urgent",
@@ -157,70 +201,26 @@
       "fetchedAt": "2026-12-04T01:16:54.622033+00:00"
     },
     {
-      "id": "brief-20261204-9e5fcaa5",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "雷射超人重製版上市",
-      "detail": "經典橫向卷軸動作遊戲重製版《雷射超人：傳奇重述》今日正式上市。",
-      "action": "立即購買體驗經典",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
-    },
-    {
-      "id": "brief-20261204-0449a17e",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "異度神劍3NS2版發售",
-      "detail": "《異度神劍 3 Nintendo Switch 2 Edition》盒裝與下載版正式發售。",
-      "action": "購買NS2升級版",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
-    },
-    {
-      "id": "brief-20261204-6a4c121c",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "傑仕登自研ARPG定海",
-      "detail": "傑仕登首款山海經背景的ARPG《定海》於今日正式上市。",
-      "action": "支援國產新作開玩",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-04T01:16:35.679265+00:00"
-    },
-    {
-      "id": "brief-20261208-93b4f203",
+      "id": "brief-20261209-db98e713",
       "priority": "watch",
       "icon": "👁",
-      "title": "鬼武者銷量破2百萬",
-      "detail": "劍鬥動作遊戲全球銷售突破200萬套，系列達1100萬。",
-      "action": "關注後續慶祝活動",
+      "title": "台北電玩展 2027 規劃",
+      "detail": "商務區首度推出AI及歐美遊戲專區，1月南港展覽館登場。",
+      "action": "購票參觀",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
+      "fetchedAt": "2026-12-09T11:46:19.945315+00:00"
     },
     {
-      "id": "brief-20261208-a5879fb2",
+      "id": "brief-20261209-ce047c0d",
       "priority": "watch",
       "icon": "👁",
-      "title": "無限大預告與預購",
-      "detail": "都市開放世界RPG公開8分鐘預告，PS5開放預購。",
-      "action": "預購遊戲",
-      "platform": "mobile",
-      "source": "4Gamers",
-      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
-    },
-    {
-      "id": "brief-20261208-d139b248",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "喋血復仇2現蹤",
-      "detail": "SteamDB出現封測頁面，外界猜測將於TGA發表。",
-      "action": "關注TGA最新消息",
+      "title": "異形三部曲 決定版",
+      "detail": "重現1996年經典FPS，Nightdive將於2027年推出。",
+      "action": "加入願望清單",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
+      "fetchedAt": "2026-12-09T11:46:19.945315+00:00"
     }
   ]
 }

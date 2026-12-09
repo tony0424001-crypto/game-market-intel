@@ -10782,15 +10782,15 @@
     "threat": "high",
     "threatReason": "經典手遊IP續作，擁有大量老玩家基礎，市場號召力強，有望吸引回憶向玩家。",
     "prereg": null,
-    "sentiment": 75,
+    "sentiment": 60,
     "launchEst": "2026-07-02",
     "desc": "經典橫版動作格鬥手遊《時空獵人》IP正統續作，已於2026年7月全平台公測。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【具體威脅】作為《時空獵人》IP的正統續作，已於中國市場全平台公測。憑藉經典IP的號召力及對核心玩法的復刻與升級，具備較強的市場競爭力。\n\n▶ 建議行動：\n(1). 追蹤其在中國市場的營收表現及玩家留存數據。\n(2). 分析其對老玩家的吸引力及新玩家的接受度。\n(3). 關注遊戲內容更新及運營活動。",
+    "threatAnalysis": "【IP情懷續作】經典橫版格鬥IP手遊化，上線後依靠核心老玩家情懷維持基本盤，但泛用戶留存面臨挑戰。\n\n▶ 建議行動：\n(1). 持續監控其版本更新頻率與付費活動力度。\n(2). 評估其對同品類橫版動作手遊的導流與分流影響。\n(3). 分析其在短視頻渠道的營銷投放規模。",
     "verified": "Agent 發現 (2026-08-25)",
-    "category": "active",
+    "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
@@ -10817,8 +10817,8 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-03",
-    "lastChecked": "2026-09-03",
+    "updatedAt": "2026-12-09",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "遊戲已於2026年7月2日全平台正式公測。"
@@ -10836,17 +10836,17 @@
     ],
     "region": "CN",
     "model": "F2P",
-    "stage": "pre-reg",
+    "stage": "live-ops",
     "threat": "critical",
     "threatReason": "國民級IP《王者榮耀》改編，由頭部大廠騰訊天美工作室群自研，具備多平台發行潛力及強大的用戶基礎。",
     "prereg": null,
-    "sentiment": 95,
+    "sentiment": 85,
     "launchEst": "2026-09-10",
     "desc": "由騰訊天美工作室群開發，基於《王者榮耀》IP的英雄策略對戰自走棋遊戲，主打局內策略對戰、公平競技，並全面創新了《王者模擬戰》的玩法體驗。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【現象級大作】騰訊天美工作室群基於《王者榮耀》IP打造的自走棋遊戲，全平台預約量已突破7000萬，顯示出極高的市場期待度。預計上線後將成為現象級產品。\n\n▶ 建議行動：\n(1). 密切關注遊戲上線後的市場表現、營收及用戶評價。\n(2). 分析其與《王者榮耀》的聯動效果及對玩家生態的影響。\n(3). 深入研究其玩法創新及競技潛力。",
+    "threatAnalysis": "【頂級IP戰術競技】藉助王者榮耀龐大用戶基礎切入自走棋/策略對戰賽道，初期熱度與自然流量極具破壞力。\n\n▶ 建議行動：\n(1). 密切追蹤其首發月的營收排名與活躍用戶留存曲線。\n(2). 分析其棋子英雄平衡性調整及賽季更新節奏。\n(3). 評估其對競品戰術策略遊戲的擠壓效應。",
     "verified": "版號雷達 (2026-08-25)",
     "category": "active",
     "testType": "待確認",
@@ -10873,13 +10873,17 @@
       {
         "date": "2026-09",
         "s": "pre-reg"
+      },
+      {
+        "date": "2026-12",
+        "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-03",
-    "lastChecked": "2026-09-03",
+    "updatedAt": "2026-12-09",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "版號公示",
-    "currentEvent": "遊戲預計於2026年9月10日正式上線，全平台預約人數已突破7000萬。"
+    "currentEvent": "遊戲已於2026年9月10日正式上線，基於王者榮耀強大IP與自走棋玩法擴展，市場關注度極高。"
   },
   {
     "id": 192,
@@ -10898,15 +10902,15 @@
     "threat": "high",
     "threatReason": "知名大廠莉莉絲遊戲開發，結合寵物養成與塔防玩法，已於台港澳市場開啟預約並確定上市日期。",
     "prereg": null,
-    "sentiment": 90,
+    "sentiment": 65,
     "launchEst": "2026-08-27",
     "desc": "由莉莉絲遊戲打造的彈珠寵物養成塔防手機遊戲，以「收集、進化與輕鬆陪伴」為核心，融合萌寵養成、彈珠檯彈射、直排式塔防及好友協力等玩法。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【具體威脅】莉莉絲遊戲推出的彈珠寵物養成塔防手遊，已在美國及台港澳地區成功上市，並取得不錯的市場成績。其獨特的玩法融合及可愛畫風吸引了大量玩家。\n\n▶ 建議行動：\n(1). 追蹤其在台港澳及美國市場的營收及玩家活躍數據。\n(2). 分析其彈珠與塔防玩法的結合效果及用戶反饋。\n(3). 關注其全球發行策略及後續版本更新。",
+    "threatAnalysis": "【莉莉絲輕度/副玩法創新】莉莉絲旗下偏休閒或副玩法融合的冒險產品，具備一定海外發行與買量優勢。\n\n▶ 建議行動：\n(1). 追蹤其海外及國內買量素材與投放渠道分佈。\n(2). 評估其核心玩法循環與長線留存表現。\n(3). 注意其是否會拓展更多地區發行計劃。",
     "verified": "版號雷達 (2026-08-25)",
-    "category": "active",
+    "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
@@ -10946,8 +10950,8 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-03",
-    "lastChecked": "2026-09-03",
+    "updatedAt": "2026-12-09",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "遊戲已於2026年8月27日在台港澳地區正式上市。 遊戲於2026年5月在美國上市後，曾榮獲iOS免費榜冠軍並攻佔多個市場暢銷榜前十名。"
@@ -11005,7 +11009,7 @@
     "platform": [
       "Mobile"
     ],
-    "region": "中國",
+    "region": "CN",
     "model": "F2P",
     "stage": "announced",
     "threat": "medium",
@@ -11017,7 +11021,7 @@
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【中等規模】騰訊旗下產品，但目前資訊較少。維持中等威脅評估。\n\n▶ 建議行動：\n(1). 密切關注其IP相關動態及遊戲開發進度。\n(2). 嘗試搜尋更多關於廣州光合互娛的資訊。",
+    "threatAnalysis": "【知名小說IP改編】依託爆款網文與影視劇IP改編，主打古風劇情與沉浸式體驗，核心受眾垂直。\n\n▶ 建議行動：\n(1). 觀察其宣發節奏與版號動態。\n(2). 評估其數值養成框架是否脫離傳統MMO或卡牌套路。\n(3). 追蹤核心書迷社群的輿論口碑。",
     "verified": "版號雷達 (2026-08-25)",
     "category": "active",
     "testType": "待確認",
@@ -11031,8 +11035,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-03",
-    "lastChecked": "2026-09-03",
+    "updatedAt": "2026-12-09",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -11047,19 +11051,19 @@
     "platform": [
       "Mobile"
     ],
-    "region": "中國",
+    "region": "CN",
     "model": "F2P",
     "stage": "announced",
     "threat": "medium",
     "threatReason": "知名卡牌遊戲IP《三國殺》的新作，擁有穩固的玩家基礎，但卡牌遊戲類型相對受眾較為固定。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 55,
     "launchEst": "待定",
     "desc": "基於經典《三國殺》IP的卡牌遊戲，由游卡網絡開發。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【中等規模】基於知名IP《三國殺》，但目前資訊較少。維持中等威脅評估。\n\n▶ 建議行動：\n(1). 關注游卡網絡的發行計畫及遊戲測試資訊。\n(2). 評估《三國殺》IP在手遊市場的持續影響力。",
+    "threatAnalysis": "【經典桌遊IP加速版】游卡網絡針對快節奏需求推出的三國殺衍生版本，旨在縮短對局時間、提升對戰頻率。\n\n▶ 建議行動：\n(1). 評估其對原生《三國殺》用戶的分流效果。\n(2). 觀察其商業化設計與免費玩家的平衡性。\n(3). 關注測試階段的勝率與對局流暢度反饋。",
     "verified": "版號雷達 (2026-08-25)",
     "category": "active",
     "testType": "待確認",
@@ -11073,8 +11077,8 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-03",
-    "lastChecked": "2026-09-03",
+    "updatedAt": "2026-12-09",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -11089,19 +11093,19 @@
     "platform": [
       "Mobile"
     ],
-    "region": "KR/TW",
+    "region": "KR/Global",
     "model": "F2P",
     "stage": "live-ops",
     "threat": "high",
     "threatReason": "經典PC線上遊戲IP改編，在韓國已取得百萬預約，預計在台灣市場有高關注度。",
     "prereg": null,
-    "sentiment": 80,
+    "sentiment": 50,
     "launchEst": "2025-10-28",
     "desc": "承襲經典線上遊戲《新天上碑》世界觀的武俠MMORPG手遊，已於韓國上市並將在台灣推出。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【具體威脅】繼承經典PC線上遊戲《天上碑》世界觀的MMORPG手遊，已在韓國成功上線並取得百萬預約。台灣地區也已確認推出，顯示其在亞洲市場的潛力。\n\n▶ 建議行動：\n(1). 追蹤其在韓國市場的長期營收及玩家活躍數據，評估其穩定性。\n(2). 密切關注台灣地區的上市進度及預約活動。\n(3). 分析其「零失敗成長」系統對玩家留存的影響。",
+    "threatAnalysis": "【懷舊武俠IP手遊】Playworks基於老牌端遊IP推出的續作，主打情懷與韓國及特定亞洲市場。\n\n▶ 建議行動：\n(1). 定期檢視其在韓國市場的營收榜單排名走勢。\n(2). 評估其長線內容更新能否支撐核心硬核玩家留存。\n(3). 監測是否有出海至港澳台或東南亞的明確計劃。",
     "verified": "Agent 發現 (2026-08-27)",
     "category": "tracking",
     "testType": "待確認",
@@ -11135,9 +11139,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-03",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-27",
-    "lastChecked": "2026-09-03",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "遊戲已於2025年10月28日在韓國正式上線。 台灣地區已確認將推出，目前正在進行在地化與測試準備。",
@@ -11160,13 +11164,13 @@
     "threat": "high",
     "threatReason": "知名二次元IP「初音未來」改編，具有廣大粉絲基礎，預期在日本市場有高關注度。",
     "prereg": null,
-    "sentiment": 85,
+    "sentiment": 65,
     "launchEst": "2026-Q3/Q4",
     "desc": "以初音未來等Piapro Characters為主題的全新手機音樂RPG，預計於2026年秋季在日本推出。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【具體威脅】基於知名IP初音未來，預計於2026年秋季在日本上市。作為音樂RPG的重製版，具備一定的粉絲基礎和市場期待。\n\n▶ 建議行動：\n(1). 密切關注其在日本市場的預約及上線表現。\n(2). 分析其遊戲玩法與前作的差異及創新點。\n(3). 關注是否有海外發行計畫。",
+    "threatAnalysis": "【頂級虛擬歌手IP】Crypton官方授權的初音未來系列遊戲重製/重構版本，二次元粉絲凝聚力極強。\n\n▶ 建議行動：\n(1). 追蹤日本地區事前登錄人數與官方社群動態。\n(2). 評估其核心玩法（音樂/卡牌/收集）對泛二次元用戶的吸引力。\n(3). 確認未來是否有全球或中台地區代理發行計劃。",
     "verified": "Agent 發現 (2026-08-27)",
     "category": "active",
     "testType": "待確認",
@@ -11199,9 +11203,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-03",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-27",
-    "lastChecked": "2026-09-03",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "遊戲預計於2026年秋季在日本iOS及Android平台上市。"
@@ -11223,13 +11227,13 @@
     "threat": "high",
     "threatReason": "網易大廠新作，創新「吃打撤」玩法，預期在中國市場有高關注度。",
     "prereg": null,
-    "sentiment": 80,
+    "sentiment": 70,
     "launchEst": "2027-Q1",
     "desc": "網易首款「吃打撤」玩法手遊，玩家與隊友狩獵魔物、收集寶藏並撤離。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【具體威脅】網易旗下Joker Studio開發的首款「吃打撤」手遊，已完成首輪測試。其獨特的玩法融合了撤離生存與MOBA元素，具備創新潛力。\n\n▶ 建議行動：\n(1). 密切關注後續測試及上線計畫。\n(2). 分析其「吃打撤」玩法的市場接受度及用戶反饋。\n(3). 評估其在網易產品線中的定位及資源投入。",
+    "threatAnalysis": "【網易Joker Studio懸疑/沉浸式大作】網易旗下特色工作室研發，主打獨特美術風格與劇情敘事體驗。\n\n▶ 建議行動：\n(1). 密切關注其技術測試（CBT）的玩家口碑與優化表現。\n(2). 評估其核心題材在商業市場上的變現潛力。\n(3). 追蹤上線前的宣發造勢與PV發布節奏。",
     "verified": "Agent 發現 (2026-08-27)",
     "category": "active",
     "testType": "待確認",
@@ -11258,9 +11262,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-03",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-27",
-    "lastChecked": "2026-09-03",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "遊戲已於2026年8月17日至8月23日在中國進行了首輪測試。"
@@ -11282,13 +11286,13 @@
     "threat": "high",
     "threatReason": "騰訊大廠與知名IP「穿越火線」結合，預期在中國市場有高關注度。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 75,
     "launchEst": "2027-Q1",
     "desc": "騰訊天美工作室研發的《穿越火線》IP新作，預計2026年推出測試版本。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【具體威脅】騰訊天美工作室群出品，基於知名IP《穿越火線》。目前無新資訊，維持高威脅評估。\n\n▶ 建議行動：\n(1). 持續關注官方發布的測試及上線資訊。\n(2). 深入研究《穿越火線》IP在手遊市場的影響力及用戶群體。",
+    "threatAnalysis": "【CFIP衍生射擊大作】騰訊天美工作室群操刀的CF系列全新重量級衍生作，具備強大競技基因與龐大潛在用戶群。\n\n▶ 建議行動：\n(1). 關注首輪封測或技術測試的招募訊息與實機反饋。\n(2). 評估其與現有《穿越火線：手遊》的差異化定位。\n(3). 追蹤其在FPS賽道上的電競生態佈局意向。",
     "verified": "Agent 發現 (2026-08-27)",
     "category": "active",
     "testType": "待確認",
@@ -11302,9 +11306,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-03",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-27",
-    "lastChecked": "2026-09-03",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -11325,13 +11329,13 @@
     "threat": "high",
     "threatReason": "騰訊大廠自研二次元開放世界大作，首測反響熱烈，TapTap預約量高且評分優異，市場期待度極高，預計上線時間提前至2026年下半年。",
     "prereg": null,
-    "sentiment": 85,
+    "sentiment": 75,
     "launchEst": "2026-Q4",
     "desc": "騰訊光子薩羅斯工作室研發的新作，預計2026年推出測試版本。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【具體威脅】騰訊光子薩羅斯工作室開發的《歸環》是一款備受矚目的時間循環開放世界二次元大作。遊戲在2026年3月底啟動PC端技術測試，並於4月底進行了為期四天的「一周目測試」，已於5月1日結束。目前遊戲已開啟官方預約，市場普遍預期將在2026年下半年開啟公測，較原定2027年Q1提前。遊戲憑藉其獨特的時間循環開放世界玩法、精美的二次元美術風格以及騰訊的強大發行能力，在TapTap上獲得了近30萬的預約量和9.5的高分，被社群譽為「原神殺手」或「二次元博德之門」，顯示出極高的市場潛力和話題度。\n\n▶ 建議行動：\n(1). 持續密切追蹤遊戲的後續測試、宣傳活動及確切上線日期。\n(2). 深入分析遊戲的測試報告與玩家反饋，特別是其時間循環機制、開放世界內容和戰鬥系統的創新點。\n(3). 評估其對目標市場同類競品的潛在衝擊，並制定相應的應對策略。",
+    "threatAnalysis": "【騰訊光子薩羅斯工作室次世代大作】二次元/科幻風格的高規格自研產品，具備衝擊全球二次元市場的潛力。\n\n▶ 建議行動：\n(1). 追蹤其上市進度與具體公測日期。\n(2). 評估其美術品質、世界觀塑造與競品（如米哈遊系列、末世風格產品）的競爭力。\n(3). 關注海外多平台同步發行（PC/Mobile）的適配與推廣策略。",
     "verified": "Agent 發現 (2026-08-27)",
     "category": "active",
     "testType": "待確認",
@@ -11358,9 +11362,9 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-09-05",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-27",
-    "lastChecked": "2026-09-05",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "「一周目測試」已於2026年5月1日結束，並預計於2026年下半年公測。"
@@ -11376,7 +11380,7 @@
     "platform": [
       "Mobile"
     ],
-    "region": "PC/Nintendo Switch 2/PS5 (預計中國大陸/全球)",
+    "region": "CN",
     "model": "F2P",
     "stage": "announced",
     "threat": "medium",
@@ -11388,7 +11392,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【中等規模】騰訊北極光工作室群自研的生活模擬遊戲，已於2026年3月進行首次技術測試，並確認將登陸PC、Nintendo Switch 2、PS5平台。遊戲美術風格獨特，玩法具備高自由度潛力，但目前仍處於早期階段，市場表現待觀察。\n\n▶ 建議行動：\n(1). 持續關注後續測試與市場反饋。\n(2). 評估其在生活模擬賽道的創新點與競爭力。\n(3). 追蹤其多平台發行策略。",
+    "threatAnalysis": "【騰訊北極光模擬經營/休閒新品】北極光工作室群打造的溫馨休閒向手遊，切入微觀世界或模擬經營賽道。\n\n▶ 建議行動：\n(1). 觀察其美術風格與核心社交、建造玩法。\n(2). 評估其對女性及泛休閒玩家群體的吸引力。\n(3). 關注後續測試時間表與渠道預約情況。",
     "verified": "Agent 發現 (2026-08-27)",
     "category": "active",
     "testType": "待確認",
@@ -11411,9 +11415,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-27",
-    "lastChecked": "2026-09-08",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "遊戲已於2026年3月19日開啟首次技術測試。"
@@ -11429,19 +11433,19 @@
     "platform": [
       "Mobile"
     ],
-    "region": "全球 (預計)",
+    "region": "Global",
     "model": "F2P",
     "stage": "announced",
     "threat": "high",
     "threatReason": "莉莉絲大廠新作，可能與知名IP《劍與遠征》相關，潛力高。",
     "prereg": null,
-    "sentiment": 75,
+    "sentiment": 70,
     "launchEst": "2027-Q1",
     "desc": "莉莉絲遊戲旗下新作，主打「空靈奇幻RPG」體驗。",
     "tags": [
       "官方公告"
     ],
-    "threatAnalysis": "【具體威脅】由Lilith Games開發的《劍與遠征》IP新作，預計2027年Q1上線。憑藉原IP的巨大成功和Lilith Games的研發實力，具備高度市場潛力。目前無新測試或上線資訊。\n\n▶ 建議行動：\n(1). 持續關注遊戲開發進度與宣傳活動。\n(2). 評估其對現有《劍與遠征》生態的影響。\n(3). 監測同類IP衍生遊戲的市場表現。",
+    "threatAnalysis": "【莉莉絲經典IP衍生休閒經營】將《劍與遠征》IP延伸至模擬經營/家園建造方向，利用成熟美術與龐大IP資產留住存量用戶。\n\n▶ 建議行動：\n(1). 評估其與放置卡牌本體的聯動引流機制。\n(2). 追蹤海外測試期間的留存數據與用戶反饋。\n(3). 分析其商業化（內購/廣告）模型。",
     "verified": "Agent 發現 (2026-08-27)",
     "category": "active",
     "testType": "待確認",
@@ -11455,9 +11459,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-27",
-    "lastChecked": "2026-09-08",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "官方公告"
   },
@@ -11472,7 +11476,7 @@
     "platform": [
       "Mobile"
     ],
-    "region": "全球 (預計)",
+    "region": "CN/Global",
     "model": "F2P",
     "stage": "announced",
     "threat": "critical",
@@ -11484,7 +11488,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【現象級大作】米哈遊新作，預計2027年Q1上線。鑒於米哈遊過往作品的現象級表現（如《原神》、《崩壞：星穹鐵道》），此遊戲自公布起即被視為市場上的「critical」威脅。目前無新測試或上線資訊。\n\n▶ 建議行動：\n(1). 密切關注遊戲公布的任何新消息，包括玩法、美術風格和世界觀。\n(2). 提前分析其潛在的目標用戶群與市場策略。\n(3). 準備應對其可能帶來的市場衝擊。",
+    "threatAnalysis": "【米哈遊現象級生活模擬大作】米哈遊入局模擬經營與開放世界社交賽道的重磅旗艦產品，市場統治力與話題度頂級。\n\n▶ 建議行動：\n(1). 全程緊盯其每次測試的資訊、實機表現與二創傳播熱度。\n(2). 評估其對現有模擬經營與派對遊戲市場（如動物森友會like、蛋仔派對等）的降維打擊效應。\n(3). 提前制定防禦性營銷或避開其鋒芒的排期策略。",
     "verified": "Agent 發現 (2026-08-27)",
     "category": "active",
     "testType": "待確認",
@@ -11498,9 +11502,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-27",
-    "lastChecked": "2026-09-08",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -11517,7 +11521,7 @@
       "Console",
       "Mobile"
     ],
-    "region": "全球 (預計)",
+    "region": "KR/Global",
     "model": "F2P",
     "stage": "announced",
     "threat": "high",
@@ -11529,7 +11533,7 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【具體威脅】Nexon Games (IO Division / RX Studio) 開發的遊戲，目前上線時間待定。Nexon作為大廠，其自研產品通常具備較高威脅等級。目前無新測試或上線資訊。\n\n▶ 建議行動：\n(1). 追蹤Nexon Games的官方公告與媒體報導。\n(2). 分析Nexon近期發行遊戲的市場表現。\n(3). 關注其是否會進行測試活動。",
+    "threatAnalysis": "【Nexon Games次世代自研大作】由Nexon旗下精銳團隊（IO Division / RX Studio）打造的高規格新IP，美術與玩法具備國際競爭力。\n\n▶ 建議行動：\n(1). 追蹤韓國 G-Star 或各大展會釋出的最新預告與實機試玩。\n(2). 評估其主打的玩法機制與目標海外市場定位。\n(3). 關注Nexon全球發行代理動向及跨平台（PC/Mobile）適配進度。",
     "verified": "Agent 發現 (2026-08-28)",
     "category": "active",
     "testType": "待確認",
@@ -11543,9 +11547,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-09",
     "addedAt": "2026-08-28",
-    "lastChecked": "2026-09-08",
+    "lastChecked": "2026-12-09",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -45994,5 +45998,187 @@
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "處於預計2026 Q4推出階段，未公開開發商持續推進中。"
+  },
+  {
+    "id": 859,
+    "name": "無限速",
+    "nameEn": "Limit Speed",
+    "developer": "前《少女前線》團隊 (散爆網絡前成員)",
+    "studio": "前《少女前線》團隊 (散爆網絡前成員)",
+    "publisher": "前《少女前線》團隊 (散爆網絡前成員)",
+    "genre": "二次元/抽卡",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "CN",
+    "model": "F2P",
+    "stage": "cbt",
+    "threat": "high",
+    "threatReason": "前少前核心團隊操刀，賽車結合美少女二游概念具備話題性與強大潛力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q4",
+    "desc": "由前《少女前線》開發團隊打造的全新二次元動作品牌，將名車化身為輪滑美少女進行飆速與打怪。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】前少前核心團隊操刀，賽車結合美少女二游概念具備話題性與強大潛力。",
+    "verified": "Agent 發現 (2026-12-09)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "status": "封測中",
+        "date": "2026-03"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "cbt"
+      }
+    ],
+    "updatedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 860,
+    "name": "米哈遊UE5二游大作",
+    "nameEn": "HoYoverse UE5 Anime Project",
+    "developer": "米哈遊",
+    "studio": "米哈遊",
+    "publisher": "米哈遊",
+    "genre": "二次元/抽卡",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "critical",
+    "threatReason": "米哈遊技術力升級至UE5的次世代二游旗艦，對整體二次元市場具備極大降維打擊威脅。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-Q2",
+    "desc": "採用 Unreal Engine 5 打造的米哈遊次世代超大型二次元大世界抽卡手遊新作。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】米哈遊技術力升級至UE5的次世代二游旗艦，對整體二次元市場具備極大降維打擊威脅。",
+    "verified": "Agent 發現 (2026-12-09)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 861,
+    "name": "無敵天下",
+    "nameEn": "Unrivaled Under The Sun",
+    "developer": "知名獨立/二次元工作室",
+    "studio": "知名獨立/二次元工作室",
+    "publisher": "知名獨立/二次元工作室",
+    "genre": "動作 RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "動漫風動作RPG定位明確，但多平台發行尚待手遊化進一步確認。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-Q1",
+    "desc": "動漫風格的清版動作RPG遊戲，結合流暢的連段與二次元角色美術設計。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】動漫風動作RPG定位明確，但多平台發行尚待手遊化進一步確認。",
+    "verified": "Agent 發現 (2026-12-09)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 862,
+    "name": "冰封命運之下",
+    "nameEn": "Under the Frozen Fate",
+    "developer": "海外獨立團隊",
+    "studio": "海外獨立團隊",
+    "publisher": "海外獨立團隊",
+    "genre": "動作 RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "low",
+    "threatReason": "獨立2.5D橫版動作遊戲，偏向小眾精品路線。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-Q2",
+    "desc": "蒸汽朋克風格的2.5D銀河惡魔城動作冒險手遊新作，主打精緻美術與探索。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】獨立2.5D橫版動作遊戲，偏向小眾精品路線。",
+    "verified": "Agent 發現 (2026-12-09)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
   }
 ]
