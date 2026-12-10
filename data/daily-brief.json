@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-09T11:46:37.304446+00:00",
-  "fetchCount": 209,
+  "lastUpdated": "2026-12-10T14:39:34.149953+00:00",
+  "fetchCount": 210,
   "items": [
+    {
+      "id": "brief-20261210-39e20d1c",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "王國之心 4 TGA亮相",
+      "detail": "多款迪士尼IP改編遊戲宣傳影片曝光。",
+      "action": "關注TGA最新動態",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-10T14:39:34.149953+00:00"
+    },
     {
       "id": "brief-20261209-80c2d803",
       "priority": "urgent",
@@ -157,70 +168,59 @@
       "fetchedAt": "2026-12-07T08:41:46.228961+00:00"
     },
     {
-      "id": "brief-20261206-41b017a0",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "Steam營收罕見負成長",
-      "detail": "受GTA6發售影響，Steam11月營收首度負成長。",
-      "action": "關注市場動態",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
-    },
-    {
-      "id": "brief-20261206-fc685002",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "仙劍重製版新作公開",
-      "detail": "仙劍四重製版明年5月上市，並確認開發仙劍三。",
-      "action": "加入願望清單",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-06T07:55:03.781636+00:00"
-    },
-    {
-      "id": "brief-20261205-4877e1b4",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "澤水困預計一月登陸",
-      "detail": "視覺小說教育遊戲澤水困開放試玩，預計1月登上多平台。",
-      "action": "關注手遊推出",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-05T08:09:03.013948+00:00"
-    },
-    {
-      "id": "brief-20261204-d84818d7",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "丹豪瑟開放世界新作（新發現・高威脅）",
-      "detail": "由 GTA 核心編劇領銜打造的大型開放世界，發行規模與話題性極高。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-04T01:16:54.622033+00:00"
-    },
-    {
-      "id": "brief-20261209-db98e713",
+      "id": "brief-20261210-39fe8c93",
       "priority": "watch",
       "icon": "👁",
-      "title": "台北電玩展 2027 規劃",
-      "detail": "商務區首度推出AI及歐美遊戲專區，1月南港展覽館登場。",
-      "action": "購票參觀",
+      "title": "音速小子4預告公開",
+      "detail": "真人電影確定2027年3月在台上映。",
+      "action": "觀看最新預告片",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-09T11:46:19.945315+00:00"
+      "fetchedAt": "2026-12-10T14:39:34.149953+00:00"
     },
     {
-      "id": "brief-20261209-ce047c0d",
+      "id": "brief-20261210-85dd4a1e",
       "priority": "watch",
       "icon": "👁",
-      "title": "異形三部曲 決定版",
-      "detail": "重現1996年經典FPS，Nightdive將於2027年推出。",
-      "action": "加入願望清單",
+      "title": "鹽與褻瀆首度亮相",
+      "detail": "Ska Studios新作主打格擋反擊。",
+      "action": "期待2027年發售",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-09T11:46:19.945315+00:00"
+      "fetchedAt": "2026-12-10T14:39:34.149953+00:00"
+    },
+    {
+      "id": "brief-20261210-02a317cc",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "星際大戰重製版曝光",
+      "detail": "微軟商城提前釋出新宣傳影片與畫面。",
+      "action": "查看商店頁面",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-10T14:39:34.149953+00:00"
+    },
+    {
+      "id": "brief-20261210-aced74d4",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "旋轉音律轉為免費",
+      "detail": "體感音樂遊戲迎來3.0版本更新。",
+      "action": "立即下載體驗",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-10T14:39:34.149953+00:00"
+    },
+    {
+      "id": "brief-20261210-12cbefa7",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "死亡蒼藍雙炎預登錄",
+      "detail": "亂鬥型Roguelite動作RPG開放預約。",
+      "action": "前往平台預約",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-10T14:39:34.149953+00:00"
     }
   ]
 }
