@@ -46180,5 +46180,264 @@
     "lastChecked": "2026-12-10",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
+  },
+  {
+    "id": 863,
+    "name": "艾卡Online：經典版",
+    "nameEn": "AIKA Online Classic",
+    "developer": "Joyimpact",
+    "studio": "Joyimpact",
+    "publisher": "Joyimpact",
+    "genre": "MMORPG",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "TW/HK/MO",
+    "model": "F2P",
+    "stage": "pre-reg",
+    "threat": "high",
+    "threatReason": "經典 MMORPG 回憶殺加上跨國同服國戰設定，對核心 MMORPG 玩家具有高度號召力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-01",
+    "desc": "韓國經典大規模國戰 MMORPG 重製回歸，台港澳與韓國玩家將齊聚同伺服器展開激烈對抗。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】經典 MMORPG 回憶殺加上跨國同服國戰設定，對核心 MMORPG 玩家具有高度號召力。",
+    "verified": "Agent 發現 (2026-12-11)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "TW/HK/MO",
+        "status": "預註冊",
+        "date": "2027-01"
+      },
+      {
+        "region": "KR",
+        "status": "預註冊",
+        "date": "2027-01"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "pre-reg"
+      }
+    ],
+    "updatedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 864,
+    "name": "仙劍奇俠傳四重製版：雙劍合璧",
+    "nameEn": "Sword & Fairy: The Twin Blades",
+    "developer": "軟星科技 / 奧爐",
+    "studio": "軟星科技 / 奧爐",
+    "publisher": "軟星科技 / 奧爐",
+    "genre": "IP改編",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "CN/Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "critical",
+    "threatReason": "極具代表性的華人殿堂級回憶IP重製，預期將引發華語市場的高度關注與情懷消費。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-05",
+    "desc": "經典國民級仙俠IP《仙劍奇俠傳四》全面重製新作，結合現代高水準動作與探索體驗。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】極具代表性的華人殿堂級回憶IP重製，預期將引發華語市場的高度關注與情懷消費。",
+    "verified": "Agent 發現 (2026-12-11)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "status": "未上線",
+        "date": "2027-05"
+      },
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2027-05"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 865,
+    "name": "逆轉裁判：完全新作",
+    "nameEn": "Ace Attorney: Next Chapter",
+    "developer": "Capcom",
+    "studio": "Capcom",
+    "publisher": "Capcom",
+    "genre": "IP改編",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "殿堂級推理解謎IP正統續作，核心主創回歸具有強大話題性與粉絲黏著度。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027",
+    "desc": "由主創巧舟睽違10年回歸開發的《逆轉裁判》系列完全新作，延續經典法庭辯論核心。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】殿堂級推理解謎IP正統續作，核心主創回歸具有強大話題性與粉絲黏著度。",
+    "verified": "Agent 發現 (2026-12-11)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2027"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 866,
+    "name": "黎明之火",
+    "nameEn": "Dawnfire",
+    "developer": "未公開",
+    "studio": "未公開",
+    "publisher": "未公開",
+    "genre": "動作RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "全新奇幻動作IP，規格完整但仍需觀察後續實機表現。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027",
+    "desc": "於 TGA 首次亮相的全新奇幻動作冒險 RPG 產品，支援跨平台多端遊玩。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】全新奇幻動作IP，規格完整但仍需觀察後續實機表現。",
+    "verified": "Agent 發現 (2026-12-11)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2027"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 867,
+    "name": "群星之外",
+    "nameEn": "For The Stars",
+    "developer": "未公開",
+    "studio": "未公開",
+    "publisher": "未公開",
+    "genre": "開放世界",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "太空生存與探索题材具備一定市場潛力，跨平台規格值得持續追蹤。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027",
+    "desc": "太空生存冒險新作，結合外星文明探索與星球殖民建造的大型開放世界體驗。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】太空生存與探索题材具備一定市場潛力，跨平台規格值得持續追蹤。",
+    "verified": "Agent 發現 (2026-12-11)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2027"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
   }
 ]
