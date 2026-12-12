@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-11T15:31:50.657987+00:00",
-  "fetchCount": 211,
+  "lastUpdated": "2026-12-12T14:57:22.053034+00:00",
+  "fetchCount": 212,
   "items": [
+    {
+      "id": "brief-20261212-8e46bb6d",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "GTA6奪TGA年度大獎",
+      "detail": "Rockstar Games旗下GTA6囊括TGA 2026共8項大獎。",
+      "action": "立即關注獲獎資訊",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
+    },
     {
       "id": "brief-20261211-3c80f27b",
       "priority": "urgent",
@@ -157,70 +168,59 @@
       "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
     },
     {
-      "id": "brief-20261207-6578d432",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "星穹鐵道續作或大型更新（新發現・高威脅）",
-      "detail": "頂級二次元IP的衍生或續作性質內容，對市場注意力的吸磁效應極強。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
-    },
-    {
-      "id": "brief-20261207-ce9fe6bc",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "米哈遊生活MMO新作（新發現・高威脅）",
-      "detail": "米哈遊出手打造的生活化MMO，具備現象級潛力，將直接衝擊模擬經營與社交手遊市場。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
-    },
-    {
-      "id": "brief-20261207-92b10900",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "引擎少女：極速狂飆（新發現・高威脅）",
-      "detail": "前少前班底開發的二次元新作，結合車擬人與賽車玩法，具備一定話題與粉絲基礎。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
-    },
-    {
-      "id": "brief-20261207-6c6e33f7",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "白銀之城12/14全球公測",
-      "detail": "UE5打造大世界偵探ARPG《白銀之城》將於12月14日展開全球公測。",
-      "action": "預約下載遊戲",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-07T08:41:46.228961+00:00"
-    },
-    {
-      "id": "brief-20261207-4e79bdad",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "戰雙帕彌什七週年12/17登場",
-      "detail": "《戰雙帕彌什》將推七週年版本，全新空屬性S級角色卡俄斯參戰。",
-      "action": "準備登入領獎勵",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-07T08:41:46.228961+00:00"
-    },
-    {
-      "id": "brief-20261211-5d4d345d",
+      "id": "brief-20261212-3ea5f169",
       "priority": "watch",
       "icon": "👁",
-      "title": "生化奇兵推出兩款新作",
-      "detail": "2K 於 TGA 宣布生化奇兵系列將邁入全新紀元",
-      "action": "留意 2028 上市資訊",
+      "title": "生化奇兵推兩款新作",
+      "detail": "2K於TGA宣布生化奇兵邁入新紀元，預計2028年推出。",
+      "action": "加入願望清單",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-11T15:29:12.495004+00:00"
+      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
+    },
+    {
+      "id": "brief-20261212-6d7fc63c",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "喋血復仇2首度曝光",
+      "detail": "Turtle Rock正式揭開續作面紗，預告明年1月直播實機。",
+      "action": "預約明年直播",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
+    },
+    {
+      "id": "brief-20261212-b16ab10e",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "FF7成跨界參戰王",
+      "detail": "CAPCOM於TGA公開眾多情報，FFVII成為跨界參戰王。",
+      "action": "觀看發表會影片",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
+    },
+    {
+      "id": "brief-20261212-0b70dd43",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "星布谷地手遊公開",
+      "detail": "HoYoverse首款溫馨星球生活模擬手遊登場。",
+      "action": "關注後續測試",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
+    },
+    {
+      "id": "brief-20261212-3bfa8328",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "CFO官宣2027陣容",
+      "detail": "英雄聯盟CFO戰隊公布全新賽季出征名單與幕後花絮。",
+      "action": "支援支持喜愛的隊伍",
+      "platform": "pc",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
     }
   ]
 }
