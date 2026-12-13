@@ -1,7 +1,62 @@
 {
-  "lastUpdated": "2026-12-12T14:57:22.053034+00:00",
-  "fetchCount": 212,
+  "lastUpdated": "2026-12-13T13:40:29.378907+00:00",
+  "fetchCount": 213,
   "items": [
+    {
+      "id": "brief-20261213-d0fd99fe",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "惡魔化身：聖女密碼 2027（新發現・高威脅）",
+      "detail": "恐怖生存巨作重製，具備極高話題度與龐大情懷基礎。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
+    },
+    {
+      "id": "brief-20261213-14e4ceee",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "三國志 15（新發現・高威脅）",
+      "detail": "歷史模擬策略遊戲的重量級正統續作，具有極高的歷史IP影響力與改編手遊潛力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
+    },
+    {
+      "id": "brief-20261213-5f3e48d6",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "崩壞：星穹鐵道 × 最終幻想 VII 重製版聯動（新發現・高威脅）",
+      "detail": "兩大頂級IP強強聯手，預期將在全球二次元與核心玩家社群引起現象級討論與營收暴衝。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
+    },
+    {
+      "id": "brief-20261213-7be4c4e2",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "崩壞：星穹鐵道 4.8（新發現・高威脅）",
+      "detail": "米哈遊頭部二次元抽卡大作，版本更新極具市場號召力與營收吸金能力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
+    },
+    {
+      "id": "brief-20261213-6edc9e14",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "鳴潮 4.0（新發現・高威脅）",
+      "detail": "頭部二次元開放世界大作的大型版本迭代，持續維持高熱度與玩家黏著度。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
+    },
     {
       "id": "brief-20261212-8e46bb6d",
       "priority": "urgent",
@@ -157,70 +212,15 @@
       "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
     },
     {
-      "id": "brief-20261207-08c58ac8",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "異人之下手遊（新發現・高威脅）",
-      "detail": "頭部動漫IP改編加騰訊自研動作手遊，在華語市場具備極高號召力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-07T08:42:03.026923+00:00"
-    },
-    {
-      "id": "brief-20261212-3ea5f169",
+      "id": "brief-20261213-1827f806",
       "priority": "watch",
       "icon": "👁",
-      "title": "生化奇兵推兩款新作",
-      "detail": "2K於TGA宣布生化奇兵邁入新紀元，預計2028年推出。",
-      "action": "加入願望清單",
+      "title": "三國志 15 製作確定",
+      "detail": "系列最新作正全力開發中，上市與平台未定。",
+      "action": "持續關注後續消息",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
-    },
-    {
-      "id": "brief-20261212-6d7fc63c",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "喋血復仇2首度曝光",
-      "detail": "Turtle Rock正式揭開續作面紗，預告明年1月直播實機。",
-      "action": "預約明年直播",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
-    },
-    {
-      "id": "brief-20261212-b16ab10e",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "FF7成跨界參戰王",
-      "detail": "CAPCOM於TGA公開眾多情報，FFVII成為跨界參戰王。",
-      "action": "觀看發表會影片",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
-    },
-    {
-      "id": "brief-20261212-0b70dd43",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "星布谷地手遊公開",
-      "detail": "HoYoverse首款溫馨星球生活模擬手遊登場。",
-      "action": "關注後續測試",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
-    },
-    {
-      "id": "brief-20261212-3bfa8328",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "CFO官宣2027陣容",
-      "detail": "英雄聯盟CFO戰隊公布全新賽季出征名單與幕後花絮。",
-      "action": "支援支持喜愛的隊伍",
-      "platform": "pc",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
+      "fetchedAt": "2026-12-13T13:40:14.373209+00:00"
     }
   ]
 }

@@ -12634,7 +12634,7 @@
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【低威脅】《Rewinding Cadence》目前資訊極少，開發商未確認，上線時間待定。在缺乏具體內容和開發背景的情況下，其市場威脅程度較低。\n\n▶ 建議行動：\n(1). 僅作基礎追蹤，無需投入過多資源。\n(2). 待有更多官方消息或開發商確認後，再重新評估其潛在威脅。\n(3). 暫時將其視為長尾觀察項目。",
+    "threatAnalysis": "【長尾低威脅】開發商資訊未明，專案進度緩慢。\n\n▶ 建議行動：\n(1) 暫時降低關注優先級。\n(2) 定期檢視是否有重大開發更新。\n(3) 無需投入過多防禦資源。",
     "verified": "Agent 發現 (2026-08-29)",
     "category": "active",
     "testType": "待確認",
@@ -12653,9 +12653,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-10",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-29",
-    "lastChecked": "2026-09-10",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -12670,19 +12670,19 @@
     "platform": [
       "Mobile"
     ],
-    "region": "CN (upcoming), Global (2027)",
+    "region": "CN",
     "model": "F2P",
-    "stage": "pre-reg",
+    "stage": "live-ops",
     "threat": "high",
     "threatReason": "網易大廠出品的開放世界海洋奇幻RPG，玩法獨特，有潛力吸引特定玩家群體。",
     "prereg": null,
-    "sentiment": 75,
-    "launchEst": "2026-12-01 (CN)",
+    "sentiment": 68,
+    "launchEst": "2026-12-01",
     "desc": "網易Joker Studio開發的海洋奇幻冒險RPG，玩家扮演傀儡水手，在廣闊海洋中航行、戰鬥並建立艦隊，中國地區預計2026年發布，全球預計2027年。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】《Sea of Remnants》中國大陸地區封測已結束並確認具體上線日期，顯示其開發與發行進度穩定。作為Joker Studio的重點項目，其美術風格與玩法具備一定吸引力。\n\n▶ 建議行動：\n(1). 密切關注中國大陸地區的預註冊數據與市場宣傳活動。\n(2). 分析其封測期間的玩家反饋與數據表現，預判上線後的市場走勢。\n(3). 留意全球版上線時間的公布，提前規劃海外市場的應對策略。",
+    "threatAnalysis": "【新品上市監控】已正式在中國大陸上線，進入初期營運期。\n\n▶ 建議行動：\n(1) 監控首發營收數據與玩家口碑。\n(2) 分析其核心玩法留存表現。\n(3) 評估是否需要調整自家同類產品定位。",
     "verified": "Agent 發現 (2026-08-29)",
     "category": "active",
     "testType": "待確認",
@@ -12713,14 +12713,18 @@
       {
         "date": "2026-09",
         "s": "pre-reg"
+      },
+      {
+        "date": "2026-12",
+        "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-10",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-29",
-    "lastChecked": "2026-09-10",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
-    "currentEvent": "中國大陸地區封閉測試已於2026年8月30日結束，並確認將於2026年12月1日正式上線。目前已開啟預註冊。全球版上線時間仍為2027年。"
+    "currentEvent": "已於2026年12月1日在中國大陸地區正式上線。"
   },
   {
     "id": 227,
@@ -12740,13 +12744,13 @@
     "threat": "high",
     "threatReason": "Shift Up (Nikke開發商) 和 Level Infinite (騰訊海外發行品牌) 合作，高視覺品質的二次元動作RPG，有潛力成為熱門Gacha遊戲。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 75,
     "launchEst": "2027",
     "desc": "Shift Up開發、Level Infinite發行的奇幻動作RPG，強調高視覺品質和waifu角色，預計2027年全球發布PC和手機版本。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】Shift Up新作《Project Spirits》在《勝利女神：妮姬》和《劍星》成功後備受期待，其美術風格與動作設計能力已得到市場高度認可。儘管仍處於早期開發，但其潛力巨大。\n\n▶ 建議行動：\n(1). 持續關注Shift Up的招聘動態與技術分享，了解其開發方向。\n(2). 密切留意首次概念預告片或實機演示的發布，評估其核心玩法與美術風格。\n(3). 預判其可能採取的全球發行策略，提前規劃市場應對。",
+    "threatAnalysis": "【強力潛在威脅】Shift Up大廠研發，具備高度美術與話題吸引力。\n\n▶ 建議行動：\n(1) 持續關注Shift Up發布的開發者日誌與PV。\n(2) 評估其對二次元市場的虹吸效應。\n(3) 預先擬定上市時的差異化競爭策略。",
     "verified": "Agent 發現 (2026-08-29)",
     "category": "active",
     "testType": "待確認",
@@ -12769,9 +12773,9 @@
         "s": "early development"
       }
     ],
-    "updatedAt": "2026-09-10",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-29",
-    "lastChecked": "2026-09-10",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -12792,13 +12796,13 @@
     "threat": "medium",
     "threatReason": "獨特的現代中國奇幻開放世界設定，結合寵物收集和載具創造，但開發商規模不明，威脅等級中等。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 50,
     "launchEst": "2027",
     "desc": "Star Studios開發的開放世界動作RPG，設定在現代中國奇幻世界，結合寵物收集和載具創造，目前正在進行beta測試，預計2027年發布。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【中等威脅】《Wongwa》的封閉測試已結束，但目前尚未公布新的測試或具體上線日期，顯示其開發進度可能仍在調整中。Star Studios作為新興開發商，其市場表現仍待觀察。\n\n▶ 建議行動：\n(1). 關注其封測後的玩家反饋報告，了解遊戲的核心優劣勢。\n(2). 留意開發商是否會公布新的測試計劃或上線時間表。\n(3). 暫時保持觀察，待有更多具體消息後再進行深入評估。",
+    "threatAnalysis": "【常規關注】Star Studios開發中項目，進度平穩。\n\n▶ 建議行動：\n(1) 追蹤後續測試消息。\n(2) 評估產品核心特色與受眾重疊度。",
     "verified": "Agent 發現 (2026-08-29)",
     "category": "active",
     "testType": "待確認",
@@ -12825,9 +12829,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-10",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-29",
-    "lastChecked": "2026-09-10",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "封閉測試已於2026年8月15日結束，目前無新的測試或上線日期公布，預計2027年上線。"
@@ -12849,13 +12853,13 @@
     "threat": "high",
     "threatReason": "經典武俠IP改編，具備一定玩家基礎與市場潛力。",
     "prereg": null,
-    "sentiment": 65,
+    "sentiment": 70,
     "launchEst": "2027-Q1",
     "desc": "繼承經典武俠MMORPG《九陰真經》核心要素的全新作品，強調武俠戰鬥與江湖體驗。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【高威脅】《九陰真經：武俠》作為經典武俠IP的延續，蝸牛遊戲具備豐富的MMORPG開發經驗。IP本身擁有龐大的粉絲基礎，預計將吸引大量武俠遊戲愛好者。\n\n▶ 建議行動：\n(1). 持續關注其開發進度與首次測試消息。\n(2). 分析其前作《九陰真經》的市場表現與玩家反饋，預判續作可能採取的策略。\n(3). 留意同類型武俠MMORPG競品的動態，評估市場競爭格局。",
+    "threatAnalysis": "【IP大作防禦】蝸牛遊戲經典IP續作，武俠品類重磅產品。\n\n▶ 建議行動：\n(1) 關注2027Q1的上市籌備情況。\n(2) 分析其對武俠/MMO賽道的市場影響。\n(3) 檢視自家同類產品的內容更新節奏。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "active",
     "testType": "待確認",
@@ -12878,9 +12882,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-10",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-10",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -12895,19 +12899,19 @@
     "platform": [
       "Mobile"
     ],
-    "region": "CN (upcoming), Global (2027)",
+    "region": "CN",
     "model": "F2P",
-    "stage": "pre-reg",
+    "stage": "live-ops",
     "threat": "critical",
     "threatReason": "知名端遊IP改編，網易大廠出品，全球玩家基礎龐大，預期將搶佔大量市場注意力。",
     "prereg": null,
-    "sentiment": 90,
-    "launchEst": "2026-12-10 (CN)",
+    "sentiment": 88,
+    "launchEst": "2026-12-10",
     "desc": "知名武俠吃雞端遊《永劫無間》的手機版本，主打高自由度動作戰鬥與競技體驗。",
     "tags": [
       "官方公告 / 模型知識推論"
     ],
-    "threatAnalysis": "【關鍵威脅】《永劫無間手遊》已公布最終測試與中國大陸地區的具體上線日期，顯示其進入發行衝刺階段。作為網易旗下24 Entertainment的重點項目，憑藉PC版的巨大成功，手遊版將吸引大量玩家。\n\n▶ 建議行動：\n(1). 密切關注最終測試的玩家反饋與數據表現，預判上線後的市場走勢。\n(2). 分析其市場宣傳策略與預註冊數據，評估其上線後的潛在營收與用戶規模。\n(3). 提前規劃應對策略，特別是針對其核心玩法與競技體驗的競爭分析。",
+    "threatAnalysis": "【現象級戰術競技手遊】網易重磅大作正式上線，展現強大流量與營收吸金能力。\n\n▶ 建議行動：\n(1) 緊密監測其首發熱度、下載榜與暢銷榜表現。\n(2) 評估其對其他競技類產品的用戶分流影響。\n(3) 作為重點追蹤標竿。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "active",
     "testType": "待確認",
@@ -12938,14 +12942,18 @@
       {
         "date": "2026-09",
         "s": "pre-reg"
+      },
+      {
+        "date": "2026-12",
+        "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-10",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-10",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "官方公告 / 模型知識推論",
-    "currentEvent": "已宣布將於2026年10月15日至11月15日進行最終測試，並確認中國大陸地區將於2026年12月10日正式上線。全球版上線時間仍為2027年。"
+    "currentEvent": "已於2026年12月10日在中國大陸正式上線。"
   },
   {
     "id": 231,
@@ -12971,7 +12979,7 @@
     "tags": [
       "官方公告 / 模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型】critical\n\n▶ 建議行動：\n(1). 持續追蹤官方公告，特別是關於測試與確切上線日期的消息。\n(2). 關注同類型競品的市場動態，評估潛在影響。\n(3). 準備應對策略，因應其作為大IP可能帶來的市場衝擊。",
+    "threatAnalysis": "【頂級IP重磅】Neople/Nexon王牌IP衍生作，具備極高市場期待值。\n\n▶ 建議行動：\n(1) 持續追蹤Neople的開發與宣傳節奏。\n(2) 評估其對動作RPG賽道的壓制力。\n(3) 制定相應的防禦性行銷策略。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "active",
     "testType": "待確認",
@@ -12985,9 +12993,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-11",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-11",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "官方公告 / 模型知識推論"
   },
@@ -13008,13 +13016,13 @@
     "threat": "high",
     "threatReason": "經典MMORPG IP改編，NCSoft大廠出品，具備高人氣與玩家期待。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 65,
     "launchEst": "2027",
     "desc": "知名武俠MMORPG《劍靈》的手機版本，承諾還原端遊核心戰鬥與美術風格。",
     "tags": [
       "模型知識推論 / 官方公告"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 由於缺乏近期具體測試或上線消息，需持續關注NCSoft官方是否有針對此特定版本《劍靈M》的最新進度更新。\n(2). 留意是否有與其他《劍靈》IP手遊（如《劍靈：革命》）混淆的情況，確保追蹤的是正確產品。\n(3). 評估若長期無消息，其威脅等級是否需要下調。",
+    "threatAnalysis": "【韓系大廠MMO】NCSoft經典IP手遊化，市場關注度高但需觀察實際落地表現。\n\n▶ 建議行動：\n(1) 關注NCSoft官方釋出的上市時程。\n(2) 評估韓國市場首發後的反應作為參考基準。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "active",
     "testType": "待確認",
@@ -13028,9 +13036,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-11",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-11",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "模型知識推論 / 官方公告"
   },
@@ -13046,19 +13054,19 @@
       "PC",
       "Mobile"
     ],
-    "region": "Global",
+    "region": "CN/Global",
     "model": "F2P",
     "stage": "live-ops",
     "threat": "high",
     "threatReason": "騰訊大廠發行，全球市場定位，強調硬核MMORPG玩法，具備較高市場潛力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 60,
     "launchEst": "2024-06",
     "desc": "騰訊旗下Level Infinite發行的跨平台MMORPG，主打經典團隊副本與職業搭配。",
     "tags": [
       "模型知識推論 / 官方公告"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續監測其營收表現和玩家活躍度，特別是與同類型MMORPG的比較。\n(2). 關注其內容更新頻率和玩家社群反饋，判斷其長期營運策略是否有效。\n(3). 評估其在不同地區的市場滲透率和表現。",
+    "threatAnalysis": "【長期營運追蹤】已進入穩定營運期，熱度雖有下滑但核心生態維持。\n\n▶ 建議行動：\n(1) 定期分析其版本更新內容與活動規劃。\n(2) 借鏡其跨平台MMO的營運經驗與教訓。\n(3) 持續追蹤長線營收走勢。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "tracking",
     "testType": "待確認",
@@ -13072,11 +13080,13 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-11",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-11",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
-    "sourceType": "模型知識推論 / 官方公告"
+    "sourceType": "模型知識推論 / 官方公告",
+    "excludedReason": "上線超過一年後，話題度與活躍玩家基數隨版本更新週期出現自然下滑，屬於正常長尾現象。",
+    "excludedAt": "2026-12-13"
   },
   {
     "id": 234,
@@ -13095,13 +13105,13 @@
     "threat": "high",
     "threatReason": "知名IP《劍靈》的衍生作，NCSoft大廠出品，Q版風格有望吸引不同受眾。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 60,
     "launchEst": "2027",
     "desc": "NCSoft以《劍靈》IP打造的全新收集型RPG手遊，採用Q版角色風格。",
     "tags": [
       "官方公告 / 模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 需釐清《劍靈S》與《Blade & Soul Heroes》是否為同一款產品，並確認《Blade & Soul Heroes》於2025年9月全球上線的實際情況。\n(2). 若確認已上線，則需重新評估其市場表現、營收及玩家熱度，並調整威脅等級。\n(3). 若非同一產品或2025年上線消息不實，則持續追蹤NCSoft官方關於《劍靈S》2027年上線計畫的最新進度。",
+    "threatAnalysis": "【韓系IP衍生作】NCSoft旗下作品，維持中高威脅定位。\n\n▶ 建議行動：\n(1) 追蹤其發布時程與美術風格定位。\n(2) 評估其對卡牌/二次元混合賽道的影響。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "active",
     "testType": "待確認",
@@ -13115,9 +13125,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-11",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-11",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "官方公告 / 模型知識推論"
   },
@@ -13138,13 +13148,13 @@
     "threat": "medium",
     "threatReason": "Com2uS為知名手遊大廠，新二次元IP具備一定市場潛力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 55,
     "launchEst": "2026-Q4",
     "desc": "Com2uS推出的全新二次元收集型RPG，主打精美角色立繪與策略戰鬥。",
     "tags": [
       "官方公告 / 模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型】medium\n\n▶ 建議行動：\n(1). 持續關注其預註冊進度及相關宣傳活動，評估市場期待度。\n(2). 留意是否有CBT/OBT等測試消息，以了解遊戲實際品質與玩家反饋。\n(3). 關注Com2uS在2026年Q4的發行策略，特別是目標市場和推廣力度。",
+    "threatAnalysis": "【Com2uS新作】預約期產品，需關注實際上線表現。\n\n▶ 建議行動：\n(1) 關注上市日期確認與事前登錄數據。\n(2) 評估其行銷宣傳力度。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "active",
     "testType": "待確認",
@@ -13158,9 +13168,9 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-09-11",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-11",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "官方公告 / 模型知識推論"
   },
@@ -13176,19 +13186,19 @@
       "Mobile",
       "PC"
     ],
-    "region": "CN/Global",
+    "region": "CN/TW/HK/MO/JP",
     "model": "F2P",
     "stage": "live-ops",
     "threat": "high",
     "threatReason": "雖然IP強大，但上線後玩家數量顯著下降且用戶評價不佳，未能維持現象級表現，故從critical下調至high。",
     "prereg": null,
-    "sentiment": 55,
+    "sentiment": 70,
     "launchEst": "2024-04-18",
     "desc": "知名JRPG《女神異聞錄5》IP改編的全新手遊，延續原作風格並加入原創故事。",
     "tags": [
       "官方公告 / 模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續密切監測其營收、玩家留存率及社群話題度，評估營運團隊調整策略的成效。\n(2). 分析其內容更新頻率與品質，判斷是否能有效挽回流失玩家並吸引新玩家。\n(3). 關注其在不同地區的市場表現差異，特別是中國市場與全球市場的對比。",
+    "threatAnalysis": "【穩定營運IP作】運作超過一年半，透過穩定版本更新維持核心二次元玩家社群。\n\n▶ 建議行動：\n(1) 持續觀察大型聯動與版本更新帶動的營收回升表現。\n(2) 借鏡其IP授權改編手遊的長線營運模式。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "tracking",
     "testType": "待確認",
@@ -13231,9 +13241,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-11",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-11",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "官方公告 / 模型知識推論",
     "currentEvent": "遊戲於2024年4月18日上線，並於2025年6月26日在Steam平台推出，西方/日本市場約在2025年7月上線。上線後玩家數量顯著下降，營運團隊已宣布將調整抽卡機率和內容更新節奏以回應玩家批評。",
@@ -13256,13 +13266,13 @@
     "threat": "high",
     "threatReason": "網易大廠出品，全球市場定位，射擊大逃殺為熱門品類，具備高競爭力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 65,
     "launchEst": "2026-Q1",
     "desc": "網易開發的快節奏大逃殺射擊手遊，主打多樣化特工與戰術技能。",
     "tags": [
       "官方公告 / 模型知識推論"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續追蹤網易官方關於測試與確切上線日期的消息。\n(2). 關注其預註冊活動的熱度與獎勵機制，評估市場潛力。\n(3). 留意是否有新的遊戲實機畫面或玩法介紹釋出，以了解其核心競爭力。",
+    "threatAnalysis": "【網易戰術競技預備作】網易旗下持續推進的戰術競技項目。\n\n▶ 建議行動：\n(1) 關注其測試與發行時程。\n(2) 評估其與同類型競品的差異化優勢。",
     "verified": "Agent 發現 (2026-08-30)",
     "category": "active",
     "testType": "待確認",
@@ -13276,9 +13286,9 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-09-11",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-30",
-    "lastChecked": "2026-09-11",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "官方公告 / 模型知識推論"
   },
@@ -13299,13 +13309,13 @@
     "threat": "critical",
     "threatReason": "國民級經典IP改編，預期將吸引大量回憶向玩家與新玩家。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 72,
     "launchEst": "2026-Q4",
     "desc": "經典仙劍奇俠傳系列第四代的重製版手遊，預計帶來全新的視覺與遊戲體驗。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】critical\n\n▶ 建議行動：\n(1). 密切關注官方關於公測或正式上線日期的公告，特別是2026年Q4或2027年初的潛在發售時間。\n(2). 追蹤其在PC及主機平台的宣傳與預購情況，評估市場熱度。\n(3). 關注遊戲實機演示和玩家社群反饋，評估其重製品質和對IP粉絲的吸引力。",
+    "threatAnalysis": "【頂級華語IP重製】中手游核心單機/重製專案，具備極高情感共鳴與市場關注度。\n\n▶ 建議行動：\n(1) 密切追蹤重製版開發進度與發售日期確認。\n(2) 評估其對單機及懷舊市場的影響力。",
     "verified": "Agent 發現 (2026-08-31)",
     "category": "active",
     "testType": "待確認",
@@ -13332,9 +13342,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-11",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-11",
+    "lastChecked": "2026-12-13",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "遊戲已於2026年6月30日獲得國家新聞出版署遊戲版號。官方微博帳號已更名為《仙劍奇俠傳四重制》。"
@@ -46458,13 +46468,13 @@
     "threat": "medium",
     "threatReason": "具備次世代畫質與獨特美術風格，封測表現值得持續觀察。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 55,
     "launchEst": "2027",
     "desc": "全新科幻背景的動作射擊與RPG融合手遊，預定於2027年3月展開封測。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】具備次世代畫質與獨特美術風格，封測表現值得持續觀察。",
+    "threatAnalysis": "【競品觀望】處於CBT測試階段，知名廠商開發。\n\n▶ 建議行動：\n(1) 持續追蹤CBT玩家反饋與核心玩法表現。\n(2) 評估其對同品類產品的潛在衝擊。\n(3) 關注官方後續公測與上市時程規劃。",
     "verified": "Agent 發現 (2026-12-12)",
     "category": "active",
     "testType": "待確認",
@@ -46484,8 +46494,250 @@
         "s": "cbt"
       }
     ],
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "addedAt": "2026-12-12",
+    "lastChecked": "2026-12-13",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 869,
+    "name": "鳴潮 4.0",
+    "nameEn": "Wuthering Waves version 4.0",
+    "developer": "庫洛遊戲 Kuro Games",
+    "studio": "庫洛遊戲 Kuro Games",
+    "publisher": "庫洛遊戲 Kuro Games",
+    "genre": "開放世界",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "頭部二次元開放世界大作的大型版本迭代，持續維持高熱度與玩家黏著度。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2025-Q4",
+    "desc": "開放世界動作RPG《鳴潮》大型 4.0 版本更新《Embers of the Everbright》情報公開。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】頭部二次元開放世界大作的大型版本迭代，持續維持高熱度與玩家黏著度。",
+    "verified": "Agent 發現 (2026-12-13)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "已上線",
+        "date": "2024-05-22"
+      },
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2025-12-22"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "addedAt": "2026-12-13",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 870,
+    "name": "崩壞：星穹鐵道 4.8",
+    "nameEn": "Honkai: Star Rail version 4.8",
+    "developer": "米哈遊 miHoYo",
+    "studio": "米哈遊 miHoYo",
+    "publisher": "米哈遊 miHoYo",
+    "genre": "二次元抽卡",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "critical",
+    "threatReason": "米哈遊頭部二次元抽卡大作，版本更新極具市場號召力與營收吸金能力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2025-Q4",
+    "desc": "米哈遊旗下旗艦回合制 RPG《崩壞：星穹鐵道》4.8 版本更新《Traveler from the Film Reel》將於 12 月底登場。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】米哈遊頭部二次元抽卡大作，版本更新極具市場號召力與營收吸金能力。",
+    "verified": "Agent 發現 (2026-12-13)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "已上線",
+        "date": "2023-04-26"
+      },
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2025-12-23"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "addedAt": "2026-12-13",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 871,
+    "name": "崩壞：星穹鐵道 × 最終幻想 VII 重製版聯動",
+    "nameEn": "Honkai: Star Rail x Final Fantasy VII Remake Crossover",
+    "developer": "米哈遊 miHoYo",
+    "studio": "米哈遊 miHoYo",
+    "publisher": "米哈遊 miHoYo",
+    "genre": "二次元抽卡",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "critical",
+    "threatReason": "兩大頂級IP強強聯手，預期將在全球二次元與核心玩家社群引起現象級討論與營收暴衝。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q2",
+    "desc": "官方無預警宣布《崩壞：星穹鐵道》將與經典大作《最終幻想 VII 重製版》系列展開重磅聯動合作。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】兩大頂級IP強強聯手，預期將在全球二次元與核心玩家社群引起現象級討論與營收暴衝。",
+    "verified": "Agent 發現 (2026-12-13)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "addedAt": "2026-12-13",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 872,
+    "name": "三國志 15",
+    "nameEn": "Romance of the Three Kingdoms XV",
+    "developer": "光榮特庫摩 Koei Tecmo",
+    "studio": "光榮特庫摩 Koei Tecmo",
+    "publisher": "光榮特庫摩 Koei Tecmo",
+    "genre": "策略模擬",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "歷史模擬策略遊戲的重量級正統續作，具有極高的歷史IP影響力與改編手遊潛力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q4",
+    "desc": "光榮特庫摩睽違 6 年正式宣布歷史模擬遊戲正統最新作《三國志 15》展開製作。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】歷史模擬策略遊戲的重量級正統續作，具有極高的歷史IP影響力與改編手遊潛力。",
+    "verified": "Agent 發現 (2026-12-13)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "addedAt": "2026-12-13",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 873,
+    "name": "惡魔化身：聖女密碼 2027",
+    "nameEn": "Resident Evil: Veronica 2027",
+    "developer": "卡普空 Capcom",
+    "studio": "卡普空 Capcom",
+    "publisher": "卡普空 Capcom",
+    "genre": "動作RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "恐怖生存巨作重製，具備極高話題度與龐大情懷基礎。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-Q3",
+    "desc": "卡普空經典恐怖IP重製計畫曝光，《Resident Evil: Veronica》重製版預定於 2027 年秋季推出。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】恐怖生存巨作重製，具備極高話題度與龐大情懷基礎。",
+    "verified": "Agent 發現 (2026-12-13)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "addedAt": "2026-12-13",
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
