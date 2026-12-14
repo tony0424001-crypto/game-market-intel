@@ -1,7 +1,62 @@
 {
-  "lastUpdated": "2026-12-13T13:40:29.378907+00:00",
-  "fetchCount": 213,
+  "lastUpdated": "2026-12-14T14:37:50.205083+00:00",
+  "fetchCount": 214,
   "items": [
+    {
+      "id": "brief-20261214-c7a36f32",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "死靈血族（新發現・高威脅）",
+      "detail": "由知名大廠 FromSoftware 開發的全新 IP 動作 RPG，備受核心玩家矚目。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-14T14:37:50.205083+00:00"
+    },
+    {
+      "id": "brief-20261214-6c4ac1de",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "生化危機：聖女密碼 重製版（新發現・高威脅）",
+      "detail": "生化危機經典作品重製，承載大量老玩家情懷，具備現象級潛力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-14T14:37:50.205083+00:00"
+    },
+    {
+      "id": "brief-20261214-14fbdb17",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "機戰傭兵：囚徒守夜（新發現・高威脅）",
+      "detail": "大廠 FromSoftware 旗下的重量級機甲動作 IP 新作，具備極高的市場討論度。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-14T14:37:50.205083+00:00"
+    },
+    {
+      "id": "brief-20261214-8d12f4b6",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "逃離塔科夫維修無限延長",
+      "detail": "伺服器技術維修無限期延長，原因未明引發玩家關注與熱議。",
+      "action": "關注官方最新公告",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-14T14:37:29.384203+00:00"
+    },
+    {
+      "id": "brief-20261214-71c32079",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "流亡黯道2 1.0上線",
+      "detail": "繁中正式版上線，全平台同時在線人數突破95萬人創新高。",
+      "action": "立即登入體驗新版本",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-14T14:37:29.384203+00:00"
+    },
     {
       "id": "brief-20261213-d0fd99fe",
       "priority": "urgent",
@@ -157,70 +212,15 @@
       "fetchedAt": "2026-12-09T11:46:37.304446+00:00"
     },
     {
-      "id": "brief-20261209-4290601d",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "巫師 4 商城頁面外流",
-      "detail": "Xbox商城無預警上架巫師4隨即關閉，預料TGA將正式公開。",
-      "action": "關注TGA直播",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-09T11:46:19.945315+00:00"
-    },
-    {
-      "id": "brief-20261209-47e753f5",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "鬥陣特攻 S6 暗影迷蹤",
-      "detail": "推出新賽季與偵探英雄哈德遜，舉辦耶誕歡慶活動。",
-      "action": "立即登入遊玩",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-09T11:46:19.945315+00:00"
-    },
-    {
-      "id": "brief-20261208-4135ced7",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "麻枝准離世",
-      "detail": "知名劇本家麻枝准因咽喉癌病逝，享年52歲。",
-      "action": "哀悼與回顧經典",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
-    },
-    {
-      "id": "brief-20261208-9fd3160b",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "漫威金鋼狼更新",
-      "detail": "PS5版推出12月更新，追加擴充戰鬥與永久死亡模式。",
-      "action": "立即下載更新",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
-    },
-    {
-      "id": "brief-20261208-5d6cb1d6",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "鬥陣特攻與異塵餘生合作",
-      "detail": "第6賽季明日登場，將聯動異塵餘生並加入新英雄。",
-      "action": "準備迎接新賽季",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-08T11:03:43.202947+00:00"
-    },
-    {
-      "id": "brief-20261213-1827f806",
+      "id": "brief-20261214-b80ddfd5",
       "priority": "watch",
       "icon": "👁",
-      "title": "三國志 15 製作確定",
-      "detail": "系列最新作正全力開發中，上市與平台未定。",
-      "action": "持續關注後續消息",
+      "title": "生化奇兵重製版公開",
+      "detail": "2K公開系列未來影片，將實現20年前未能達成的要素。",
+      "action": "觀看官方預告影片",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-13T13:40:14.373209+00:00"
+      "fetchedAt": "2026-12-14T14:37:29.384203+00:00"
     }
   ]
 }

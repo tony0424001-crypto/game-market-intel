@@ -1,39 +1,26 @@
 {
-  "lastAudit": "2026-12-13T13:40:15.768745+00:00",
-  "totalProducts": 865,
-  "updatesApplied": 40,
-  "issuesFound": 2,
+  "lastAudit": "2026-12-14T14:37:31.344855+00:00",
+  "totalProducts": 870,
+  "updatesApplied": 23,
+  "issuesFound": 0,
   "nextAudit": "下次執行時將檢查：無限大, 異環, 明日方舟：終末地, 失控進化, 王者榮耀：世界, 鳴潮, 遺忘之海, 卡厄思夢境, 藍色星原：旅謠, 破界：界限終零, 締造者：放逐之境, 原神, 絕區零, 崩壞：星穹鐵道, 白銀之城",
-  "findings": [
-    {
-      "name": "Sea of Remnants",
-      "status": "warning",
-      "issue": "狀態: pre-reg→live-ops",
-      "autoFixed": true
-    },
-    {
-      "name": "永劫無間手遊",
-      "status": "warning",
-      "issue": "狀態: pre-reg→live-ops",
-      "autoFixed": true
-    }
-  ],
+  "findings": [],
   "checked": [
-    "空間之城",
-    "Rewinding Cadence",
-    "Sea of Remnants",
-    "Project Spirits",
-    "Wongwa",
-    "九陰真經：武俠",
-    "永劫無間手遊",
-    "地下城與勇士：超殺",
-    "劍靈M",
-    "塔瑞斯世界",
-    "劍靈S",
-    "星之後裔：光之編年史",
-    "女神異聞錄：夜幕魅影",
-    "代號：血戰",
-    "仙劍奇俠傳四：重制"
+    "鳴潮 4.0",
+    "崩壞：星穹鐵道 4.8",
+    "崩壞：星穹鐵道 × 最終幻想 VII 重製版聯動",
+    "三國志 15",
+    "惡魔化身：聖女密碼 2027",
+    "新射雕之華山論劍",
+    "甄嬛傳",
+    "彩虹島：愛麗絲之境",
+    "三國群英傳：格鬥版",
+    "三國群英傳：策定九州",
+    "DISSIDIA DUELLUM FINAL FANTASY",
+    "鬥陣特攻Rush",
+    "新三國志曹操傳",
+    "異克斯小隊",
+    "東方歸言錄"
   ],
   "nextBatch": [
     "無限大",
