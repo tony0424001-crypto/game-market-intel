@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-14T14:37:50.205083+00:00",
-  "fetchCount": 214,
+  "lastUpdated": "2026-12-15T19:42:15.519578+00:00",
+  "fetchCount": 215,
   "items": [
+    {
+      "id": "brief-20261215-38dcca36",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "英雄聯盟LCP賽制",
+      "detail": "2027新賽季取消冠軍積分，全面改採由下而上晉級",
+      "action": "了解新賽制",
+      "platform": "pc",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
+    },
     {
       "id": "brief-20261214-c7a36f32",
       "priority": "urgent",
@@ -157,70 +168,59 @@
       "fetchedAt": "2026-12-11T15:31:50.657987+00:00"
     },
     {
-      "id": "brief-20261211-70779701",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "巫師 4 與戰神新情報",
-      "detail": "TGA 揭露巫師 4 及戰神勞菲新作消息",
-      "action": "關注後續實機影片",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-11T15:29:12.495004+00:00"
-    },
-    {
-      "id": "brief-20261211-892d1a52",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "空洞騎士大型更新上線",
-      "detail": "絲之歌免費大型更新悲傷之海今晚 11 時推出",
-      "action": "準備更新體驗遊戲",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-11T15:29:12.495004+00:00"
-    },
-    {
-      "id": "brief-20261210-39e20d1c",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "王國之心 4 TGA亮相",
-      "detail": "多款迪士尼IP改編遊戲宣傳影片曝光。",
-      "action": "關注TGA最新動態",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-10T14:39:34.149953+00:00"
-    },
-    {
-      "id": "brief-20261209-80c2d803",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "米哈遊UE5二游大作（新發現・高威脅）",
-      "detail": "米哈遊技術力升級至UE5的次世代二游旗艦，對整體二次元市場具備極大降維打擊威脅。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-09T11:46:37.304446+00:00"
-    },
-    {
-      "id": "brief-20261209-c1b16666",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "無限速（新發現・高威脅）",
-      "detail": "前少前核心團隊操刀，賽車結合美少女二游概念具備話題性與強大潛力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-09T11:46:37.304446+00:00"
-    },
-    {
-      "id": "brief-20261214-b80ddfd5",
+      "id": "brief-20261215-22c79cdd",
       "priority": "watch",
       "icon": "👁",
-      "title": "生化奇兵重製版公開",
-      "detail": "2K公開系列未來影片，將實現20年前未能達成的要素。",
-      "action": "觀看官方預告影片",
+      "title": "密特羅德絕境嗜生",
+      "detail": "專場Direct線上節目將於2027年1月登場",
+      "action": "關注節目資訊",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-14T14:37:29.384203+00:00"
+      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
+    },
+    {
+      "id": "brief-20261215-d9f7b574",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "數碼寶貝青空之證",
+      "detail": "系列第11部動畫作品，故事舞台來到學園，預定4月開播",
+      "action": "追蹤播出動態",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
+    },
+    {
+      "id": "brief-20261215-31d892fe",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "深淵傳奇重響",
+      "detail": "台詞全數重寫並由緋紅結繫團隊操刀動作，預定2027年發售",
+      "action": "加入願望清單",
+      "platform": "console",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
+    },
+    {
+      "id": "brief-20261215-bdc5639f",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "極限競速地平線6",
+      "detail": "公開以沖繩為舞台的首個DLC開發座談影片",
+      "action": "觀看介紹影片",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
+    },
+    {
+      "id": "brief-20261215-22296804",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "戰慄時空2設定集",
+      "detail": "推出修訂增補版，收錄未問世三部曲概念設計",
+      "action": "預購收藏",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
     }
   ]
 }

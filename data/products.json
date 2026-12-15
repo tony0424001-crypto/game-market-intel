@@ -13959,13 +13959,13 @@
     "threat": "high",
     "threatReason": "熱門小說IP改編，具備廣泛的受眾基礎。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 75,
     "launchEst": "2026-Q4",
     "desc": "改編自熱門玄幻小說《斗羅大陸》的全新手遊，由三七互娛發行。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：目前缺乏關於《斗羅大陸：啟程》的最新公開資訊，遊戲狀態仍為「announced」，預計上線時間為2026年Q4。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方公告。\n(2). 關注是否有新的測試或預約活動釋出。\n(3). 評估其IP在市場上的潛在影響力。",
+    "threatAnalysis": "【國民級IP手遊化】三七互娛發行的大型IP手遊，具備極強的吸金能力與廣泛的大眾知名度。\n\n▶ 建議行動：\n(1). 監控其買量投放力度與商業化設計模型。\n(2). 評估其對同品類MMO或卡牌市場的用戶分流。",
     "verified": "Agent 發現 (2026-08-31)",
     "category": "active",
     "testType": "待確認",
@@ -13979,9 +13979,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-13",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -14010,7 +14010,7 @@
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】critical\n\n▶ 描述：育碧開發的《波斯王子》系列新作，已於2024年1月18日全球發售PC與主機版本，並於2025年4月14日推出全球行動版，中國行動版則於2026年初上線。遊戲廣受好評，近期於2026年9月10日宣布Steam版將支持直啟。\n\n▶ 建議行動：\n(1). 持續關注其DLC內容更新與玩家評價。\n(2). 評估其在動作冒險平台遊戲市場的長期影響力。\n(3). 關注育碧PC平台策略調整對其市場表現的影響。",
+    "threatAnalysis": "【育碧橫版動作經典IP】作為已上線的優質銀河惡魔城作品，口碑良好但後續內容更新與長尾熱度逐漸趨於平穩。\n\n▶ 建議行動：\n(1). 持續追蹤平台特價促銷時的銷量反彈與玩家評價。\n(2). 作為橫版動作品類的品質標竿進行參考。",
     "verified": "版號雷達 (2026-08-31)",
     "category": "tracking",
     "testType": "待確認",
@@ -14067,9 +14067,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-13",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "遊戲已於2024年1月18日全球發售PC與主機版本，並於2025年4月14日推出全球行動版，中國行動版則於2026年初上線。近期於2026年9月10日宣布Steam版將支持直啟。",
@@ -14092,13 +14092,13 @@
     "threat": "high",
     "threatReason": "國民級MMORPG IP改編，由知名廠商心動公司發行。",
     "prereg": null,
-    "sentiment": 65,
+    "sentiment": 72,
     "launchEst": "待定",
     "desc": "經典MMORPG「仙境傳說」IP的全新作品。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：目前缺乏關於《仙境傳說：重生》的最新公開資訊，遊戲狀態仍為「announced」，上線時間待定。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方公告。\n(2). 關注是否有新的測試或預約活動釋出。\n(3). 評估其IP在市場上的潛在影響力。",
+    "threatAnalysis": "【經典IP情懷重現】心動公司操刀的RO系列新作，情懷牌與社交系統具備固定收益盤。\n\n▶ 建議行動：\n(1). 評估其在東南亞與台港澳地區的宣發與首發營收表現。\n(2). 分析其對懷舊MMO市場的競爭壓力和用戶留存策略。",
     "verified": "版號雷達 (2026-08-31)",
     "category": "active",
     "testType": "待確認",
@@ -14112,9 +14112,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-13",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -14141,7 +14141,7 @@
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：目前缺乏關於《紅警：榮耀》的最新公開資訊，遊戲狀態仍為「announced」，上線時間待定。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方公告。\n(2). 關注是否有新的測試或預約活動釋出。\n(3). 評估其IP在市場上的潛在影響力。",
+    "threatAnalysis": "【騰訊SLG/RTS情懷大作】結合紅警IP與大廠發行資源，具備強大的策略手遊市場競爭潛力。\n\n▶ 建議行動：\n(1). 密切關注其封測與大規模投放的節奏。\n(2). 評估其對中重度SLG市場的衝擊與玩家吸納能力。",
     "verified": "版號雷達 (2026-08-31)",
     "category": "active",
     "testType": "待確認",
@@ -14155,9 +14155,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-13",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -14184,7 +14184,7 @@
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：目前缺乏關於《古龍群俠錄》的最新公開資訊，遊戲狀態仍為「announced」，上線時間待定。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方公告。\n(2). 關注是否有新的測試或預約活動釋出。\n(3). 評估其IP在市場上的潛在影響力。",
+    "threatAnalysis": "【武俠IP重磅產品】愷英網絡開發的武俠題材大作，鎖定華語圈核心武俠受眾。\n\n▶ 建議行動：\n(1). 追蹤其武俠題材在年輕族群中的轉化成效。\n(2). 評估其對同品類國風武俠遊戲的威脅程度。",
     "verified": "版號雷達 (2026-08-31)",
     "category": "active",
     "testType": "待確認",
@@ -14198,9 +14198,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-13",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -14265,13 +14265,13 @@
     "threat": "high",
     "threatReason": "知名MMORPG IP續作，由知名遊戲公司多益網絡開發。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 68,
     "launchEst": "待定",
     "desc": "多益網絡旗下經典MMORPG「夢想世界」系列的最新作品。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：目前缺乏關於《夢想世界：弈劍逍遙》的最新公開資訊，遊戲狀態仍為「announced」，上線時間待定。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方公告。\n(2). 關注是否有新的測試或預約活動釋出。\n(3). 評估其IP在市場上的潛在影響力。",
+    "threatAnalysis": "【多益網絡經典IP延伸】依托多益長線營運實力與經典回合制/仙俠底蘊，核心受眾穩固。\n\n▶ 建議行動：\n(1). 關注其開測時的創新玩法與老IP新做之市場反應。\n(2). 評估其對傳統回合制市場的防守與擴張能力。",
     "verified": "版號雷達 (2026-08-31)",
     "category": "active",
     "testType": "待確認",
@@ -14285,9 +14285,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-13",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -14309,13 +14309,13 @@
     "threat": "high",
     "threatReason": "潛力動作RPG新作，同時登陸PC和PS5平台。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 78,
     "launchEst": "待定",
     "desc": "一款在PC和PS5平台發行的動作角色扮演遊戲。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：目前缺乏關於《失落之魂》的最新公開資訊，遊戲狀態仍為「announced」，上線時間待定。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方公告。\n(2). 關注是否有新的測試或預約活動釋出。\n(3). 評估其IP在市場上的潛在影響力。",
+    "threatAnalysis": "【中國之星計畫旗艦動作遊戲】高水準的動作打擊感與次世代畫面，備受全球動作遊戲愛好者期待。\n\n▶ 建議行動：\n(1). 持續跟進發售節奏與實際遊玩品質評測。\n(2). 評估其在全球動作單機市場的競爭定位。",
     "verified": "版號雷達 (2026-08-31)",
     "category": "active",
     "testType": "待確認",
@@ -14329,9 +14329,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-13",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -14352,13 +14352,13 @@
     "threat": "high",
     "threatReason": "具備二次元風格和潛在抽卡機制，開發商名稱也暗示其品類。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 74,
     "launchEst": "待定",
     "desc": "幻萌避風港開發的二次元風格角色扮演手遊。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：目前缺乏關於《蒼藍避風港》的最新公開資訊，遊戲狀態仍為「announced」，上線時間待定。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方公告。\n(2). 關注是否有新的測試或預約活動釋出。\n(3). 評估其IP在市場上的潛在影響力。",
+    "threatAnalysis": "【二次元戰艦/少女題材】幻萌網路旗下新品，具備深厚的二次元核心粉絲基礎與話題製造能力。\n\n▶ 建議行動：\n(1). 密切追蹤其美術風格、玩法創新度與測試反饋。\n(2). 評估其對同品類二次元手遊市場的用戶爭奪壓力。",
     "verified": "版號雷達 (2026-08-31)",
     "category": "active",
     "testType": "待確認",
@@ -14372,9 +14372,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-13",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-08-31",
-    "lastChecked": "2026-09-13",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -46759,13 +46759,13 @@
     "threat": "low",
     "threatReason": "玩法偏向休閒與卡牌經營，對核心二游或大IP市場威脅較小。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 50,
     "launchEst": "2027-03",
     "desc": "結合卡牌玩法與奇幻餐廳經營的料理手遊新作。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】玩法偏向休閒與卡牌經營，對核心二游或大IP市場威脅較小。",
+    "threatAnalysis": "【獨立輕量產品】遊戲定位偏向休閒輕量，市場討論度與宣傳力度相對有限，對主流市場不構成顯著威脅。\n\n▶ 建議行動：\n(1). 持續追蹤其上線前的宣傳節奏與核心玩法差異化。\n(2). 若後續公測表現平庸則維持低關注度。\n(3). 無需投入過多防禦性資源。",
     "verified": "Agent 發現 (2026-12-14)",
     "category": "active",
     "testType": "待確認",
@@ -46785,9 +46785,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-12-14",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -46808,13 +46808,13 @@
     "threat": "medium",
     "threatReason": "具備輕小說IP改編基礎，在動漫粉絲群體中具備一定吸引力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 60,
     "launchEst": "2025-12",
     "desc": "改編自知名輕小說的異世界農場與村莊開拓經營手遊。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】具備輕小說IP改編基礎，在動漫粉絲群體中具備一定吸引力。",
+    "threatAnalysis": "【IP改編休閒模擬】藉由知名輕小說IP改編，具備一定核心粉絲基本盤，但模擬經營類型的市場天花板較為固定。\n\n▶ 建議行動：\n(1). 觀察其預約轉化率與開服首月的留存數據。\n(2). 評估是否會分流同類休閒農場或模擬經營類玩家。",
     "verified": "Agent 發現 (2026-12-14)",
     "category": "active",
     "testType": "待確認",
@@ -46834,9 +46834,9 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-12-14",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -46858,13 +46858,13 @@
     "threat": "critical",
     "threatReason": "大廠 FromSoftware 旗下的重量級機甲動作 IP 新作，具備極高的市場討論度。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 90,
     "launchEst": "2027",
     "desc": "FromSoftware 旗下機甲動作名作《機戰傭兵》系列最新續作。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】大廠 FromSoftware 旗下的重量級機甲動作 IP 新作，具備極高的市場討論度。",
+    "threatAnalysis": "【頂級硬核動作大作】FromSoftware金字招牌與機甲題材的結合，具備極高的硬核玩家號召力與全平台影響力。\n\n▶ 建議行動：\n(1). 密切關注官方釋出的實機遊玩影片與發售日確切情報。\n(2). 評估其對同期硬核動作與單機/買斷制市場的注意力虹吸效應。\n(3). 提前做好宣傳檔期的規避規劃。",
     "verified": "Agent 發現 (2026-12-14)",
     "category": "active",
     "testType": "待確認",
@@ -46878,9 +46878,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-12-14",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -46902,13 +46902,13 @@
     "threat": "critical",
     "threatReason": "生化危機經典作品重製，承載大量老玩家情懷，具備現象級潛力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 92,
     "launchEst": "2027-Q3",
     "desc": "Capcom 經典恐怖生存大作《惡靈古堡：聖女密碼》的全面重製版本。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】生化危機經典作品重製，承載大量老玩家情懷，具備現象級潛力。",
+    "threatAnalysis": "【全球頂級恐怖IP重製】Capcom高品質重製系列的延 續，經典情懷與現代化技術的結合對全球單機市場具備強大統治力。\n\n▶ 建議行動：\n(1). 追蹤2027 Q3前後的行銷宣傳與媒體評分走勢。\n(2). 評估其對恐怖解謎及生存遊戲品類同期的巨大壓制力。",
     "verified": "Agent 發現 (2026-12-14)",
     "category": "active",
     "testType": "待確認",
@@ -46922,9 +46922,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-12-14",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -46946,13 +46946,13 @@
     "threat": "medium",
     "threatReason": "特定題材的二次元/文字互動類型，對垂直受眾有一定吸引力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 55,
     "launchEst": "2026-01",
     "desc": "黑暗心理向美少女/乙女風格的仿生人互動冒險遊戲。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】特定題材的二次元/文字互動類型，對垂直受眾有一定吸引力。",
+    "threatAnalysis": "【賽博朋克題材中型產品】題材切中市場熱點，但開發商背景與宣發聲量尚不足以構成一線威脅。\n\n▶ 建議行動：\n(1). 定期檢視其測試反饋與實際上線表現。\n(2). 確認是否具備獨特玩法亮點或僅為題材跟風作。",
     "verified": "Agent 發現 (2026-12-14)",
     "category": "active",
     "testType": "待確認",
@@ -46972,9 +46972,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-12-14",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -46996,13 +46996,13 @@
     "threat": "critical",
     "threatReason": "由知名大廠 FromSoftware 開發的全新 IP 動作 RPG，備受核心玩家矚目。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 88,
     "launchEst": "2026-03-18",
     "desc": "FromSoftware 帶來的全新動作 RPG 力作。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】由知名大廠 FromSoftware 開發的全新 IP 動作 RPG，備受核心玩家矚目。",
+    "threatAnalysis": "【FromSoftware重量級新品】大廠頂級製作團隊操刀，黑暗奇幻風格備受全球核心玩家矚目。\n\n▶ 建議行動：\n(1). 緊盯上市前後的社群聲量與實機評價。\n(2). 防範其對同檔期動作RPG與黑暗風格產品的流量壟斷。",
     "verified": "Agent 發現 (2026-12-14)",
     "category": "active",
     "testType": "待確認",
@@ -47016,9 +47016,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "addedAt": "2026-12-14",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-15",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   }
