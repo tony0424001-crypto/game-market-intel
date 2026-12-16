@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-15T19:42:15.519578+00:00",
-  "fetchCount": 215,
+  "lastUpdated": "2026-12-16T11:50:32.215353+00:00",
+  "fetchCount": 216,
   "items": [
+    {
+      "id": "brief-20261216-cb336543",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "鬼滅之刃 Mobile – 劍擊（新發現・高威脅）",
+      "detail": "超級頂級動漫 IP 改編手遊，市場吸金與流量潛力極其巨大。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-16T11:50:32.215353+00:00"
+    },
+    {
+      "id": "brief-20261216-ed72f4b4",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "ASVALD：THE UNSEEN（新發現・高威脅）",
+      "detail": "大廠 Com2uS 推出的大型 MMORPG 新作，具備一定的市場關注度。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-16T11:50:32.215353+00:00"
+    },
+    {
+      "id": "brief-20261216-b1d1fcb6",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "瑪奇Mobile暗黑術士",
+      "detail": "推出全新轉職暗黑術士及深淵排名系統。",
+      "action": "上線體驗新職業",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-16T11:50:04.714215+00:00"
+    },
     {
       "id": "brief-20261215-38dcca36",
       "priority": "urgent",
@@ -157,70 +190,37 @@
       "fetchedAt": "2026-12-11T15:31:50.657987+00:00"
     },
     {
-      "id": "brief-20261211-a92a7886",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "艾卡Online：經典版（新發現・高威脅）",
-      "detail": "經典 MMORPG 回憶殺加上跨國同服國戰設定，對核心 MMORPG 玩家具有高度號召力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-11T15:31:50.657987+00:00"
-    },
-    {
-      "id": "brief-20261215-22c79cdd",
+      "id": "brief-20261216-5fec3ae5",
       "priority": "watch",
       "icon": "👁",
-      "title": "密特羅德絕境嗜生",
-      "detail": "專場Direct線上節目將於2027年1月登場",
-      "action": "關注節目資訊",
+      "title": "女神異聞錄4重製",
+      "detail": "官方公開首部服裝展示影片與多張中文遊戲截圖。",
+      "action": "觀看影片",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
+      "fetchedAt": "2026-12-16T11:50:04.714215+00:00"
     },
     {
-      "id": "brief-20261215-d9f7b574",
+      "id": "brief-20261216-d810dff1",
       "priority": "watch",
       "icon": "👁",
-      "title": "數碼寶貝青空之證",
-      "detail": "系列第11部動畫作品，故事舞台來到學園，預定4月開播",
-      "action": "追蹤播出動態",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
-    },
-    {
-      "id": "brief-20261215-31d892fe",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "深淵傳奇重響",
-      "detail": "台詞全數重寫並由緋紅結繫團隊操刀動作，預定2027年發售",
-      "action": "加入願望清單",
+      "title": "朧村正怪奇譚釋出實機",
+      "detail": "公開鬼助傳實機遊玩影片，預定2月發售。",
+      "action": "觀看實機影片",
       "platform": "console",
-      "source": "4Gamers",
-      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-16T11:50:04.714215+00:00"
     },
     {
-      "id": "brief-20261215-bdc5639f",
+      "id": "brief-20261216-37b8d35a",
       "priority": "info",
       "icon": "ℹ️",
-      "title": "極限競速地平線6",
-      "detail": "公開以沖繩為舞台的首個DLC開發座談影片",
-      "action": "觀看介紹影片",
-      "platform": "console",
+      "title": "妮姬營收破15億",
+      "detail": "上市四年累計營收突破15億美元，創韓國二次元紀錄。",
+      "action": "關注後續活動",
+      "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
-    },
-    {
-      "id": "brief-20261215-22296804",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "戰慄時空2設定集",
-      "detail": "推出修訂增補版，收錄未問世三部曲概念設計",
-      "action": "預購收藏",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
+      "fetchedAt": "2026-12-16T11:50:04.714215+00:00"
     }
   ]
 }
