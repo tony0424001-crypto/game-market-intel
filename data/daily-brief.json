@@ -1,7 +1,62 @@
 {
-  "lastUpdated": "2026-12-16T11:50:32.215353+00:00",
-  "fetchCount": 216,
+  "lastUpdated": "2026-12-17T06:16:43.569438+00:00",
+  "fetchCount": 217,
   "items": [
+    {
+      "id": "brief-20261217-635b41df",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "跑跑卡丁車：重啟進化（新發現・高威脅）",
+      "detail": "經典童年競速IP重啟，大廠Nexon出品，台港澳市場具有極高的情懷號召力與競技熱度。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
+    },
+    {
+      "id": "brief-20261217-9dd307ba",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "深淵傳奇 重響（新發現・高威脅）",
+      "detail": "萬代傳奇系列神作重製，戰鬥系統由一流動作團隊打造，對動作RPG市場具備實質威脅。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
+    },
+    {
+      "id": "brief-20261217-b2f2f16e",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "洛克人：雙重超載（新發現・高威脅）",
+      "detail": "40週年重量級經典IP重啟，動作天王卡普空操刀，備受全球動作遊戲愛好者關注。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
+    },
+    {
+      "id": "brief-20261217-79ad3461",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "英雄傳說 零之軌跡 Remake（新發現・高威脅）",
+      "detail": "軌跡系列龐大粉絲基礎與重製高品質，在二次元與JRPG玩家群體中具有高度號召力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
+    },
+    {
+      "id": "brief-20261217-6350eda4",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "《跑跑卡丁車》明年1月封測",
+      "detail": "NEXON重新出發，首度開放16人淘汰道具賽。",
+      "action": "把握封測資格",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-17T06:16:26.062689+00:00"
+    },
     {
       "id": "brief-20261216-cb336543",
       "priority": "urgent",
@@ -157,70 +212,15 @@
       "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
     },
     {
-      "id": "brief-20261212-8e46bb6d",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "GTA6奪TGA年度大獎",
-      "detail": "Rockstar Games旗下GTA6囊括TGA 2026共8項大獎。",
-      "action": "立即關注獲獎資訊",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-12T14:57:22.053034+00:00"
-    },
-    {
-      "id": "brief-20261211-3c80f27b",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "逆轉裁判：完全新作（新發現・高威脅）",
-      "detail": "殿堂級推理解謎IP正統續作，核心主創回歸具有強大話題性與粉絲黏著度。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-11T15:31:50.657987+00:00"
-    },
-    {
-      "id": "brief-20261211-4016e45b",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "仙劍奇俠傳四重製版：雙劍合璧（新發現・高威脅）",
-      "detail": "極具代表性的華人殿堂級回憶IP重製，預期將引發華語市場的高度關注與情懷消費。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-11T15:31:50.657987+00:00"
-    },
-    {
-      "id": "brief-20261216-5fec3ae5",
+      "id": "brief-20261217-ee0c4f03",
       "priority": "watch",
       "icon": "👁",
-      "title": "女神異聞錄4重製",
-      "detail": "官方公開首部服裝展示影片與多張中文遊戲截圖。",
-      "action": "觀看影片",
+      "title": "新海誠新作動畫電影《窗》發表",
+      "detail": "距離故鄉兩億公里，預定2027年上映。",
+      "action": "關注後續視覺圖",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-16T11:50:04.714215+00:00"
-    },
-    {
-      "id": "brief-20261216-d810dff1",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "朧村正怪奇譚釋出實機",
-      "detail": "公開鬼助傳實機遊玩影片，預定2月發售。",
-      "action": "觀看實機影片",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-16T11:50:04.714215+00:00"
-    },
-    {
-      "id": "brief-20261216-37b8d35a",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "妮姬營收破15億",
-      "detail": "上市四年累計營收突破15億美元，創韓國二次元紀錄。",
-      "action": "關注後續活動",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-16T11:50:04.714215+00:00"
+      "fetchedAt": "2026-12-17T06:16:26.062689+00:00"
     }
   ]
 }
