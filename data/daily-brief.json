@@ -1,7 +1,95 @@
 {
-  "lastUpdated": "2026-12-17T06:16:43.569438+00:00",
-  "fetchCount": 217,
+  "lastUpdated": "2026-12-18T05:44:11.957626+00:00",
+  "fetchCount": 218,
   "items": [
+    {
+      "id": "brief-20261218-b4b8ce8a",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "勇者鬥惡龍 新手遊（新發現・高威脅）",
+      "detail": "日本國民級IP新作，封測評價極高，預期將引爆日本及全球市場。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
+    },
+    {
+      "id": "brief-20261218-8be5d16e",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "東方肉彈彈幕（新發現・高威脅）",
+      "detail": "擁有超高人氣的同人經典IP，動態彈幕與動作要素結合具備固定市場。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
+    },
+    {
+      "id": "brief-20261218-78fa38f6",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "多可比（新發現・高威脅）",
+      "detail": "頂級UE引擎打造的捕捉開放世界大作，畫面與話題性均屬頂標。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
+    },
+    {
+      "id": "brief-20261218-63f242f5",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "英雄聯盟：MMO（新發現・高威脅）",
+      "detail": "全球頂級IP改編的MMO，備受全球玩家矚目，具備現象級潛力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
+    },
+    {
+      "id": "brief-20261218-ecf25c53",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "幻塔：新世界（新發現・高威脅）",
+      "detail": "成熟的開放世界IP續作，具備龐大玩家基數與大廠研發資源。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "官方公告",
+      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
+    },
+    {
+      "id": "brief-20261218-d1b9fd21",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "暗黑破壞神永生不朽更新",
+      "detail": "重大更新炎獄之治今正式上線，痛苦國度迎來終章。",
+      "action": "立即登入體驗全新劇情",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-18T05:43:55.175349+00:00"
+    },
+    {
+      "id": "brief-20261218-998a640f",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "怪物彈珠五等分合作",
+      "detail": "聖誕節造型合作活動今日開跑，推保證單抽轉蛋。",
+      "action": "參與活動抽五胞胎",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-18T05:43:55.175349+00:00"
+    },
+    {
+      "id": "brief-20261218-bf994563",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "Steam鐵道模擬限免",
+      "detail": "Train Simulator等付費DLC限時免費領。",
+      "action": "把握機會免費領取",
+      "platform": "console",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-18T05:43:55.175349+00:00"
+    },
     {
       "id": "brief-20261217-635b41df",
       "priority": "urgent",
@@ -133,94 +221,6 @@
       "platform": "mobile",
       "source": "新聞報導",
       "fetchedAt": "2026-12-14T14:37:50.205083+00:00"
-    },
-    {
-      "id": "brief-20261214-8d12f4b6",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "逃離塔科夫維修無限延長",
-      "detail": "伺服器技術維修無限期延長，原因未明引發玩家關注與熱議。",
-      "action": "關注官方最新公告",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-14T14:37:29.384203+00:00"
-    },
-    {
-      "id": "brief-20261214-71c32079",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "流亡黯道2 1.0上線",
-      "detail": "繁中正式版上線，全平台同時在線人數突破95萬人創新高。",
-      "action": "立即登入體驗新版本",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-14T14:37:29.384203+00:00"
-    },
-    {
-      "id": "brief-20261213-d0fd99fe",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "惡魔化身：聖女密碼 2027（新發現・高威脅）",
-      "detail": "恐怖生存巨作重製，具備極高話題度與龐大情懷基礎。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
-    },
-    {
-      "id": "brief-20261213-14e4ceee",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "三國志 15（新發現・高威脅）",
-      "detail": "歷史模擬策略遊戲的重量級正統續作，具有極高的歷史IP影響力與改編手遊潛力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
-    },
-    {
-      "id": "brief-20261213-5f3e48d6",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "崩壞：星穹鐵道 × 最終幻想 VII 重製版聯動（新發現・高威脅）",
-      "detail": "兩大頂級IP強強聯手，預期將在全球二次元與核心玩家社群引起現象級討論與營收暴衝。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
-    },
-    {
-      "id": "brief-20261213-7be4c4e2",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "崩壞：星穹鐵道 4.8（新發現・高威脅）",
-      "detail": "米哈遊頭部二次元抽卡大作，版本更新極具市場號召力與營收吸金能力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
-    },
-    {
-      "id": "brief-20261213-6edc9e14",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "鳴潮 4.0（新發現・高威脅）",
-      "detail": "頭部二次元開放世界大作的大型版本迭代，持續維持高熱度與玩家黏著度。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-13T13:40:29.378907+00:00"
-    },
-    {
-      "id": "brief-20261217-ee0c4f03",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "新海誠新作動畫電影《窗》發表",
-      "detail": "距離故鄉兩億公里，預定2027年上映。",
-      "action": "關注後續視覺圖",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-17T06:16:26.062689+00:00"
     }
   ]
 }
