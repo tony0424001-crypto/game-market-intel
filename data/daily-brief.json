@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-18T05:44:11.957626+00:00",
-  "fetchCount": 218,
+  "lastUpdated": "2026-12-19T05:31:12.915496+00:00",
+  "fetchCount": 219,
   "items": [
+    {
+      "id": "brief-20261219-f427c060",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "英雄傳說 界之軌跡 II（新發現・高威脅）",
+      "detail": "卡爾瓦德篇完結作，備受日系RPG玩家關注。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-19T05:31:12.915496+00:00"
+    },
+    {
+      "id": "brief-20261219-47d4bc73",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "英雄傳說 碧之軌跡 Remake（新發現・高威脅）",
+      "detail": "承接軌跡系列龐大粉絲基礎，重製版話題性十足。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-19T05:31:12.915496+00:00"
+    },
+    {
+      "id": "brief-20261219-e69cad79",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "仁王3 DLC天草大亂",
+      "detail": "黑暗戰國動作RPG仁王3的第二彈DLC天草大亂已正式發布。",
+      "action": "立即下載遊玩",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
+    },
+    {
+      "id": "brief-20261219-6581cfbd",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "幻獸帕魯Xbox免費玩",
+      "detail": "幻獸帕魯即日起加入Xbox免費遊玩日活動供會員暢玩。",
+      "action": "登入主機暢玩",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
+    },
     {
       "id": "brief-20261218-b4b8ce8a",
       "priority": "urgent",
@@ -157,70 +201,26 @@
       "fetchedAt": "2026-12-16T11:50:32.215353+00:00"
     },
     {
-      "id": "brief-20261216-ed72f4b4",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "ASVALD：THE UNSEEN（新發現・高威脅）",
-      "detail": "大廠 Com2uS 推出的大型 MMORPG 新作，具備一定的市場關注度。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-16T11:50:32.215353+00:00"
-    },
-    {
-      "id": "brief-20261216-b1d1fcb6",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "瑪奇Mobile暗黑術士",
-      "detail": "推出全新轉職暗黑術士及深淵排名系統。",
-      "action": "上線體驗新職業",
+      "id": "brief-20261219-5588b0d0",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "燕雲十六聲獲TGA大獎",
+      "detail": "武俠手遊燕雲十六聲奪下2026年TGA最佳手機遊戲獎。",
+      "action": "關注後續更新",
       "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-16T11:50:04.714215+00:00"
+      "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
     },
     {
-      "id": "brief-20261215-38dcca36",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "英雄聯盟LCP賽制",
-      "detail": "2027新賽季取消冠軍積分，全面改採由下而上晉級",
-      "action": "了解新賽制",
-      "platform": "pc",
+      "id": "brief-20261219-e29aa370",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "槍神血熱2027上市",
+      "detail": "華麗槍戰動作遊戲槍神G.O.R.E.血熱確定3月25日發售。",
+      "action": "加入願望清單",
+      "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-15T19:42:15.519578+00:00"
-    },
-    {
-      "id": "brief-20261214-c7a36f32",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "死靈血族（新發現・高威脅）",
-      "detail": "由知名大廠 FromSoftware 開發的全新 IP 動作 RPG，備受核心玩家矚目。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-14T14:37:50.205083+00:00"
-    },
-    {
-      "id": "brief-20261214-6c4ac1de",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "生化危機：聖女密碼 重製版（新發現・高威脅）",
-      "detail": "生化危機經典作品重製，承載大量老玩家情懷，具備現象級潛力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-14T14:37:50.205083+00:00"
-    },
-    {
-      "id": "brief-20261214-14fbdb17",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "機戰傭兵：囚徒守夜（新發現・高威脅）",
-      "detail": "大廠 FromSoftware 旗下的重量級機甲動作 IP 新作，具備極高的市場討論度。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-14T14:37:50.205083+00:00"
+      "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
     }
   ]
 }
