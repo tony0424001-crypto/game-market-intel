@@ -1,7 +1,18 @@
 {
-  "lastUpdated": "2026-12-19T05:31:12.915496+00:00",
-  "fetchCount": 219,
+  "lastUpdated": "2026-12-20T05:25:51.401579+00:00",
+  "fetchCount": 220,
   "items": [
+    {
+      "id": "brief-20261220-bc5863d7",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "潛水員戴夫DLC",
+      "detail": "合作DLC一番與哥吉拉年底下架，深海迷航2為最後內容。",
+      "action": "把握時間遊玩",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
+    },
     {
       "id": "brief-20261219-f427c060",
       "priority": "urgent",
@@ -157,70 +168,59 @@
       "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
     },
     {
-      "id": "brief-20261217-b2f2f16e",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "洛克人：雙重超載（新發現・高威脅）",
-      "detail": "40週年重量級經典IP重啟，動作天王卡普空操刀，備受全球動作遊戲愛好者關注。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
-    },
-    {
-      "id": "brief-20261217-79ad3461",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "英雄傳說 零之軌跡 Remake（新發現・高威脅）",
-      "detail": "軌跡系列龐大粉絲基礎與重製高品質，在二次元與JRPG玩家群體中具有高度號召力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
-    },
-    {
-      "id": "brief-20261217-6350eda4",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "《跑跑卡丁車》明年1月封測",
-      "detail": "NEXON重新出發，首度開放16人淘汰道具賽。",
-      "action": "把握封測資格",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-17T06:16:26.062689+00:00"
-    },
-    {
-      "id": "brief-20261216-cb336543",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "鬼滅之刃 Mobile – 劍擊（新發現・高威脅）",
-      "detail": "超級頂級動漫 IP 改編手遊，市場吸金與流量潛力極其巨大。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-16T11:50:32.215353+00:00"
-    },
-    {
-      "id": "brief-20261219-5588b0d0",
+      "id": "brief-20261220-cde37d79",
       "priority": "watch",
       "icon": "👁",
-      "title": "燕雲十六聲獲TGA大獎",
-      "detail": "武俠手遊燕雲十六聲奪下2026年TGA最佳手機遊戲獎。",
-      "action": "關注後續更新",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
-    },
-    {
-      "id": "brief-20261219-e29aa370",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "槍神血熱2027上市",
-      "detail": "華麗槍戰動作遊戲槍神G.O.R.E.血熱確定3月25日發售。",
-      "action": "加入願望清單",
+      "title": "膽大黨第三季",
+      "detail": "動畫第三季2027年7月開播，2028年推劇場版。",
+      "action": "關注後續播映",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
+      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
+    },
+    {
+      "id": "brief-20261220-8eaee49d",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "家庭教師動畫",
+      "detail": "官方於Jump Festa正式宣布新作動畫製作消息。",
+      "action": "等待上映消息",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
+    },
+    {
+      "id": "brief-20261220-73e854be",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "火影忍者新漫畫",
+      "detail": "官方宣布2027年展開鳴人空白故事短期連載。",
+      "action": "記下連載時間",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
+    },
+    {
+      "id": "brief-20261220-47116b53",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "咒術迴戰續篇",
+      "detail": "死滅迴游後篇動畫宣布2027年10月開播。",
+      "action": "持續關注情報",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
+    },
+    {
+      "id": "brief-20261220-f24d284b",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "魔獸爭霸影集",
+      "detail": "官方宣布將改編為電視影集，最後一戰同步開發電影。",
+      "action": "追蹤影視進度",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
     }
   ]
 }

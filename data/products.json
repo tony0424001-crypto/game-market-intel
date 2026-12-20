@@ -16631,13 +16631,13 @@
     "threat": "medium",
     "threatReason": "騰訊出品，三國IP具備一定號召力，但塔防類遊戲市場威脅性通常不如RPG。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 65,
     "launchEst": "2026-Q4",
     "desc": "騰訊推出的三國題材塔防策略手遊，結合了三國武將養成與塔防玩法。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【medium】目前仍處於事前預約狀態，預計2026年Q4上線。作為騰訊遊戲發行的三國題材塔防遊戲，具備一定市場基礎，威脅等級維持medium。\n\n▶ 建議行動：\n(1). 密切關注其上線後的市場表現與營收情況。\n(2). 分析其在塔防遊戲品類中的競爭力。\n(3). 監測騰訊的宣傳與推廣力度。",
+    "threatAnalysis": "【品類防守威脅】結合塔防與三國題材，具備穩定受眾群體。\n\n▶ 建議行動：\n(1). 密切關注其預註冊轉化數據與實際上市表現。\n(2). 針對塔防/策略同業進行競品投放監測。\n(3). 檢視自身產品在三國題材上的差異化優勢。",
     "verified": "Agent 發現 (2026-09-05)",
     "category": "active",
     "testType": "待確認",
@@ -16657,9 +16657,9 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-05",
-    "lastChecked": "2026-09-19",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -16681,13 +16681,13 @@
     "threat": "high",
     "threatReason": "網易大廠開發，金庸頂級武俠IP，開放世界RPG玩法，具備極高市場潛力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 80,
     "launchEst": "2027-Q2",
     "desc": "網易開發的金庸武俠IP改編開放世界RPG，重現射鵰江湖。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【high】目前仍處於公布狀態，預計2027年Q2上線。作為網易遊戲開發的金庸大IP改編，具備較高市場潛力，威脅等級維持high。\n\n▶ 建議行動：\n(1). 持續關注官方發布的任何測試或上線消息。\n(2). 監測同類武俠MMORPG市場動態。\n(3). 評估IP熱度與網易的研發實力。",
+    "threatAnalysis": "【大廠重磅武俠IP威脅】網易研發的金庸武俠大作，具備頂級宣發與畫面表現力。\n\n▶ 建議行動：\n(1). 持續追蹤網易對該項目的測試節奏與實機口碑。\n(2). 評估其對武俠/開放世界市場的份額瓜分。\n(3). 強化自身產品在長線留存與社群營運的競爭力。",
     "verified": "Agent 發現 (2026-09-05)",
     "category": "active",
     "testType": "待確認",
@@ -16707,9 +16707,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-05",
-    "lastChecked": "2026-09-19",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -16731,13 +16731,13 @@
     "threat": "critical",
     "threatReason": "莉莉絲大廠，知名IP續作，已於全球市場上線並取得良好成績，具備極高市場影響力。",
     "prereg": null,
-    "sentiment": 85,
+    "sentiment": 70,
     "launchEst": "2024-08",
     "desc": "莉莉絲遊戲《劍與遠征》IP的全新開放世界RPG續作，主打探索與策略戰鬥。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【critical】《劍與遠征：啟程》已於2024年8月上線，作為莉莉絲遊戲的知名IP衍生作，預計長期霸榜、話題度極高，威脅等級維持critical。\n\n▶ 建議行動：\n(1). 持續監測遊戲的全球營收表現與玩家活躍度。\n(2). 分析其內容更新與活動對玩家留存的影響。\n(3). 關注其在放置類RPG市場的競爭策略。",
+    "threatAnalysis": "【成熟期防守威脅】莉莉絲大世界放置RPG，已進入常態化營運，版本更新與版本活動是維持熱度的關鍵。\n\n▶ 建議行動：\n(1). 定期追蹤其營收榜單與大版本更新後的課金回升幅度。\n(2). 分析其卡牌放置與大世界探索結合的設計優勢。\n(3). 避免在同檔期與其大型改版正面碰撞。",
     "verified": "Agent 發現 (2026-09-05)",
     "category": "tracking",
     "testType": "待確認",
@@ -16761,9 +16761,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-05",
-    "lastChecked": "2026-09-19",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "遊戲已於2024年8月上線，目前處於長期營運階段。作為《劍與遠征》IP的衍生作，持續吸引玩家。",
@@ -16792,7 +16792,7 @@
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【medium】鷹角網絡開發的買斷制3D RPG，已於2024年2月27日上線。 遊戲上線初期評價兩極，雖然美術和UI受好評，但技術問題和文本爭議影響了其市場表現。 考慮到其買斷制模式和初期輿論，威脅等級從high調整為medium。\n\n▶ 建議行動：\n(1). 監測遊戲的長期玩家留存與口碑變化。\n(2). 分析其後續內容更新或DLC對玩家的吸引力。\n(3). 評估鷹角網絡在買斷制遊戲領域的發展策略。",
+    "threatAnalysis": "【買斷制單機長尾】鷹角網路的買斷制回合制RPG，話題熱度已過首發高峰期，轉入穩定長尾。\n\n▶ 建議行動：\n(1). 評估其買斷制模式在手遊市場的轉化表現作為參考。\n(2). 持續關注鷹角後續單機或新作開發動向。\n(3). 無需過度防守，專注於自身的線上競技或服務型產品。",
     "verified": "Agent 發現 (2026-09-05)",
     "category": "tracking",
     "testType": "待確認",
@@ -16821,13 +16821,15 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-05",
-    "lastChecked": "2026-09-19",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "遊戲已於2024年2月27日正式上線。 遊戲為買斷制3D RPG，上線初期因技術問題和文本質量受到部分批評，但也因UI設計、美術風格和戰鬥系統獲得好評。",
-    "eventNote": "遊戲已於2024年2月27日正式上線。 遊戲為買斷制3D RPG，上線初期因技術問題和文本質量受到部分批評，但也因UI設計、美術風格和戰鬥系統獲得好評。"
+    "eventNote": "遊戲已於2024年2月27日正式上線。 遊戲為買斷制3D RPG，上線初期因技術問題和文本質量受到部分批評，但也因UI設計、美術風格和戰鬥系統獲得好評。",
+    "excludedReason": "上線滿一年後話題度與營收長尾效應逐漸平緩，轉為核心買斷制長尾營運。",
+    "excludedAt": "2026-12-20"
   },
   {
     "id": 306,
@@ -16846,13 +16848,13 @@
     "threat": "high",
     "threatReason": "Nexon大廠出品，DNF知名IP改編格鬥手遊，具備龐大粉絲基礎和競技潛力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 75,
     "launchEst": "2027-Q3",
     "desc": "知名格鬥遊戲《DNF Duel》的行動版，將經典格鬥體驗帶到手機平台。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】Nexon旗下知名格鬥IP《DNF Duel》的行動版，預計於2027年Q3上線。此類IP改編手遊通常具備高關注度與潛在市場規模。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲開發進度與測試消息。\n(2). 關注Nexon在其他手遊產品上的市場策略與表現。\n(3). 評估DNF IP在行動市場的用戶基礎與付費潛力。",
+    "threatAnalysis": "【動作IP手遊威脅】Nexon將格鬥IP延伸至手遊平台，對動作/格鬥類手遊市場具備一定衝擊。\n\n▶ 建議行動：\n(1). 追蹤Nexon對該項目的跨平台測試計畫與社群反饋。\n(2). 評估其操作手感與PVP生態對同類產品的威脅。\n(3). 做好動作手遊的打擊感與內容更新防備。",
     "verified": "Agent 發現 (2026-09-05)",
     "category": "active",
     "testType": "待確認",
@@ -16872,9 +16874,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-05",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -16896,13 +16898,13 @@
     "threat": "high",
     "threatReason": "Bilibili發行，二次元風格，策略RPG玩法，已於全球市場上線，具備一定市場競爭力。",
     "prereg": null,
-    "sentiment": 65,
+    "sentiment": 68,
     "launchEst": "2023-07",
     "desc": "Bilibili發行的二次元即時策略RPG，結合了塔防與角色養成元素，已更名為《塵白禁區》。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】Bilibili發行、Studio Mirai開發的二次元遊戲，已於2023年7月上線並進入長期營運階段。目前未發現明顯衰退訊號，但需持續觀察其營收與玩家熱度。\n\n▶ 建議行動：\n(1). 定期監測遊戲在中國市場的營收排名與玩家社群討論度。\n(2). 關注遊戲版本更新內容與營運活動，評估其對玩家留存的影響。\n(3). 分析Bilibili在二次元遊戲領域的整體佈局與競爭態勢。",
+    "threatAnalysis": "【二次元策略營運防守】以協同戰鬥與古劍世界觀為特色的二次元策略遊戲，目前進入穩定長尾運作期。\n\n▶ 建議行動：\n(1). 觀察其版本活動與新角色推出時的營收回彈能力。\n(2).借鏡其多世界觀串聯與策略玩法的優缺點。\n(3). 針對二次元核心用戶進行精準防禦投放。",
     "verified": "Agent 發現 (2026-09-05)",
     "category": "tracking",
     "testType": "待確認",
@@ -16922,11 +16924,13 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-05",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
-    "sourceType": "模型知識推論"
+    "sourceType": "模型知識推論",
+    "excludedReason": "上線時間較久，二次元策略玩法受眾固定，近期營收與討論度呈現溫和下滑趨勢。",
+    "excludedAt": "2026-12-20"
   },
   {
     "id": 308,
@@ -16945,13 +16949,13 @@
     "threat": "critical",
     "threatReason": "Nexon大廠出品，國民級回憶IP《冒險島》全新MMORPG手遊，已在中國市場上線，預期將引發大規模懷舊熱潮。",
     "prereg": null,
-    "sentiment": 75,
+    "sentiment": 82,
     "launchEst": "2023-08",
     "desc": "Nexon官方正版授權，知名端遊《冒險島》IP的全新行動版MMORPG，高度還原端遊內容。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【關鍵威脅】Nexon旗下《冒險島》IP的行動版，已於2023年8月上線並進入長期營運階段。作為知名IP改編，其市場表現與玩家基礎穩固，目前未發現明顯衰退訊號。\n\n▶ 建議行動：\n(1). 持續關注遊戲在全球各主要市場的營收表現與玩家活躍度。\n(2). 分析Nexon對此IP的長期營運策略與內容更新頻率。\n(3). 評估其對同類MMORPG手遊市場的持續影響力。",
+    "threatAnalysis": "【長青IP強大威脅】Nexon經典IP手遊化，憑藉強大情懷與穩定課金生態持續展現強勁吸金能力。\n\n▶ 建議行動：\n(1). 持續監控其大型改版與週年慶活動的營收爆發力。\n(2). 分析其情懷營運與社交黏著劑的設計手法。\n(3). 避免與其大型改版或假期檔期強碰。",
     "verified": "Agent 發現 (2026-09-05)",
     "category": "tracking",
     "testType": "待確認",
@@ -16971,9 +16975,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-05",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
   },
@@ -16995,13 +16999,13 @@
     "threat": "high",
     "threatReason": "字節跳動大廠出品，二次元開放世界動作RPG，畫面精美，戰鬥流暢，具備成為爆款的潛力。",
     "prereg": null,
-    "sentiment": 80,
+    "sentiment": 76,
     "launchEst": "2027-01-15",
     "desc": "字節跳動旗下Nuverse開發的二次元開放世界動作RPG，主打高自由度探索與爽快戰鬥。",
     "tags": [
       "模型知識推論"
     ],
-    "threatAnalysis": "【高威脅】原名《Project Mugen》，現已更名為《Ananta》，並確認由Naked Rain開發、網易遊戲發行。全球發售日期已定，且已在部分地區上線，顯示其開發進度穩定且市場佈局廣泛。作為開放世界RPG，具備成為現象級產品的潛力。\n\n▶ 建議行動：\n(1). 密切關注全球發售前的宣傳活動與玩家預約情況。\n(2). 分析其在已上線地區的市場表現與用戶反饋，預判全球市場潛力。\n(3). 評估其在開放世界RPG賽道的競爭力，特別是與其他大廠產品的差異化。",
+    "threatAnalysis": "【硬核動作手遊威脅】字節跳動朝夕光年旗下魔幻風動作RPG，打擊感與PVE副本設計具備強烈競爭力。\n\n▶ 建議行動：\n(1). 密切關注其上市前夕的行銷宣傳與預約熱度。\n(2). 評估其對同品類硬核動作手遊市場的瓜分效應。\n(3). 強化自身產品的副本耐玩度與社交系統。",
     "verified": "Agent 發現 (2026-09-05)",
     "category": "active",
     "testType": "待確認",
@@ -17044,9 +17048,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-05",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "模型知識推論",
     "currentEvent": "遊戲已於2024年末正式更名為《Ananta》，並於2026年8月25日在Gamescom 2026 Opening Night Live上宣布全球發售日期為2027年1月15日。遊戲已於2023年7月14日在中國大陸上線，並於2025年5月28日在台港澳地區上線。"
@@ -17069,13 +17073,13 @@
     "threat": "medium",
     "threatReason": "開放世界合作遊戲，具備一定市場潛力，但開發商與具體玩法細節待觀察。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 65,
     "launchEst": "2027-Q1",
     "desc": "一款合作開放世界新作，玩家將化身「鬼影」勇闖東京異變廢墟。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【中等規模】由Acid Pixel Studios開發的合作開放世界生存狩獵遊戲，以末日東京為背景，概念新穎。然而，開發商知名度不高且上市時程未定，仍需觀察。\n\n▶ 建議行動：\n(1). 持續追蹤開發商的官方消息，特別是關於測試與上市日期的更新。\n(2). 關注遊戲實機演示與玩家社群的初期反饋，評估其玩法吸引力。\n(3). 比較其與其他同類型生存遊戲的競爭優勢。",
+    "threatAnalysis": "【潛在中等規模威脅】都市幻想題材新品，具備一定的風格化潛力。\n\n▶ 建議行動：\n(1). 追蹤後續開發商曝光與實機影片內容。\n(2). 評估其獨特美術風格對細分市場的吸納能力。\n(3). 列入日常競品雷達定期關注。",
     "verified": "Agent 發現 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17094,9 +17098,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "遊戲研發團隊已確認為Acid Pixel Studios。遊戲預計在PC Steam平台推出，但上市時程目前尚未公布。"
@@ -17119,13 +17123,13 @@
     "threat": "high",
     "threatReason": "由大廠 KONAMI 推出，雖然平台未完全確定，但作為 RPG 新作，具備較高關注度。",
     "prereg": null,
-    "sentiment": 75,
+    "sentiment": 72,
     "launchEst": "2027",
     "desc": "KONAMI 公布的全新 RPG 作品，預計於 2027 年推出，已公開故事與戰鬥預告。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【高威脅】Konami與ILCA合作開發的全新RPG，已確認於2027年多平台發售。Konami作為老牌大廠，其新作發布通常會引起市場高度關注。\n\n▶ 建議行動：\n(1). 密切關注Konami後續公布的具體發售日期與遊戲詳情。\n(2). 評估其在JRPG市場的潛在競爭力，特別是與其他知名日廠作品的比較。\n(3). 關注遊戲宣傳策略與玩家社群的討論熱度。",
+    "threatAnalysis": "【KONAMI大廠新作威脅】老牌大廠KONAMI投入的新世代手遊產品，具備一定製作水準。\n\n▶ 建議行動：\n(1). 密切關注KONAMI官方釋出的玩法細節與測試消息。\n(2). 評估其對全球或特定海外市場的影響力。\n(3). 做好跨國界的競品防禦準備。",
     "verified": "Agent 發現 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17148,9 +17152,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "Konami於2026年9月的State of Play直播中正式發表此款RPG新作，確認將於2027年登陸PS5、Xbox Series X|S和PC (Steam)平台。"
@@ -17173,13 +17177,13 @@
     "threat": "high",
     "threatReason": "由大廠 KONAMI 推出，動作冒險類型具備市場潛力，且背景設定獨特。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 72,
     "launchEst": "2027",
     "desc": "KONAMI 宣布的神秘動作冒險遊戲，背景設定在 1920 年代的紐約。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【高威脅】Konami發表的原創動作遊戲，獨特的1920年代爵士樂紐約背景結合魔法元素，具備吸引特定玩家群體的潛力。多平台發售也擴大了其市場覆蓋。\n\n▶ 建議行動：\n(1). 密切關注Konami後續公布的具體發售日期與遊戲詳情。\n(2). 評估其美術風格與玩法創新度在市場上的接受度。\n(3). 關注遊戲宣傳策略與玩家社群的討論熱度。",
+    "threatAnalysis": "【KONAMI研發動向威脅】KONAMI旗下的新IP企劃，題材具有一定吸引力。\n\n▶ 建議行動：\n(1). 定期檢視官方釋出的宣傳與開發進度。\n(2). 評估其美術風格與核心玩法對同類競品的壓力。\n(3). 維持情報收集與追蹤。",
     "verified": "Agent 發現 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17198,9 +17202,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "Konami於2026年9月的State of Play直播中正式發表此款動作遊戲新作，設定在1920年代的紐約，將登陸PS5、Xbox Series X|S和Steam平台，上市時程未定。"
@@ -17222,13 +17226,13 @@
     "threat": "critical",
     "threatReason": "鋼彈是全球知名的大型 IP，其手遊新作預期將吸引大量粉絲，具備現象級潛力。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 85,
     "launchEst": "2027-03",
     "desc": "一款全新的鋼彈動作遊戲，主打高機動性戰鬥，對抗「未知威脅」。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【關鍵威脅】鋼彈IP本身具有極高的市場號召力，但目前關於《鋼彈 叛逆軌道》的具體資訊極少，開發商與詳細發售計畫仍未公開。\n\n▶ 建議行動：\n(1). 持續監測所有與鋼彈IP相關的新遊戲發布消息，特別是行動平台。\n(2). 一旦有新資訊釋出，立即評估其玩法、美術風格與目標市場。\n(3). 警惕任何可能對現有市場格局產生重大影響的鋼彈新作。",
+    "threatAnalysis": "【頂級IP機甲威脅】以鋼彈世界觀為核心的高規格機甲題材作品，具備極強的課金潛力與龐大粉絲基數。\n\n▶ 建議行動：\n(1). 高度警戒其後續測試與上線發布時間。\n(2). 評估其對科幻、機甲及IP改編手遊市場的絕對壓制力。\n(3). 針對同檔期避開宣傳鋒芒，強化自身產品核心賣點。",
     "verified": "Agent 發現 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17242,9 +17246,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -17265,13 +17269,13 @@
     "threat": "critical",
     "threatReason": "騰訊旗下《王者榮耀》的衍生新作，擁有龐大的用戶基礎和極高的市場關注度，預期將是現象級產品。",
     "prereg": null,
-    "sentiment": 85,
+    "sentiment": 88,
     "launchEst": "2026-Q4",
     "desc": "騰訊「王者新作」之一，預約人數已突破 7000 萬，預計 9 月 10 日正式定檔。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【關鍵威脅】騰訊旗下《王者榮耀》IP的衍生作，具備極高的市場潛力與用戶基礎。雖然原定9月上線有所延遲，但預計仍將在2026年Q4推出，其影響力不容小覷。\n\n▶ 建議行動：\n(1). 密切關注遊戲的最終上線日期與首發地區。\n(2). 分析其預註冊數據與宣傳聲量，預判上線後的市場爆發力。\n(3). 準備應對其上線後可能對市場造成的衝擊，特別是在MOBA與動作遊戲領域。",
+    "threatAnalysis": "【現象級IP衍生競技大作】騰訊皇牌IP王者榮耀的衍生動作競技手遊，具備頂級流量與龐大轉化潛力。\n\n▶ 建議行動：\n(1). 作為最高等級威脅持續監控其上線動態與預約數據。\n(2). 評估其對動作競技與休閒對戰市場的巨大虹吸效應。\n(3). 全面檢視自身產品在同檔期的防守與留存策略。",
     "verified": "Agent 發現 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17291,9 +17295,9 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "新聞報導",
     "currentEvent": "遊戲目前仍處於預註冊階段。原定2026年9月上線，但截至2026年9月20日尚未有正式上線消息。日本App Store顯示預計上線日期為2026年12月31日（佔位符），表明可能延期至2026年Q4或更晚。"
@@ -47778,13 +47782,13 @@
     "threat": "high",
     "threatReason": "承接軌跡系列龐大粉絲基礎，重製版話題性十足。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 75,
     "launchEst": "2027-Q4",
     "desc": "Falcom 同步宣佈軌跡系列經典作品的全 3D 重製開發計畫。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】承接軌跡系列龐大粉絲基礎，重製版話題性十足。",
+    "threatAnalysis": "【IP情懷與重製威脅】經典RPG重製作品，針對核心日系軌跡粉絲具備高度吸引力。\n\n▶ 建議行動：\n(1). 持續追蹤Falcom發布的實機畫面與宣傳PV。\n(2). 評估其對同期JRPG或劇情向手遊市場的虹吸效應。\n(3). 準備相應的IP聯動或同檔期宣傳策略。",
     "verified": "Agent 發現 (2026-12-19)",
     "category": "active",
     "testType": "待確認",
@@ -47804,9 +47808,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-12-19",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2026-12-20",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -47828,13 +47832,13 @@
     "threat": "high",
     "threatReason": "卡爾瓦德篇完結作，備受日系RPG玩家關注。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 78,
     "launchEst": "2027-Q4",
     "desc": "官方正式公佈《英雄傳說 界之軌跡 II: Welcome to NO WORLD》，作為卡爾瓦德篇的最終章。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】卡爾瓦德篇完結作，備受日系RPG玩家關注。",
+    "threatAnalysis": "【核心IP續作威脅】軌跡系列最新續作，備受核心粉絲期待。\n\n▶ 建議行動：\n(1). 監控官方後續釋出的發售日與測試情報。\n(2). 評估其故事線對同檔期競品的壓制力。\n(3). 提前規劃針對劇情向玩家防守方案。",
     "verified": "Agent 發現 (2026-12-19)",
     "category": "active",
     "testType": "待確認",
@@ -47854,8 +47858,58 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "addedAt": "2026-12-19",
+    "lastChecked": "2026-12-20",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 897,
+    "name": "MyriaSands",
+    "nameEn": "MyriaSands",
+    "developer": "未知獨立團隊",
+    "studio": "未知獨立團隊",
+    "publisher": "未知獨立團隊",
+    "genre": "二次元抽卡",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "cbt",
+    "threat": "medium",
+    "threatReason": "具備二次元美術外觀與牌組構築玩法，對卡牌與二游賽道有一定切入潛力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027",
+    "desc": "採用二次元動漫美術風格的Roguelike牌組構築RPG新作，已開放封測登記。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】具備二次元美術外觀與牌組構築玩法，對卡牌與二游賽道有一定切入潛力。",
+    "verified": "Agent 發現 (2026-12-20)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "封測中",
+        "date": "2027-01-01"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "cbt"
+      }
+    ],
+    "updatedAt": "2026-12-20",
+    "addedAt": "2026-12-20",
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
