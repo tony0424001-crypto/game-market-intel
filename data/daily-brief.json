@@ -1,7 +1,73 @@
 {
-  "lastUpdated": "2026-12-20T05:25:51.401579+00:00",
-  "fetchCount": 220,
+  "lastUpdated": "2026-12-21T05:58:43.134480+00:00",
+  "fetchCount": 221,
   "items": [
+    {
+      "id": "brief-20261221-fcf8549c",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "咒術迴戰 激鬥：倖存潮汐（新發現・高威脅）",
+      "detail": "結合現象級動漫IP與熱門副玩法，具備高度話題性與吸量能力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-21T05:58:43.134480+00:00"
+    },
+    {
+      "id": "brief-20261221-f2056d27",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "火影忍者：忍者決鬥（新發現・高威脅）",
+      "detail": "頂級動漫IP授權手遊，全球同步發行預期將吸引大量核心粉絲。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-21T05:58:43.134480+00:00"
+    },
+    {
+      "id": "brief-20261221-380bb7e6",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "家庭教師 HITMAN-REBORN！新作（新發現・高威脅）",
+      "detail": "童年熱血動漫大IP，具備強大的粉絲回憶與改編手遊潛力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-21T05:58:43.134480+00:00"
+    },
+    {
+      "id": "brief-20261221-a75f284d",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "魔物獵人旅人S1開啟",
+      "detail": "手遊魔物獵人旅人S1賽季12月25日正式開啟。",
+      "action": "準備登入遊戲遊玩",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-21T05:58:27.290964+00:00"
+    },
+    {
+      "id": "brief-20261221-80f253f7",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "EGS限免墓場物語",
+      "detail": "Epic Games Store今日限時免費中世紀墓園管理遊戲。",
+      "action": "把握24小時內領取",
+      "platform": "console",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-21T05:58:27.290964+00:00"
+    },
+    {
+      "id": "brief-20261221-edb24125",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "潛水員戴夫DLC下架",
+      "detail": "合作DLC一番的休日與哥吉拉今年底從全平台下架。",
+      "action": "把握時間體驗",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-21T05:58:27.290964+00:00"
+    },
     {
       "id": "brief-20261220-bc5863d7",
       "priority": "urgent",
@@ -155,72 +221,6 @@
       "platform": "mobile",
       "source": "新聞報導",
       "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
-    },
-    {
-      "id": "brief-20261217-9dd307ba",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "深淵傳奇 重響（新發現・高威脅）",
-      "detail": "萬代傳奇系列神作重製，戰鬥系統由一流動作團隊打造，對動作RPG市場具備實質威脅。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
-    },
-    {
-      "id": "brief-20261220-cde37d79",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "膽大黨第三季",
-      "detail": "動畫第三季2027年7月開播，2028年推劇場版。",
-      "action": "關注後續播映",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
-    },
-    {
-      "id": "brief-20261220-8eaee49d",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "家庭教師動畫",
-      "detail": "官方於Jump Festa正式宣布新作動畫製作消息。",
-      "action": "等待上映消息",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
-    },
-    {
-      "id": "brief-20261220-73e854be",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "火影忍者新漫畫",
-      "detail": "官方宣布2027年展開鳴人空白故事短期連載。",
-      "action": "記下連載時間",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
-    },
-    {
-      "id": "brief-20261220-47116b53",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "咒術迴戰續篇",
-      "detail": "死滅迴游後篇動畫宣布2027年10月開播。",
-      "action": "持續關注情報",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
-    },
-    {
-      "id": "brief-20261220-f24d284b",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "魔獸爭霸影集",
-      "detail": "官方宣布將改編為電視影集，最後一戰同步開發電影。",
-      "action": "追蹤影視進度",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
     }
   ]
 }

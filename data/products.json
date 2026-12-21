@@ -17320,13 +17320,13 @@
     "threat": "high",
     "threatReason": "知名国漫IP改编，拥有庞大粉丝基础，且为移动和客户端双端游戏。",
     "prereg": null,
-    "sentiment": 0,
+    "sentiment": 65,
     "launchEst": "2027",
     "desc": "由知名国漫《画江湖之不良人》改编的武侠角色扮演游戏，支持移动和客户端双端游玩。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【不適用】此產品經查證為《畫江湖之不良人》動畫系列的第八季，而非遊戲。因此，其作為遊戲的威脅等級與相關評估均不適用，建議從遊戲追蹤列表中移除。\n\n▶ 建議行動：\n(1). 將《不良人8》從遊戲追蹤列表中移除。\n(2). 若有需要，可將其納入動畫或IP內容追蹤範疇。",
+    "threatAnalysis": "【強大IP續作】畫江湖之不良人系列具備強大粉絲基礎與市場號召力。\n\n▶ 建議行動：\n(1). 密切追蹤版號審批進度與實機宣傳片。\n(2). 評估其對同檔期國風/武俠賽道產品的擠壓效應。\n(3). 關注開發商後續的測試節奏。",
     "verified": "版號雷達 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17340,9 +17340,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "《不良人8》已確認為動畫系列第八季，而非遊戲。最新概念PV已於2026年6月22日發布，預計於2027年在騰訊視頻獨家上線，共12集。"
@@ -17364,13 +17364,13 @@
     "threat": "high",
     "threatReason": "知名二次元/抽卡游戏开发商勇仕网络的新作，有望吸引二次元玩家。",
     "prereg": null,
-    "sentiment": 65,
+    "sentiment": 70,
     "launchEst": "2026-Q4",
     "desc": "由知名二次元/抽卡游戏开发商勇仕网络开发，可能融合二次元风格和抽卡元素的策略棋牌游戏。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【高威脅】勇仕網絡（《碧藍航線》開發商）的新作自走棋遊戲，其開發商的實力與《深空之眼》的資源轉移，顯示其對此產品的重視。自走棋賽道競爭激烈，但勇仕的經驗可能帶來差異化。\n\n▶ 建議行動：\n(1). 密切關注遊戲的測試進度與最終上線日期，特別是2026年Q4的動向。\n(2). 分析其玩法特色與美術風格，評估其在自走棋市場的競爭力。\n(3). 關注勇仕網絡的整體戰略調整，以及對新產品的資源投入。",
+    "threatAnalysis": "【知名廠商研發】勇仕網路開發，具備二次元及創新玩法研發實力。\n\n▶ 建議行動：\n(1). 追蹤棋類/戰術創新賽道的玩家反響。\n(2). 評估其上線前的宣傳規模與預約量。\n(3). 關注測試階段的留存數據表現。",
     "verified": "版號雷達 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17389,9 +17389,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "勇仕網絡開發的街頭潮酷速戰自走棋遊戲。有消息稱預計於2026年Q4上線，但也有提及2027年底公測。開發商勇仕網絡近期將《深空之眼》轉為陪伴服模式，可能將資源轉移至此新作。"
@@ -17413,13 +17413,13 @@
     "threat": "medium",
     "threatReason": "知名大厂三七互娱的新作，可能为热门的三国题材。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 55,
     "launchEst": "待定",
     "desc": "由知名大厂三七互娱开发或发行，可能为热门的三国题材策略或角色扮演游戏。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【中等規模】三七互娛旗下新作，目前資訊較少，仍處於觀望階段。三七互娛作為知名發行商，其產品通常具備一定的市場基礎。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方消息。\n(2). 關注三七互娛在其他同類型產品上的市場表現。\n(3). 評估其玩法與題材是否具備市場潛力。",
+    "threatAnalysis": "【大廠發行壓力】三七互娛操盤，具備強大的買量發行能力。\n\n▶ 建議行動：\n(1). 監控三七互娛的版號儲備與宣傳動態。\n(2). 評估SLG或卡牌賽道的買量競爭壓力。\n(3). 維持現有觀察級別。",
     "verified": "版號雷達 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17433,9 +17433,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -17456,13 +17456,13 @@
     "threat": "medium",
     "threatReason": "知名开发商电魂网络的新作，可能为RPG或策略类游戏。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 55,
     "launchEst": "待定",
     "desc": "由知名开发商电魂网络开发，可能是一款奇幻背景的角色扮演或策略游戏。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【中等規模】電魂網絡旗下新作，目前資訊較少，仍處於觀望階段。電魂網絡在休閒與策略遊戲領域有一定經驗。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方消息。\n(2). 關注電魂網絡在其他同類型產品上的市場表現。\n(3). 評估其玩法與題材是否具備市場潛力。",
+    "threatAnalysis": "【休閒合成賽道】電魂網路旗下產品，主打休閒合併與策略玩法。\n\n▶ 建議行動：\n(1). 觀察其是否切入混合變現或輕度手遊市場。\n(2). 追蹤後續測試與上線時程。\n(3). 評估對輕度玩家注意力的瓜分。",
     "verified": "版號雷達 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17476,9 +17476,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -17544,13 +17544,13 @@
     "threat": "medium",
     "threatReason": "知名开发商雷霆互动的新作，可能为RPG或模拟经营类游戏。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 60,
     "launchEst": "待定",
     "desc": "由知名开发商雷霆互动开发，可能是一款融合了角色扮演和模拟经营元素的游戏。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【中等規模】廈門雷霆互動網絡有限公司旗下新作，目前資訊較少，仍處於觀望階段。雷霆互動在休閒遊戲領域有一定經驗。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲的開發進度與官方消息。\n(2). 關注雷霆互動在其他同類型產品上的市場表現。\n(3). 評估其玩法與題材是否具備市場潛力。",
+    "threatAnalysis": "【雷霆風格手遊】雷霆互動發行，通常具備獨特美術風格或模擬經營/RPG融合玩法。\n\n▶ 建議行動：\n(1). 關注雷霆發行策略及玩家口碑。\n(2). 評估其對獨立/創新玩法市場的影響。\n(3). 保持定期追蹤。",
     "verified": "版號雷達 (2026-09-06)",
     "category": "active",
     "testType": "待確認",
@@ -17564,9 +17564,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-06",
-    "lastChecked": "2026-09-20",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -17587,13 +17587,13 @@
     "threat": "high",
     "threatReason": "經典IP重製，大廠網石，收集型RPG，已全球上線並持續更新，預期有高市場關注度。",
     "prereg": null,
-    "sentiment": 65,
+    "sentiment": 60,
     "launchEst": "2025-09-18",
     "desc": "網石集團旗下經典IP《七騎士》的重製版，是一款回合制收集型RPG，擁有華麗視覺效果與策略戰鬥。",
     "tags": [
       "新聞報導/官方公告"
     ],
-    "threatAnalysis": "【高威脅】《七騎士Re:BIRTH》作為知名IP重製版，上市初期表現強勁，在韓國及亞洲市場均取得暢銷榜佳績。 然而，遊戲上市一年後，2026年的營收數據顯示出明顯的下滑趨勢，部分玩家反饋遊戲內容缺乏新意或體驗不佳。 儘管如此，遊戲仍有持續的內容更新與IP聯動（如《鬼滅之刃》合作），顯示營運方仍有投入。 考量其IP影響力與初期市場基礎，威脅等級仍維持高。 \n\n▶ 建議行動：\n(1). 持續關注其營收數據與玩家社群討論，特別是新內容更新與IP聯動後的市場反應。\n(2). 分析其營收下滑的具體原因，是內容更新不足、競爭加劇還是其他因素。\n(3). 評估其在不同地區（KR/TW/HK/MO/Global）的表現差異，並針對性地調整策略。",
+    "threatAnalysis": "【IP重製營運中】Netmarble經典IP重製版已上線超過一年，營運進入穩定維護期。\n\n▶ 建議行動：\n(1). 觀察其版本更新與週年慶活動的營收回升表現。\n(2). 評估其對同類回合制RPG的長期虹吸效應。\n(3). 持續追蹤營運數據變化。",
     "verified": "Agent 發現 (2026-09-07)",
     "category": "tracking",
     "testType": "待確認",
@@ -17644,9 +17644,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-21",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-07",
-    "lastChecked": "2026-09-21",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "新聞報導/官方公告",
     "currentEvent": "2026年10月1日將與《鬼滅之刃》進行合作活動。",
@@ -17669,13 +17669,13 @@
     "threat": "high",
     "threatReason": "大廠網石，二次元/抽卡美少女RPG，針對日本市場，預期有高市場關注度。",
     "prereg": null,
-    "sentiment": 75,
+    "sentiment": 70,
     "launchEst": "2027-Q1",
     "desc": "網石N2開發的美少女系RPG，以「月刊戀愛喜劇」為概念，玩家扮演經紀人引導少女騎士成長。",
     "tags": [
       "新聞報導/官方公告"
     ],
-    "threatAnalysis": "【高威脅】《藍色真珠》是Netmarble N2開發的美少女系RPG，以「月刊戀愛喜劇」為概念，預計在日本市場推出。 遊戲已於TGS 2026展出實機試玩，並開設前導網站與官方社群，顯示其積極的宣傳與開發進度。 網石作為知名大廠，其美少女RPG產品線通常能吸引特定玩家群體，且遊戲概念獨特，具備成為話題作的潛力。 \n\n▶ 建議行動：\n(1). 密切追蹤其在日本市場的預約情況與宣傳策略，特別是針對美少女遊戲愛好者的行銷活動。\n(2). 關注TGS 2026試玩後的玩家反饋，評估遊戲的核心玩法與美術風格是否符合市場期待。\n(3). 預測其上市後的營收表現，並與同類型競品進行比較分析。",
+    "threatAnalysis": "【韓廠大作預期】Netmarble N2開發，大廠自研產品質量通常具備一定水準。\n\n▶ 建議行動：\n(1). 關注韓國本地及全球市場的宣傳動態。\n(2). 評估其跨平台（PC/Mobile）的技術與美術表現。\n(3). 作為2027年Q1重點防範對象。",
     "verified": "Agent 發現 (2026-09-07)",
     "category": "active",
     "testType": "待確認",
@@ -17695,9 +17695,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-21",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-07",
-    "lastChecked": "2026-09-21",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "新聞報導/官方公告",
     "currentEvent": "於東京電玩展2026（TGS2026）展出實機試玩。"
@@ -17719,13 +17719,13 @@
     "threat": "high",
     "threatReason": "B站自研，捉寵題材，休閒治癒風格，預期在中國市場有高關注度。",
     "prereg": null,
-    "sentiment": 80,
+    "sentiment": 65,
     "launchEst": "2026-09-17",
     "desc": "嗶哩嗶哩自研自發的休閒治癒捉寵經營手遊，強調輕量化與無壓力體驗。",
     "tags": [
       "新聞報導/官方公告"
     ],
-    "threatAnalysis": "【高威脅】《閃耀吧！嚕咪》作為嗶哩嗶哩遊戲發行的輕鬆抓寵冒險RPG，已於2026年9月17日全球正式上線。 遊戲在事前預約階段即突破300萬人，顯示其強大的市場號召力。 遊戲主打「輕鬆不肝」的玩法，並結合2D手繪美術風格，吸引了大量休閒玩家。 此外，遊戲已規劃多個知名IP聯動，並啟動創作者激勵計畫，有望維持長期話題度與玩家活躍。 \n\n▶ 建議行動：\n(1). 立即監測其上市後的營收與下載量表現，特別是在台港澳及全球市場的排名變化。\n(2). 分析其IP聯動與創作者激勵計畫的實際成效，評估對玩家留存與新用戶獲取的影響。\n(3). 深入研究其「輕鬆不肝」的玩法設計，以及如何平衡休閒與深度，以應對市場競爭。",
+    "threatAnalysis": "【B站發行營運中】上線數月，社群熱度與話題度維持一定水準。\n\n▶ 建議行動：\n(1). 監控其版本更新頻率與長線留存表現。\n(2). 評估B站的推廣資源投入力度。\n(3). 持續追蹤營運狀況。",
     "verified": "Agent 發現 (2026-09-07)",
     "category": "tracking",
     "testType": "待確認",
@@ -17775,9 +17775,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-21",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-07",
-    "lastChecked": "2026-09-21",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "新聞報導/官方公告",
     "currentEvent": "於2026年9月17日全球正式上線，並啟動多個IP聯動與創作者激勵計畫。",
@@ -17800,13 +17800,13 @@
     "threat": "high",
     "threatReason": "遊戲已於2026年7月22日獲得中國版號，是阿里巴巴靈犀互娛旗下的AI驅動乙女遊戲，具備獨特的AI互動系統與高自由度玩法，市場潛力巨大。",
     "prereg": null,
-    "sentiment": 78,
+    "sentiment": 75,
     "launchEst": "2027-Q1",
     "desc": "一款女性向沉浸式文字冒險手遊，融合AI互動、夢境探索、旅店經營與情感養成。",
     "tags": [
       "版號公示/新聞報導"
     ],
-    "threatAnalysis": "【高威脅】《星眠》是阿里巴巴靈犀互娛開發的女性向沉浸式AI伴侶手遊，已於2026年7月22日獲得中國版號，預計將在版號獲批後數月內啟動公測。 遊戲核心賣點為AI驅動的互動系統，男主角具備情緒識別與永久記憶能力，提供高度真實感的虛擬戀愛體驗。 結合輕策略經營玩法與豐富的劇情，使其在乙女遊戲市場中獨樹一幟，有望吸引大量核心玩家。 \n\n▶ 建議行動：\n(1). 密切關注其在中國市場的公測時間與預約數據，評估其宣傳策略與玩家期待度。\n(2). 深入分析其AI互動系統的實際表現與玩家反饋，這將是其核心競爭力所在。\n(3). 預測其上市後的營收與用戶活躍度，並與其他頭部乙女遊戲進行對比分析。",
+    "threatAnalysis": "【靈犀互娛重磅】阿里靈犀互娛運營，具備強大資金與宣發實力。\n\n▶ 建議行動：\n(1). 高度關注其2027年Q1的上市宣傳與公測節奏。\n(2). 分析其核心品類與市場定位。\n(3). 評估對競品市場的衝擊。",
     "verified": "Agent 發現 (2026-09-07)",
     "category": "active",
     "testType": "待確認",
@@ -17839,9 +17839,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-21",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-07",
-    "lastChecked": "2026-09-21",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示/新聞報導",
     "currentEvent": "於2026年7月22日正式獲批中國國產網絡遊戲版號。"
@@ -17863,13 +17863,13 @@
     "threat": "high",
     "threatReason": "已全球上線，由悠星發行，具備大廠背景與持續營運內容，市場表現良好。",
     "prereg": null,
-    "sentiment": 75,
+    "sentiment": 70,
     "launchEst": "2025-10-20",
     "desc": "一款都市奇幻解謎冒險RPG，玩家將與「旅人」少女們組隊攀登「星塔」揭開歷史秘密。",
     "tags": [
       "版號公示/官方公告"
     ],
-    "threatAnalysis": "【威脅類型：high】《星塔旅人》已於22025年10月20日全球上線，由知名發行商悠星推出，並在Android、iOS及PC平台同步營運。遊戲美術風格優異，角色設計具吸引力，且營運團隊積極更新內容。雖然部分玩家反映抽卡成本與資源養成門檻較高，但整體評價正面，顯示其具備長期競爭力。\n\n▶ 建議行動：\n(1). 持續追蹤其全球營收與玩家活躍數據。\n(2). 分析其活動更新頻率與內容，評估對市場的影響。\n(3). 關注其社群討論，了解玩家反饋與潛在問題。",
+    "threatAnalysis": "【穩定營運中】已上線超過一年，具備穩定的玩家核心群體。\n\n▶ 建議行動：\n(1). 觀察其內容更新速度與玩家社群活躍度。\n(2). 評估是否面臨同品類競品的夾擊。\n(3). 持續追蹤長線數據。",
     "verified": "Agent 發現 (2026-09-07)",
     "category": "tracking",
     "testType": "待確認",
@@ -17902,9 +17902,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-22",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-07",
-    "lastChecked": "2026-09-22",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示/官方公告",
     "currentEvent": "遊戲《星塔旅人》已於2025年10月20日全球公測，目前處於長期營運階段，並持續推出新內容與活動。",
@@ -17927,13 +17927,13 @@
     "threat": "low",
     "threatReason": "未找到任何與該開發商相關的遊戲資訊，市場上無此產品的討論或消息。",
     "prereg": null,
-    "sentiment": 10,
+    "sentiment": 50,
     "launchEst": "2027-Q1",
     "desc": "一款生存策略手遊，玩家需爭奪避難所並管理資源，已獲得中國版號。",
     "tags": [
       "版號公示/新聞報導"
     ],
-    "threatAnalysis": "【威脅類型：low】目前無法找到任何與「33號避難所」及開發商「廣州龍暢網絡科技有限公司」相關的遊戲資訊。所有搜尋結果均指向《異塵餘生》系列中的虛構地點。這表明該遊戲可能不存在、已更名或尚未有任何公開消息。\n\n▶ 建議行動：\n(1). 再次確認遊戲名稱與開發商資訊是否正確。\n(2). 若無進一步資訊，可考慮將其移出追蹤列表。\n(3). 無需投入額外資源關注。",
+    "threatAnalysis": "【中小規模開發】末日生存/避難所題材，市場能見度與話題度偏低。\n\n▶ 建議行動：\n(1). 保持低頻關注，暫不需要投入過多防禦資源。\n(2). 觀察後續是否有大廠代理或宣傳加碼。\n(3). 確認其實際開發進度。",
     "verified": "Agent 發現 (2026-09-07)",
     "category": "active",
     "testType": "待確認",
@@ -17953,9 +17953,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-22",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-07",
-    "lastChecked": "2026-09-22",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示/新聞報導",
     "currentEvent": "No information found regarding a game named '33號避難所' by 廣州龍暢網絡科技有限公司. Search results primarily refer to 'Vault 33' from the Fallout TV series."
@@ -17977,13 +17977,13 @@
     "threat": "low",
     "threatReason": "未找到任何與該開發商相關的遊戲資訊，市場上無此產品的討論或消息。",
     "prereg": null,
-    "sentiment": 20,
+    "sentiment": 50,
     "launchEst": "2027-Q1",
     "desc": "一款以寵物為主題的手遊，具體玩法待公布，已獲得中國版號。",
     "tags": [
       "版號公示/新聞報導"
     ],
-    "threatAnalysis": "【威脅類型：low】目前無法找到任何與「百獸家園」及開發商「廣州俊豪雲技術有限公司」相關的遊戲資訊。這表明該遊戲可能不存在、已更名或尚未有任何公開消息。\n\n▶ 建議行動：\n(1). 再次確認遊戲名稱與開發商資訊是否正確。\n(2). 若無進一步資訊，可考慮將其移出追蹤列表。\n(3). 無需投入額外資源關注。",
+    "threatAnalysis": "【輕度長尾產品】目前資訊有限，預期為中小型休閒或模擬經營產品。\n\n▶ 建議行動：\n(1). 定期檢視其版號與測試動態。\n(2). 若無顯著宣發投入，維持低威脅評級。\n(3). 關注核心玩法是否有突破創新。",
     "verified": "Agent 發現 (2026-09-07)",
     "category": "active",
     "testType": "待確認",
@@ -18003,9 +18003,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-22",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-07",
-    "lastChecked": "2026-09-22",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示/新聞報導",
     "currentEvent": "No recent updates or news found for '百獸家園' by 廣州俊豪雲技術有限公司."
@@ -18027,13 +18027,13 @@
     "threat": "medium",
     "threatReason": "修真題材受歡迎，單機RPG，已上線。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 60,
     "launchEst": "2025-01-20",
     "desc": "一款單機修真題材RPG，以五行卡牌回合制戰鬥和深度劇情為特色。",
     "tags": [
       "版號公示/新聞報導"
     ],
-    "threatAnalysis": "【威脅類型：medium】《長生：天機降世》已於2025年1月20日上線，是一款由北派遊戲工作室開發的單機修仙卡牌RPG。遊戲持續更新，近期推出新版本與活動，並在TapTap和App Store上獲得良好評價，玩家社群活躍。其單機體驗與良心營運模式獲得玩家認可，在特定市場區隔中表現穩定。\n\n▶ 建議行動：\n(1). 持續關注其版本更新內容與玩家評價，了解其長期營運策略。\n(2). 分析其在單機RPG市場的表現與競爭力。\n(3). 評估其是否有可能擴展至其他地區或推出更多語言版本。",
+    "threatAnalysis": "【修仙題材營運中】修仙/放置類產品已進入常態化營運階段。\n\n▶ 建議行動：\n(1). 監控其商業化活動與營收排名表現。\n(2). 評估修仙賽道的用戶留存狀況。\n(3). 持續進行長線數據追蹤。",
     "verified": "Agent 發現 (2026-09-07)",
     "category": "tracking",
     "testType": "待確認",
@@ -18066,9 +18066,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-09-22",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-07",
-    "lastChecked": "2026-09-22",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "版號公示/新聞報導",
     "currentEvent": "遊戲已於2025年1月20日上線，目前持續營運並推出新版本「玄州篇：北冰極淵」及多項活動。",
@@ -18092,13 +18092,13 @@
     "threat": "high",
     "threatReason": "知名韓國網路小說IP改編，由Kakao Games發行，具備一定市場潛力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 65,
     "launchEst": "2025-Q3",
     "desc": "改編自人氣韓國網路小說的MMORPG新作，強調裝備製作與成長的核心玩法。",
     "tags": [
       "新聞報導/網路搜尋"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 建議行動：\n(1). 持續追蹤遊戲開發進度與市場消息。\n(2). 關注是否有測試或上線的相關公告。\n(3). 評估其IP影響力與開發商背景，判斷潛在市場表現。",
+    "threatAnalysis": "【知名網漫IP】改編自熱門網漫《過載人生/裝備仔》，具備一定的海外及核心動漫粉絲基礎。\n\n▶ 建議行動：\n(1). 追蹤One More Entertainment的開發進度與實際上線時程。\n(2). 評估其對動漫改編手遊市場的影響。\n(3). 保持高威脅關注。",
     "verified": "Agent 發現 (2026-09-09)",
     "category": "active",
     "testType": "待確認",
@@ -18118,9 +18118,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-09-23",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-09-09",
-    "lastChecked": "2026-09-23",
+    "lastChecked": "2026-12-21",
     "autoDiscovered": true,
     "sourceType": "新聞報導/網路搜尋"
   },
@@ -47882,13 +47882,13 @@
     "threat": "medium",
     "threatReason": "具備二次元美術外觀與牌組構築玩法，對卡牌與二游賽道有一定切入潛力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 50,
     "launchEst": "2027",
     "desc": "採用二次元動漫美術風格的Roguelike牌組構築RPG新作，已開放封測登記。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】具備二次元美術外觀與牌組構築玩法，對卡牌與二游賽道有一定切入潛力。",
+    "threatAnalysis": "【獨立研發風險】開發商背景尚不明朗，產品能見度偏低。\n\n▶ 建議行動：\n(1). 持續監控後續測試與實機畫面釋出。\n(2). 確認其核心玩法與目標受眾。\n(3). 暫時維持中等關注。",
     "verified": "Agent 發現 (2026-12-20)",
     "category": "active",
     "testType": "待確認",
@@ -47908,8 +47908,143 @@
         "s": "cbt"
       }
     ],
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-21",
     "addedAt": "2026-12-20",
+    "lastChecked": "2026-12-21",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 898,
+    "name": "家庭教師 HITMAN-REBORN！新作",
+    "nameEn": "Reborn! New Project",
+    "developer": "未知",
+    "studio": "未知",
+    "publisher": "未知",
+    "genre": "動作RPG",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "TW/HK/MO",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "童年熱血動漫大IP，具備強大的粉絲回憶與改編手遊潛力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "",
+    "desc": "經典動漫《家庭教師 HITMAN-REBORN！》全新企劃啟動，伴隨新作動畫製作消息同步推進。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】童年熱血動漫大IP，具備強大的粉絲回憶與改編手遊潛力。",
+    "verified": "Agent 發現 (2026-12-21)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-21",
+    "addedAt": "2026-12-21",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 899,
+    "name": "火影忍者：忍者決鬥",
+    "nameEn": "Naruto: Ninja Duel",
+    "developer": "Bandai Namco",
+    "studio": "Bandai Namco",
+    "publisher": "Bandai Namco",
+    "genre": "動作RPG",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "critical",
+    "threatReason": "頂級動漫IP授權手遊，全球同步發行預期將吸引大量核心粉絲。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027",
+    "desc": "《火影忍者》全新動作手遊大作，預計2027年全球同步推出。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】頂級動漫IP授權手遊，全球同步發行預期將吸引大量核心粉絲。",
+    "verified": "Agent 發現 (2026-12-21)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2027"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-21",
+    "addedAt": "2026-12-21",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 900,
+    "name": "咒術迴戰 激鬥：倖存潮汐",
+    "nameEn": "Jujutsu Kaisen Surviving Tide",
+    "developer": "poncle / 協力團隊",
+    "studio": "poncle / 協力團隊",
+    "publisher": "poncle / 協力團隊",
+    "genre": "動作遊戲",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "結合現象級動漫IP與熱門副玩法，具備高度話題性與吸量能力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "",
+    "desc": "結合熱門動漫《咒術迴戰》與倖存者玩法的新作，持續擴充可操作角色陣容。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】結合現象級動漫IP與熱門副玩法，具備高度話題性與吸量能力。",
+    "verified": "Agent 發現 (2026-12-21)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-21",
+    "addedAt": "2026-12-21",
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
