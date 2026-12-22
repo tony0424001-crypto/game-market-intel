@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-21T05:58:43.134480+00:00",
-  "fetchCount": 221,
+  "lastUpdated": "2026-12-22T06:54:14.820895+00:00",
+  "fetchCount": 222,
   "items": [
+    {
+      "id": "brief-20261222-a158a525",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "排球少年！！TOUCH THE DREAM（新發現・高威脅）",
+      "detail": "《排球少年！！》近年劇場版與動漫熱度極高，手遊版本在粉絲群體中具備強大吸金與留存能力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-22T06:54:14.820895+00:00"
+    },
+    {
+      "id": "brief-20261222-d1f0ba0b",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "GTA6不到月賺48億美元",
+      "detail": "調查顯示GTA6上市一個月內狂吸48.4億美元巨額營收。",
+      "action": "關注後續財報數據",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
+    },
+    {
+      "id": "brief-20261222-edea395a",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "原神將推萍姥姥可玩角",
+      "detail": "官方公開新角色萍末資訊，故事初期的萍姥姥將正式登場。",
+      "action": "準備原石抽新角色",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
+    },
     {
       "id": "brief-20261221-fcf8549c",
       "priority": "urgent",
@@ -157,70 +190,37 @@
       "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
     },
     {
-      "id": "brief-20261218-63f242f5",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "英雄聯盟：MMO（新發現・高威脅）",
-      "detail": "全球頂級IP改編的MMO，備受全球玩家矚目，具備現象級潛力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
-    },
-    {
-      "id": "brief-20261218-ecf25c53",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "幻塔：新世界（新發現・高威脅）",
-      "detail": "成熟的開放世界IP續作，具備龐大玩家基數與大廠研發資源。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "官方公告",
-      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
-    },
-    {
-      "id": "brief-20261218-d1b9fd21",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "暗黑破壞神永生不朽更新",
-      "detail": "重大更新炎獄之治今正式上線，痛苦國度迎來終章。",
-      "action": "立即登入體驗全新劇情",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-18T05:43:55.175349+00:00"
-    },
-    {
-      "id": "brief-20261218-998a640f",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "怪物彈珠五等分合作",
-      "detail": "聖誕節造型合作活動今日開跑，推保證單抽轉蛋。",
-      "action": "參與活動抽五胞胎",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-18T05:43:55.175349+00:00"
-    },
-    {
-      "id": "brief-20261218-bf994563",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "Steam鐵道模擬限免",
-      "detail": "Train Simulator等付費DLC限時免費領。",
-      "action": "把握機會免費領取",
+      "id": "brief-20261222-7d6ef646",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "Steam驚現冒名經典遊戲",
+      "detail": "原開發商Matrix嚴正否認參與Steam上架的ALUNDRA移植。",
+      "action": "切勿購買防受騙",
       "platform": "console",
       "source": "4Gamers",
-      "fetchedAt": "2026-12-18T05:43:55.175349+00:00"
+      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
     },
     {
-      "id": "brief-20261217-635b41df",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "跑跑卡丁車：重啟進化（新發現・高威脅）",
-      "detail": "經典童年競速IP重啟，大廠Nexon出品，台港澳市場具有極高的情懷號召力與競技熱度。",
-      "action": "加入追蹤並評估上線時程",
+      "id": "brief-20261222-4923cabe",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "中世紀殭屍生存3月搶先玩",
+      "detail": "God Save Birmingham宣布2027年3月展開Steam搶先體驗。",
+      "action": "加入願望清單",
+      "platform": "console",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
+    },
+    {
+      "id": "brief-20261222-054b8954",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "手遊灰色系列15週年推出",
+      "detail": "灰色系列紀念新作灰色集結的百果iOS版率先在日本推出。",
+      "action": "前往日區下載體驗",
       "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-17T06:16:43.569438+00:00"
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
     }
   ]
 }
