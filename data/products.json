@@ -48203,5 +48203,54 @@
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
+  },
+  {
+    "id": 904,
+    "name": "決戰 M",
+    "nameEn": "Cabal M",
+    "developer": "ESTsoft",
+    "studio": "ESTsoft",
+    "publisher": "ESTsoft",
+    "genre": "MMORPG",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "KR",
+    "model": "F2P",
+    "stage": "pre-reg",
+    "threat": "high",
+    "threatReason": "經典端遊IP改編MMORPG，對老玩家具有高度情懷吸引力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q1",
+    "desc": "運用經典端遊IP《決戰~伊卡路斯》打造全新手機MMORPG於韓國展開事前預約。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】經典端遊IP改編MMORPG，對老玩家具有高度情懷吸引力。",
+    "verified": "Agent 發現 (2026-12-23)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "KR",
+        "status": "預註冊",
+        "date": "2026-03-01"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "pre-reg"
+      }
+    ],
+    "updatedAt": "2026-12-23",
+    "addedAt": "2026-12-23",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
   }
 ]

@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-22T06:54:14.820895+00:00",
-  "fetchCount": 222,
+  "lastUpdated": "2026-12-23T06:22:30.498486+00:00",
+  "fetchCount": 223,
   "items": [
+    {
+      "id": "brief-20261223-6e0b5fbd",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "決戰 M（新發現・高威脅）",
+      "detail": "經典端遊IP改編MMORPG，對老玩家具有高度情懷吸引力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-23T06:22:30.498486+00:00"
+    },
+    {
+      "id": "brief-20261223-39fb9d58",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "日版賽馬娘重啟",
+      "detail": "日版賽馬娘於今日重啟服務並公開緊急維護補償。",
+      "action": "立即登入領取補償",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-23T06:22:08.457037+00:00"
+    },
+    {
+      "id": "brief-20261223-d5f9f0a4",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "天命群星將停運",
+      "detail": "科幻射擊RPG天命群星宣布將於明年2月22日停止營運。",
+      "action": "把握最後遊玩時間",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-23T06:22:08.457037+00:00"
+    },
     {
       "id": "brief-20261222-a158a525",
       "priority": "urgent",
@@ -157,70 +190,37 @@
       "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
     },
     {
-      "id": "brief-20261218-b4b8ce8a",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "勇者鬥惡龍 新手遊（新發現・高威脅）",
-      "detail": "日本國民級IP新作，封測評價極高，預期將引爆日本及全球市場。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
-    },
-    {
-      "id": "brief-20261218-8be5d16e",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "東方肉彈彈幕（新發現・高威脅）",
-      "detail": "擁有超高人氣的同人經典IP，動態彈幕與動作要素結合具備固定市場。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
-    },
-    {
-      "id": "brief-20261218-78fa38f6",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "多可比（新發現・高威脅）",
-      "detail": "頂級UE引擎打造的捕捉開放世界大作，畫面與話題性均屬頂標。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-18T05:44:11.957626+00:00"
-    },
-    {
-      "id": "brief-20261222-7d6ef646",
+      "id": "brief-20261223-ebc3076d",
       "priority": "watch",
       "icon": "👁",
-      "title": "Steam驚現冒名經典遊戲",
-      "detail": "原開發商Matrix嚴正否認參與Steam上架的ALUNDRA移植。",
-      "action": "切勿購買防受騙",
-      "platform": "console",
-      "source": "4Gamers",
-      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
-    },
-    {
-      "id": "brief-20261222-4923cabe",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "中世紀殭屍生存3月搶先玩",
-      "detail": "God Save Birmingham宣布2027年3月展開Steam搶先體驗。",
-      "action": "加入願望清單",
-      "platform": "console",
-      "source": "4Gamers",
-      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
-    },
-    {
-      "id": "brief-20261222-054b8954",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "手遊灰色系列15週年推出",
-      "detail": "灰色系列紀念新作灰色集結的百果iOS版率先在日本推出。",
-      "action": "前往日區下載體驗",
+      "title": "異環1.6版上線",
+      "detail": "異環推出1.6版本，全新角色妮夏與劇情同步登場。",
+      "action": "更新遊戲體驗新內容",
       "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
+      "fetchedAt": "2026-12-23T06:22:08.457037+00:00"
+    },
+    {
+      "id": "brief-20261223-7b12721e",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "鋼彈激戰指令事前登錄",
+      "detail": "鋼彈系列最新手機遊戲鋼彈激戰指令開放事前登錄。",
+      "action": "前往參與預約活動",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-23T06:22:08.457037+00:00"
+    },
+    {
+      "id": "brief-20261223-9e4ff27b",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "原神公開新角色",
+      "detail": "原神公開新角色青枰資訊，神之眼為冰屬性。",
+      "action": "存原石準備抽角色",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-23T06:22:08.457037+00:00"
     }
   ]
 }
