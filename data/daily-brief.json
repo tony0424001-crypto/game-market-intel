@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-23T06:22:30.498486+00:00",
-  "fetchCount": 223,
+  "lastUpdated": "2026-12-24T06:31:28.861687+00:00",
+  "fetchCount": 224,
   "items": [
+    {
+      "id": "brief-20261224-61c5fca0",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "惡靈古堡9追加故事",
+      "detail": "預定2027年3月發售，現已開放預購。",
+      "action": "前往預購",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
+    },
+    {
+      "id": "brief-20261224-ffe47a8b",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "超異域公主連結重啟",
+      "detail": "日本伺服器今日重啟服務並發放豐富寶石補償。",
+      "action": "登入領取補償",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
+    },
+    {
+      "id": "brief-20261224-e9c4f865",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "三國群英傳聯動開跑",
+      "detail": "攜手幻想三國誌II展開跨界聯動與慶典活動。",
+      "action": "參與遊戲內活動",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
+    },
     {
       "id": "brief-20261223-6e0b5fbd",
       "priority": "urgent",
@@ -157,70 +190,37 @@
       "fetchedAt": "2026-12-19T05:31:12.915496+00:00"
     },
     {
-      "id": "brief-20261219-47d4bc73",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "英雄傳說 碧之軌跡 Remake（新發現・高威脅）",
-      "detail": "承接軌跡系列龐大粉絲基礎，重製版話題性十足。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-19T05:31:12.915496+00:00"
-    },
-    {
-      "id": "brief-20261219-e69cad79",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "仁王3 DLC天草大亂",
-      "detail": "黑暗戰國動作RPG仁王3的第二彈DLC天草大亂已正式發布。",
-      "action": "立即下載遊玩",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
-    },
-    {
-      "id": "brief-20261219-6581cfbd",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "幻獸帕魯Xbox免費玩",
-      "detail": "幻獸帕魯即日起加入Xbox免費遊玩日活動供會員暢玩。",
-      "action": "登入主機暢玩",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-19T05:30:55.788096+00:00"
-    },
-    {
-      "id": "brief-20261223-ebc3076d",
+      "id": "brief-20261224-e45763c7",
       "priority": "watch",
       "icon": "👁",
-      "title": "異環1.6版上線",
-      "detail": "異環推出1.6版本，全新角色妮夏與劇情同步登場。",
-      "action": "更新遊戲體驗新內容",
-      "platform": "mobile",
+      "title": "閃電十一人RE延期",
+      "detail": "原定今年推出之重製版宣布延期，新規劃未定。",
+      "action": "持續關注後續時程",
+      "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-23T06:22:08.457037+00:00"
+      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
     },
     {
-      "id": "brief-20261223-7b12721e",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "鋼彈激戰指令事前登錄",
-      "detail": "鋼彈系列最新手機遊戲鋼彈激戰指令開放事前登錄。",
-      "action": "前往參與預約活動",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-23T06:22:08.457037+00:00"
-    },
-    {
-      "id": "brief-20261223-9e4ff27b",
+      "id": "brief-20261224-4ee5b321",
       "priority": "info",
       "icon": "ℹ️",
-      "title": "原神公開新角色",
-      "detail": "原神公開新角色青枰資訊，神之眼為冰屬性。",
-      "action": "存原石準備抽角色",
+      "title": "白色相簿2將推強化版",
+      "detail": "預定2027年3月登上Steam與NS平台。",
+      "action": "加入願望清單",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
+    },
+    {
+      "id": "brief-20261224-c5a742f8",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "RO守護永恆的愛2",
+      "detail": "宣布將參加台北電玩展並開放現場試玩。",
+      "action": "關注電玩展資訊",
       "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-23T06:22:08.457037+00:00"
+      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
     }
   ]
 }
