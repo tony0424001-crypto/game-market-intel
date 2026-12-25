@@ -1,7 +1,84 @@
 {
-  "lastUpdated": "2026-12-24T06:31:28.861687+00:00",
-  "fetchCount": 224,
+  "lastUpdated": "2026-12-25T06:37:37.797060+00:00",
+  "fetchCount": 225,
   "items": [
+    {
+      "id": "brief-20261225-5ef4ab5c",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "瑪奇英雄傳：反抗命運（新發現・高威脅）",
+      "detail": "大廠Nexon強勢IP改編，主打高難度動作與打擊感，具備核心動作玩家號召力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
+    },
+    {
+      "id": "brief-20261225-35c5863a",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "RO 仙境傳說：放置冒險記（新發現・高威脅）",
+      "detail": "憑藉RO經典IP與放置玩法，在台港澳市場具備極高吸金與吸量能力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
+    },
+    {
+      "id": "brief-20261225-74e466c9",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "人偶之影（新發現・高威脅）",
+      "detail": "知名獨立團隊轉向動作RPG與高品質美術表現，具備良好口碑基礎。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
+    },
+    {
+      "id": "brief-20261225-d7860a15",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "雨之城（新發現・高威脅）",
+      "detail": "米哈遊旗艦級新作且具備二次元抽卡潛力，屬於業界風向標。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
+    },
+    {
+      "id": "brief-20261225-77fd933f",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "仁王3推出DLC第二彈",
+      "detail": "黑暗戰國動作RPG仁王3推出DLC天草大亂，製作人分享製作理念。",
+      "action": "立即下載體驗",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-25T06:37:22.774346+00:00"
+    },
+    {
+      "id": "brief-20261225-cbaf599e",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "龍族拼圖與火影忍者聯動",
+      "detail": "益智RPG手遊與人氣動畫火影忍者展開首次聯動合作。",
+      "action": "上線參與活動",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-25T06:37:22.774346+00:00"
+    },
+    {
+      "id": "brief-20261225-bfecd731",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "RO仙境傳說放置冒險記預約",
+      "detail": "復古像素風放置RPG於台港澳雙平台開放預約，預定明年1月上線。",
+      "action": "前往預約遊戲",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-25T06:37:22.774346+00:00"
+    },
     {
       "id": "brief-20261224-61c5fca0",
       "priority": "urgent",
@@ -144,83 +221,6 @@
       "platform": "mobile",
       "source": "巴哈姆特GNN",
       "fetchedAt": "2026-12-21T05:58:27.290964+00:00"
-    },
-    {
-      "id": "brief-20261221-80f253f7",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "EGS限免墓場物語",
-      "detail": "Epic Games Store今日限時免費中世紀墓園管理遊戲。",
-      "action": "把握24小時內領取",
-      "platform": "console",
-      "source": "4Gamers",
-      "fetchedAt": "2026-12-21T05:58:27.290964+00:00"
-    },
-    {
-      "id": "brief-20261221-edb24125",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "潛水員戴夫DLC下架",
-      "detail": "合作DLC一番的休日與哥吉拉今年底從全平台下架。",
-      "action": "把握時間體驗",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-21T05:58:27.290964+00:00"
-    },
-    {
-      "id": "brief-20261220-bc5863d7",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "潛水員戴夫DLC",
-      "detail": "合作DLC一番與哥吉拉年底下架，深海迷航2為最後內容。",
-      "action": "把握時間遊玩",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-20T05:25:51.401579+00:00"
-    },
-    {
-      "id": "brief-20261219-f427c060",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "英雄傳說 界之軌跡 II（新發現・高威脅）",
-      "detail": "卡爾瓦德篇完結作，備受日系RPG玩家關注。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-19T05:31:12.915496+00:00"
-    },
-    {
-      "id": "brief-20261224-e45763c7",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "閃電十一人RE延期",
-      "detail": "原定今年推出之重製版宣布延期，新規劃未定。",
-      "action": "持續關注後續時程",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
-    },
-    {
-      "id": "brief-20261224-4ee5b321",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "白色相簿2將推強化版",
-      "detail": "預定2027年3月登上Steam與NS平台。",
-      "action": "加入願望清單",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
-    },
-    {
-      "id": "brief-20261224-c5a742f8",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "RO守護永恆的愛2",
-      "detail": "宣布將參加台北電玩展並開放現場試玩。",
-      "action": "關注電玩展資訊",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
     }
   ]
 }
