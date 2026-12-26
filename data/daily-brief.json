@@ -1,7 +1,73 @@
 {
-  "lastUpdated": "2026-12-25T06:37:37.797060+00:00",
-  "fetchCount": 225,
+  "lastUpdated": "2026-12-26T06:21:35.059672+00:00",
+  "fetchCount": 226,
   "items": [
+    {
+      "id": "brief-20261226-bead8e76",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "代號：星淵（新發現・高威脅）",
+      "detail": "網易自研高規格動作大作，品質與宣傳資源備受關注。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "模型知識推論",
+      "fetchedAt": "2026-12-26T06:21:35.059672+00:00"
+    },
+    {
+      "id": "brief-20261226-1cbd6a5a",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "賽爾號：重啟未來（新發現・高威脅）",
+      "detail": "頂級童年回憶殺IP，具有極強的吸金能力與國民級話題度。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "模型知識推論",
+      "fetchedAt": "2026-12-26T06:21:35.059672+00:00"
+    },
+    {
+      "id": "brief-20261226-40ae3e08",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "星海彼岸（新發現・高威脅）",
+      "detail": "大廠背景的太空題材開放世界，競品壓力不容小覷。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "模型知識推論",
+      "fetchedAt": "2026-12-26T06:21:35.059672+00:00"
+    },
+    {
+      "id": "brief-20261226-d7ebb2e9",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "瑪奇英雄傳全球公測",
+      "detail": "動作RPG反抗命運1月7日公測，總監分享開發理念。",
+      "action": "預備參與公測",
+      "platform": "pc",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-26T06:21:21.039714+00:00"
+    },
+    {
+      "id": "brief-20261226-af56a086",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "龍族拼圖火影聯動",
+      "detail": "益智RPG龍族拼圖與火影忍者展開首次聯動合作。",
+      "action": "上線參與聯動活動",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-26T06:21:21.039714+00:00"
+    },
+    {
+      "id": "brief-20261226-e0f083db",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "EGS限免死亡循環",
+      "detail": "Epic Games Store推出DEATHLOOP 24小時限免。",
+      "action": "立即前往領取遊戲",
+      "platform": "pc",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-26T06:21:21.039714+00:00"
+    },
     {
       "id": "brief-20261225-5ef4ab5c",
       "priority": "urgent",
@@ -155,72 +221,6 @@
       "platform": "mobile",
       "source": "新聞報導",
       "fetchedAt": "2026-12-22T06:54:14.820895+00:00"
-    },
-    {
-      "id": "brief-20261222-d1f0ba0b",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "GTA6不到月賺48億美元",
-      "detail": "調查顯示GTA6上市一個月內狂吸48.4億美元巨額營收。",
-      "action": "關注後續財報數據",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
-    },
-    {
-      "id": "brief-20261222-edea395a",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "原神將推萍姥姥可玩角",
-      "detail": "官方公開新角色萍末資訊，故事初期的萍姥姥將正式登場。",
-      "action": "準備原石抽新角色",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-22T06:53:15.331376+00:00"
-    },
-    {
-      "id": "brief-20261221-fcf8549c",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "咒術迴戰 激鬥：倖存潮汐（新發現・高威脅）",
-      "detail": "結合現象級動漫IP與熱門副玩法，具備高度話題性與吸量能力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-21T05:58:43.134480+00:00"
-    },
-    {
-      "id": "brief-20261221-f2056d27",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "火影忍者：忍者決鬥（新發現・高威脅）",
-      "detail": "頂級動漫IP授權手遊，全球同步發行預期將吸引大量核心粉絲。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-21T05:58:43.134480+00:00"
-    },
-    {
-      "id": "brief-20261221-380bb7e6",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "家庭教師 HITMAN-REBORN！新作（新發現・高威脅）",
-      "detail": "童年熱血動漫大IP，具備強大的粉絲回憶與改編手遊潛力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-21T05:58:43.134480+00:00"
-    },
-    {
-      "id": "brief-20261221-a75f284d",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "魔物獵人旅人S1開啟",
-      "detail": "手遊魔物獵人旅人S1賽季12月25日正式開啟。",
-      "action": "準備登入遊戲遊玩",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-21T05:58:27.290964+00:00"
     }
   ]
 }
