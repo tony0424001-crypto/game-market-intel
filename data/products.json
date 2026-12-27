@@ -48788,5 +48788,104 @@
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "模型知識推論"
+  },
+  {
+    "id": 916,
+    "name": "失落之魂手遊版",
+    "nameEn": "Lost Soul Aside Mobile",
+    "developer": "Ultizero Games / 英雄遊戲",
+    "studio": "Ultizero Games / 英雄遊戲",
+    "publisher": "Ultizero Games / 英雄遊戲",
+    "genre": "動作RPG",
+    "platform": [
+      "PC",
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "high",
+    "threatReason": "頂級次世代動作演出水準，對動作遊戲硬核玩家市場有高度吸引力。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q4",
+    "desc": "由中國知名獨立團隊走向商業化的超高畫質動作RPG，支援多平台同步推出的戰鬥大作。",
+    "tags": [
+      "模型知識推論"
+    ],
+    "threatAnalysis": "【自動發現・模型知識推論】頂級次世代動作演出水準，對動作遊戲硬核玩家市場有高度吸引力。",
+    "verified": "Agent 發現 (2026-12-27)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2026-Q4"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-27",
+    "addedAt": "2026-12-27",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "模型知識推論"
+  },
+  {
+    "id": 917,
+    "name": "妖精的尾巴：激鬥無雙",
+    "nameEn": "Fairy Tail: Fierce Fight Mobile",
+    "developer": "關卡科技 / 騰訊發行",
+    "studio": "關卡科技 / 騰訊發行",
+    "publisher": "關卡科技 / 騰訊發行",
+    "genre": "IP改編",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "CN/Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "medium",
+    "threatReason": "熱門動漫IP改編，受眾明確但同類競品較多，需觀察實際玩法品質。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2026-Q3",
+    "desc": "人氣動漫《妖精的尾巴》授權改編的3D動作抽卡手遊，還原經典魔法戰鬥與公會夥伴羈絆。",
+    "tags": [
+      "模型知識推論"
+    ],
+    "threatAnalysis": "【自動發現・模型知識推論】熱門動漫IP改編，受眾明確但同類競品較多，需觀察實際玩法品質。",
+    "verified": "Agent 發現 (2026-12-27)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "CN",
+        "status": "未上線",
+        "date": "2026-Q3"
+      }
+    ],
+    "history": [
+      {
+        "date": "2026-12",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2026-12-27",
+    "addedAt": "2026-12-27",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "模型知識推論"
   }
 ]
