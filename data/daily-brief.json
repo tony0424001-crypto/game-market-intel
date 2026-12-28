@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-27T06:11:09.730856+00:00",
-  "fetchCount": 227,
+  "lastUpdated": "2026-12-28T07:06:21.687260+00:00",
+  "fetchCount": 228,
   "items": [
+    {
+      "id": "brief-20261228-23f7c3ba",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "美國急診醫師學會抗議",
+      "detail": "美國急診醫師學會公開信要求Rockstar刪除GTA6中的醫院暴力內容。",
+      "action": "關注後續遊戲內容調整",
+      "platform": "console",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
+    },
+    {
+      "id": "brief-20261228-72e8ff9b",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "妮姬PC版啟動器網域異常",
+      "detail": "妮姬PC版啟動器部分網域不在管理範圍內，官方已展開資安檢查。",
+      "action": "留意官方公告與資安",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
+    },
     {
       "id": "brief-20261227-66375f01",
       "priority": "urgent",
@@ -157,70 +179,48 @@
       "fetchedAt": "2026-12-25T06:37:22.774346+00:00"
     },
     {
-      "id": "brief-20261225-cbaf599e",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "龍族拼圖與火影忍者聯動",
-      "detail": "益智RPG手遊與人氣動畫火影忍者展開首次聯動合作。",
-      "action": "上線參與活動",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-25T06:37:22.774346+00:00"
-    },
-    {
-      "id": "brief-20261225-bfecd731",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "RO仙境傳說放置冒險記預約",
-      "detail": "復古像素風放置RPG於台港澳雙平台開放預約，預定明年1月上線。",
-      "action": "前往預約遊戲",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-25T06:37:22.774346+00:00"
-    },
-    {
-      "id": "brief-20261224-61c5fca0",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "惡靈古堡9追加故事",
-      "detail": "預定2027年3月發售，現已開放預購。",
-      "action": "前往預購",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-24T06:31:28.861687+00:00"
-    },
-    {
-      "id": "brief-20261227-331db71e",
+      "id": "brief-20261228-4f526d0f",
       "priority": "watch",
       "icon": "👁",
-      "title": "仁王3 DLC第二彈推出",
-      "detail": "仁王3推出DLC第二彈天草大亂，製作人分享穿梭時空製作理念。",
-      "action": "立即更新遊玩DLC",
+      "title": "Elin作者陷入AI焦慮",
+      "detail": "極好評RPG《Elin》開發者因AI快速進步衝擊，更新陷入停滯。",
+      "action": "關注獨立開發者動態",
       "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-27T06:11:00.433479+00:00"
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
     },
     {
-      "id": "brief-20261227-544317bd",
+      "id": "brief-20261228-0ccfd25a",
       "priority": "watch",
       "icon": "👁",
-      "title": "瑪奇英雄傳反抗命運公測",
-      "detail": "VDF將於明年1月7日全球公測，總監訪談透露捨棄原作技術。",
-      "action": "準備參與全球公測",
-      "platform": "pc",
+      "title": "上古世紀編年史持續開發",
+      "detail": "針對線上人數減少與傳聞，官方承諾《上古世紀 編年史》將持續營運與開發。",
+      "action": "持續關注遊戲更新",
+      "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-27T06:11:00.433479+00:00"
+      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
     },
     {
-      "id": "brief-20261227-283238a5",
+      "id": "brief-20261228-2721a965",
       "priority": "info",
       "icon": "ℹ️",
-      "title": "白金Project GG暫停",
-      "detail": "白金工作室證實神谷英樹領軍的Project GG已處於開發休止狀態。",
-      "action": "持續關注開發動態",
+      "title": "EGS限免紀念碑谷3",
+      "detail": "Epic Games Store今日限時24小時免費送《紀念碑谷 3》。",
+      "action": "把握時間前往領取",
+      "platform": "mobile",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
+    },
+    {
+      "id": "brief-20261228-2eda8902",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "燕雲十六聲江南上線",
+      "detail": "開放世界RPG《燕雲十六聲》免費大型資料片江南上線，預告楊紫瓊加盟。",
+      "action": "立即登入體驗新內容",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-27T06:11:00.433479+00:00"
+      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
     }
   ]
 }
