@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-28T07:06:21.687260+00:00",
-  "fetchCount": 228,
+  "lastUpdated": "2026-12-29T07:30:31.371824+00:00",
+  "fetchCount": 229,
   "items": [
+    {
+      "id": "brief-20261229-226ffd8a",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "奧丁 Q：女武神的呼喚（新發現・高威脅）",
+      "detail": "知名IP延伸的MMORPG大作，跨多國同步預約具備龐大市場潛力。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-29T07:30:31.371824+00:00"
+    },
+    {
+      "id": "brief-20261229-e45bbf75",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "鋼彈激戰任務2停服",
+      "detail": "預計2027年春季結束線上服務，改推免費離線版。",
+      "action": "關注後續離線版本",
+      "platform": "console",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-29T07:29:42.651121+00:00"
+    },
+    {
+      "id": "brief-20261229-e1e04df4",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "Epic限免異形孤立",
+      "detail": "經典科幻生存恐怖遊戲異形孤立展開24小時限免。",
+      "action": "立即前往EGS領取",
+      "platform": "console",
+      "source": "4Gamers",
+      "fetchedAt": "2026-12-29T07:29:42.651121+00:00"
+    },
     {
       "id": "brief-20261228-23f7c3ba",
       "priority": "urgent",
@@ -157,70 +190,37 @@
       "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
     },
     {
-      "id": "brief-20261225-d7860a15",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "雨之城（新發現・高威脅）",
-      "detail": "米哈遊旗艦級新作且具備二次元抽卡潛力，屬於業界風向標。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
-    },
-    {
-      "id": "brief-20261225-77fd933f",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "仁王3推出DLC第二彈",
-      "detail": "黑暗戰國動作RPG仁王3推出DLC天草大亂，製作人分享製作理念。",
-      "action": "立即下載體驗",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-25T06:37:22.774346+00:00"
-    },
-    {
-      "id": "brief-20261228-4f526d0f",
+      "id": "brief-20261229-09372543",
       "priority": "watch",
       "icon": "👁",
-      "title": "Elin作者陷入AI焦慮",
-      "detail": "極好評RPG《Elin》開發者因AI快速進步衝擊，更新陷入停滯。",
-      "action": "關注獨立開發者動態",
+      "title": "Steam新品節延期",
+      "detail": "原定2月舉辦的Steam新品節取消，改至6月15日登場。",
+      "action": "調整開發或宣傳計劃",
       "platform": "console",
-      "source": "4Gamers",
-      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-29T07:29:42.651121+00:00"
     },
     {
-      "id": "brief-20261228-0ccfd25a",
+      "id": "brief-20261229-7f2bf91e",
       "priority": "watch",
       "icon": "👁",
-      "title": "上古世紀編年史持續開發",
-      "detail": "針對線上人數減少與傳聞，官方承諾《上古世紀 編年史》將持續營運與開發。",
-      "action": "持續關注遊戲更新",
-      "platform": "console",
+      "title": "怪物彈珠新年角色",
+      "detail": "新限定角色瑟汀將於2027年1月1日登場。",
+      "action": "準備好寶珠來抽角色",
+      "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
+      "fetchedAt": "2026-12-29T07:29:42.651121+00:00"
     },
     {
-      "id": "brief-20261228-2721a965",
+      "id": "brief-20261229-d65cdeaf",
       "priority": "info",
       "icon": "ℹ️",
-      "title": "EGS限免紀念碑谷3",
-      "detail": "Epic Games Store今日限時24小時免費送《紀念碑谷 3》。",
-      "action": "把握時間前往領取",
+      "title": "FGO奈須蘑菇秘辛",
+      "detail": "曾考慮二部終章讓FGO直接關服，但遭營運拒絕。",
+      "action": "了解訪談完整內容",
       "platform": "mobile",
       "source": "4Gamers",
-      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
-    },
-    {
-      "id": "brief-20261228-2eda8902",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "燕雲十六聲江南上線",
-      "detail": "開放世界RPG《燕雲十六聲》免費大型資料片江南上線，預告楊紫瓊加盟。",
-      "action": "立即登入體驗新內容",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
+      "fetchedAt": "2026-12-29T07:29:42.651121+00:00"
     }
   ]
 }
