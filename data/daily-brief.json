@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-29T07:30:31.371824+00:00",
-  "fetchCount": 229,
+  "lastUpdated": "2026-12-30T06:56:11.514057+00:00",
+  "fetchCount": 230,
   "items": [
+    {
+      "id": "brief-20261230-ce25b0ce",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "DK欠薪風波延燒韓國普查",
+      "detail": "韓文體部將針對電競產業全面普查，檢視薪資與合約。",
+      "action": "關注韓國電競政策發展",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-30T06:56:11.514057+00:00"
+    },
+    {
+      "id": "brief-20261230-97ace794",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "明日方舟終末地2.0",
+      "detail": "1月7日推出首週年2.0版本，帶來四張新地圖與新幹員。",
+      "action": "準備迎接一週年更新",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-30T06:56:11.514057+00:00"
+    },
+    {
+      "id": "brief-20261230-6a547ea5",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "倩女幽魂II蝶海雲涯",
+      "detail": "全新版本1月7日上線，主打海島旅行與新伺服器預約。",
+      "action": "參與新服預約活動",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-30T06:56:11.514057+00:00"
+    },
+    {
+      "id": "brief-20261230-cea02d0d",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "棕色塵埃2明迎新內容",
+      "detail": "12月31日推出角色遊戲卡帶Pulse Liberty與新活動。",
+      "action": "更新後登入體驗新內容",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-30T06:56:11.514057+00:00"
+    },
     {
       "id": "brief-20261229-226ffd8a",
       "priority": "urgent",
@@ -157,70 +201,26 @@
       "fetchedAt": "2026-12-26T06:21:21.039714+00:00"
     },
     {
-      "id": "brief-20261225-5ef4ab5c",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "瑪奇英雄傳：反抗命運（新發現・高威脅）",
-      "detail": "大廠Nexon強勢IP改編，主打高難度動作與打擊感，具備核心動作玩家號召力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
-    },
-    {
-      "id": "brief-20261225-35c5863a",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "RO 仙境傳說：放置冒險記（新發現・高威脅）",
-      "detail": "憑藉RO經典IP與放置玩法，在台港澳市場具備極高吸金與吸量能力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
-    },
-    {
-      "id": "brief-20261225-74e466c9",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "人偶之影（新發現・高威脅）",
-      "detail": "知名獨立團隊轉向動作RPG與高品質美術表現，具備良好口碑基礎。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "新聞報導",
-      "fetchedAt": "2026-12-25T06:37:37.797060+00:00"
-    },
-    {
-      "id": "brief-20261229-09372543",
+      "id": "brief-20261230-552e6683",
       "priority": "watch",
       "icon": "👁",
-      "title": "Steam新品節延期",
-      "detail": "原定2月舉辦的Steam新品節取消，改至6月15日登場。",
-      "action": "調整開發或宣傳計劃",
-      "platform": "console",
+      "title": "碧藍幻想聯動香格里拉",
+      "detail": "宣布將於2027年7月與香格里拉開拓異境展開合作活動。",
+      "action": "關注後續合作情報",
+      "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-29T07:29:42.651121+00:00"
+      "fetchedAt": "2026-12-30T06:56:11.514057+00:00"
     },
     {
-      "id": "brief-20261229-7f2bf91e",
+      "id": "brief-20261230-cd58c29b",
       "priority": "watch",
       "icon": "👁",
-      "title": "怪物彈珠新年角色",
-      "detail": "新限定角色瑟汀將於2027年1月1日登場。",
-      "action": "準備好寶珠來抽角色",
+      "title": "經典寵物森林回歸",
+      "detail": "睽違11年保留經濟系統，經典網頁遊戲重返玩家眼前。",
+      "action": "登入體驗經典網頁遊戲",
       "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-29T07:29:42.651121+00:00"
-    },
-    {
-      "id": "brief-20261229-d65cdeaf",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "FGO奈須蘑菇秘辛",
-      "detail": "曾考慮二部終章讓FGO直接關服，但遭營運拒絕。",
-      "action": "了解訪談完整內容",
-      "platform": "mobile",
-      "source": "4Gamers",
-      "fetchedAt": "2026-12-29T07:29:42.651121+00:00"
+      "fetchedAt": "2026-12-30T06:56:11.514057+00:00"
     }
   ]
 }
