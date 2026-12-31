@@ -1,7 +1,40 @@
 {
-  "lastUpdated": "2026-12-30T06:56:11.514057+00:00",
-  "fetchCount": 230,
+  "lastUpdated": "2026-12-31T06:58:43.242568+00:00",
+  "fetchCount": 231,
   "items": [
+    {
+      "id": "brief-20261231-10adeafe",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "Aniplex Gaming Hub（新發現・高威脅）",
+      "detail": "背靠Aniplex強大二次元IP陣容，海外布局動作頻頻，具備高度威脅性。",
+      "action": "加入追蹤並評估上線時程",
+      "platform": "mobile",
+      "source": "新聞報導",
+      "fetchedAt": "2026-12-31T06:58:43.242568+00:00"
+    },
+    {
+      "id": "brief-20261231-a33cd7aa",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "鋼彈激戰任務2收攤",
+      "detail": "預計2027年春季結束線上服務並推出免費離線版",
+      "action": "把握線上遊玩時間",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-31T06:58:25.028698+00:00"
+    },
+    {
+      "id": "brief-20261231-51279fe1",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "絕區零3.5版將上線",
+      "detail": "3.5版本在我們的時代裡將於1月13日正式上線",
+      "action": "準備迎接新版本",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-31T06:58:25.028698+00:00"
+    },
     {
       "id": "brief-20261230-ce25b0ce",
       "priority": "urgent",
@@ -157,70 +190,37 @@
       "fetchedAt": "2026-12-26T06:21:35.059672+00:00"
     },
     {
-      "id": "brief-20261226-40ae3e08",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "星海彼岸（新發現・高威脅）",
-      "detail": "大廠背景的太空題材開放世界，競品壓力不容小覷。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "模型知識推論",
-      "fetchedAt": "2026-12-26T06:21:35.059672+00:00"
-    },
-    {
-      "id": "brief-20261226-d7ebb2e9",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "瑪奇英雄傳全球公測",
-      "detail": "動作RPG反抗命運1月7日公測，總監分享開發理念。",
-      "action": "預備參與公測",
-      "platform": "pc",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-26T06:21:21.039714+00:00"
-    },
-    {
-      "id": "brief-20261226-af56a086",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "龍族拼圖火影聯動",
-      "detail": "益智RPG龍族拼圖與火影忍者展開首次聯動合作。",
-      "action": "上線參與聯動活動",
+      "id": "brief-20261231-3af59377",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "藍色星原參展電玩展",
+      "detail": "確認參展2027台北國際電玩展並打造鏡花洲主題展區",
+      "action": "留意參展活動資訊",
       "platform": "mobile",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-26T06:21:21.039714+00:00"
+      "fetchedAt": "2026-12-31T06:58:25.028698+00:00"
     },
     {
-      "id": "brief-20261226-e0f083db",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "EGS限免死亡循環",
-      "detail": "Epic Games Store推出DEATHLOOP 24小時限免。",
-      "action": "立即前往領取遊戲",
-      "platform": "pc",
+      "id": "brief-20261231-143c3068",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "Switch 2榜首出爐",
+      "detail": "台日Nintendo Switch 2下載榜皆由Pokemon Pokopia奪冠",
+      "action": "關注排行榜動態",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2026-12-31T06:58:25.028698+00:00"
+    },
+    {
+      "id": "brief-20261231-8c9355a0",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "超級變色龍銷量破紀錄",
+      "detail": "年度累計銷售量突破2,200萬套並預告開發對戰新作",
+      "action": "持續關注新作消息",
+      "platform": "console",
       "source": "4Gamers",
-      "fetchedAt": "2026-12-26T06:21:21.039714+00:00"
-    },
-    {
-      "id": "brief-20261230-552e6683",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "碧藍幻想聯動香格里拉",
-      "detail": "宣布將於2027年7月與香格里拉開拓異境展開合作活動。",
-      "action": "關注後續合作情報",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-30T06:56:11.514057+00:00"
-    },
-    {
-      "id": "brief-20261230-cd58c29b",
-      "priority": "watch",
-      "icon": "👁",
-      "title": "經典寵物森林回歸",
-      "detail": "睽違11年保留經濟系統，經典網頁遊戲重返玩家眼前。",
-      "action": "登入體驗經典網頁遊戲",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-30T06:56:11.514057+00:00"
+      "fetchedAt": "2026-12-31T06:58:25.028698+00:00"
     }
   ]
 }
