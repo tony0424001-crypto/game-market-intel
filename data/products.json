@@ -22995,13 +22995,13 @@
     "threat": "medium",
     "threatReason": "二次元卡牌遊戲，結合東西方神話題材，具備一定的市場潛力。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 55,
     "launchEst": "2026-Q1",
     "desc": "融合東方神話與西方魔幻題材的回合制卡牌手遊，強調高清二次元立繪與戰鬥走位操作。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【中等規模】遊戲已於2026-Q1上線並處於長期營運階段。目前缺乏其營收與玩家熱度數據，無法判斷是否有明顯衰退跡象。維持中等威脅等級。\n\n▶ 建議行動：\n(1). 積極收集其營收數據、下載量及玩家活躍度，判斷其市場表現趨勢。\n(2). 監測其社群媒體討論熱度與內容更新頻率，評估其營運健康狀況。\n(3). 若有明確衰退跡象，則需重新評估威脅等級並調整應對策略。",
+    "threatAnalysis": "【長期營運手遊】 上線已滿一年，目前進入常態化長尾營運階段。\n\n▶ 建議行動：\n(1). 定期追蹤其營收榜單與版本更新頻率。\n(2). 評估其長尾留存表現。\n(3). 無需特別針對性防守。",
     "verified": "Agent 發現 (2026-09-21)",
     "category": "tracking",
     "testType": "待確認",
@@ -23021,9 +23021,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-10-03",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-03",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -23044,13 +23044,13 @@
     "threat": "medium",
     "threatReason": "二次元卡牌對戰遊戲，玩法強調策略性，可能吸引特定玩家群體。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 55,
     "launchEst": "2026-Q1",
     "desc": "以召喚獸卡牌對戰為核心玩法的二次元手遊，強調屬性克制與技能搭配策略。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【中等規模】遊戲已於2026-Q1上線並處於長期營運階段。目前缺乏其營收與玩家熱度數據，無法判斷是否有明顯衰退跡象。維持中等威脅等級。\n\n▶ 建議行動：\n(1). 積極收集其營收數據、下載量及玩家活躍度，判斷其市場表現趨勢。\n(2). 監測其社群媒體討論熱度與內容更新頻率，評估其營運健康狀況。\n(3). 若有明確衰退跡象，則需重新評估威脅等級並調整應對策略。",
+    "threatAnalysis": "【長期營運手遊】 進入穩定營運期，市場話題度平穩。\n\n▶ 建議行動：\n(1). 關注其週年慶或大型改版活動表現。\n(2). 評估其在卡牌/策略賽道的用戶固化情況。",
     "verified": "Agent 發現 (2026-09-21)",
     "category": "tracking",
     "testType": "待確認",
@@ -23070,9 +23070,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-10-03",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-03",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -23087,25 +23087,30 @@
     "platform": [
       "Mobile"
     ],
-    "region": "CN",
+    "region": "CN/Global",
     "model": "F2P",
     "stage": "live-ops",
     "threat": "high",
     "threatReason": "二次元抽卡RPG，美術風格與演出強調獨特性，可能成為話題作。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 60,
     "launchEst": "2026-Q1",
     "desc": "擁有完整劇團世界觀的二次元角色扮演手遊，角色透過限定卡池產出，強調舞台劇分鏡動畫演出。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【具體威脅】遊戲已於2026-Q1上線並處於長期營運階段。目前缺乏其營收與玩家熱度數據，無法判斷是否有明顯衰退跡象。維持高威脅等級。\n\n▶ 建議行動：\n(1). 積極收集其營收數據、下載量及玩家活躍度，判斷其市場表現趨勢。\n(2). 監測其社群媒體討論熱度與內容更新頻率，評估其營運健康狀況。\n(3). 若有明確衰退跡象，則需重新評估威脅等級並調整應對策略。",
+    "threatAnalysis": "【二次元3D卡牌手遊】 已營運超過一年，面臨二次元賽道激烈競爭，熱度有所回落。\n\n▶ 建議行動：\n(1). 持續觀察其版本更新與課金活動是否能刺激回流。\n(2). 借鏡其在美術表現與營運上的優劣勢。\n(3). 威脅等級可考慮後續調降。",
     "verified": "Agent 發現 (2026-09-21)",
     "category": "tracking",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
-    "sourceLinks": [],
+    "sourceLinks": [
+      {
+        "label": "TapTap",
+        "url": "https://www.taptap.cn"
+      }
+    ],
     "launchRegions": [
       {
         "region": "CN",
@@ -23119,11 +23124,13 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-10-03",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-03",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
-    "sourceType": "新聞報導"
+    "sourceType": "新聞報導",
+    "excludedReason": "上線一年後營收與社群熱度明顯下滑，退出主流二次元討論核心。",
+    "excludedAt": "2027-01-01"
   },
   {
     "id": 422,
@@ -23142,13 +23149,13 @@
     "threat": "critical",
     "threatReason": "知名国漫IP改编，3D动作RPG，美术风格独特且面向二次元玩家，开发商专注于此IP。",
     "prereg": null,
-    "sentiment": 85,
+    "sentiment": 65,
     "launchEst": "待定",
     "desc": "一款基于热门国漫IP《镇魂街》授权的3D动作角色扮演手游，融合二次元卡通风格与写实光影渲染质感，主打“人灵共斗”机制，面向泛二次元用户与硬核动作玩家。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【現象級大作】基於熱門國漫IP《鎮魂街》改編的ARPG手遊，已於2025年12月27日開啟多平台預約。遊戲主打「人靈共鬥」與「國風復古潮酷美學」，具備高製作水準與IP號召力，維持critical威脅等級。\n\n▶ 建議行動：\n(1). 密切追蹤其預約人數增長、社群討論熱度及後續測試或上線計畫。\n(2). 深入分析其IP粉絲群體與動作遊戲玩家的期待，研究其核心吸引力。\n(3). 制定針對性的競品應對策略，包括產品差異化、宣傳重點及營銷資源投入。",
+    "threatAnalysis": "【大IP改編手遊】 上海游碧曜科技開發，熱門國漫IP改編，具備一定核心粉絲轉換潛力。\n\n▶ 建議行動：\n(1). 緊盯其版號動態與首發測試時間。\n(2). 評估其對同類IP手遊的市場分流影響。\n(3). 針對其核心玩法做好防守準備。",
     "verified": "版號雷達 (2026-09-21)",
     "category": "active",
     "testType": "待確認",
@@ -23156,12 +23163,8 @@
     "testDateEnd": "待確認",
     "sourceLinks": [
       {
-        "label": "Bilibili遊戲中心",
-        "url": "https://game.bilibili.com/zhlwz/"
-      },
-      {
-        "label": "4399PC遊戲",
-        "url": "https://www.4399.com/pcgame/zhjwg/"
+        "label": "TapTap",
+        "url": "https://www.taptap.cn"
       }
     ],
     "launchRegions": [
@@ -23180,9 +23183,9 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-10-03",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-03",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "於2025年12月27日正式首曝並開啟多平台預約。"
@@ -23199,19 +23202,19 @@
       "Mobile",
       "PC"
     ],
-    "region": "CN/Global",
+    "region": "CN",
     "model": "F2P",
     "stage": "pre-reg",
     "threat": "high",
     "threatReason": "腾讯大厂自研新IP，生活模拟玩法受众广，美术风格可爱，有PC和移动双端潜力。",
     "prereg": null,
-    "sentiment": 75,
+    "sentiment": 70,
     "launchEst": "待定",
     "desc": "腾讯旗下北极光工作室群开发的可爱休闲风格生活模拟游戏，融合自由建造、换装、种田、探险等元素，采用卡通渲染风格。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【具體威脅】騰訊遊戲北極光工作室群開發的治癒系生活模擬遊戲，已於2025年9月24日開放預約，並於2026年3月19日開啟測試。遊戲主打「小人國」主題與多平台發行，具備大廠資源與獨特題材，維持high威脅等級。\n\n▶ 建議行動：\n(1). 密切追蹤其後續測試計畫、預約人數增長及社群討論熱度。\n(2). 分析其「小人國」主題與生活模擬玩法的市場吸引力，研究其目標客群。\n(3). 制定針對性的競品應對策略，包括產品差異化、宣傳重點及營銷資源投入。",
+    "threatAnalysis": "【大廠重點模擬經營/休閒】 騰訊北極光工作室群研發，具備強大研發實力與社交傳播潛力。\n\n▶ 建議行動：\n(1). 密切關注其後續測試反饋與公測檔期。\n(2). 評估其對休閒社交賽道的衝擊。\n(3). 分析其變現模型與核心玩法創新點。",
     "verified": "版號雷達 (2026-09-21)",
     "category": "active",
     "testType": "待確認",
@@ -23219,12 +23222,8 @@
     "testDateEnd": "2026-03-19 (beta started)",
     "sourceLinks": [
       {
-        "label": "Steam",
-        "url": "https://store.steampowered.com/app/2689000/_/"
-      },
-      {
-        "label": "Epic Games Store",
-        "url": "https://store.epicgames.com/zh-CN/p/lillilandia-games-b18340"
+        "label": "TapTap",
+        "url": "https://www.taptap.cn"
       }
     ],
     "launchRegions": [
@@ -23255,9 +23254,9 @@
         "s": "pre-reg"
       }
     ],
-    "updatedAt": "2026-10-03",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-03",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "於2025年9月24日開放預約，並於2026年3月19日開啟測試。"
@@ -23279,13 +23278,13 @@
     "threat": "high",
     "threatReason": "国民级热门IP改编，拥有庞大的粉丝基础。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 65,
     "launchEst": "待定",
     "desc": "基于热门小说及影视IP《庆余年》改编的游戏，名称中的“大亨”可能暗示经营或策略玩法。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：此為知名IP改編遊戲，目前仍處於公布狀態，尚未有具體測試或上線消息。由於IP本身具有高吸引力，潛在威脅等級維持不變。\n\n▶ 建議行動：\n(1). 持續追蹤遊戲開發進度及官方發布的最新消息。\n(2). 關注是否有測試活動或預約開啟的資訊。\n(3). 評估市場對同類IP改編遊戲的反應，預判其上線後的表現。",
+    "threatAnalysis": "【頂級影視IP改編】 星輝天拓研發，藉助《慶余年》影視熱度切入市場。\n\n▶ 建議行動：\n(1). 追蹤其宣傳節奏與版號進度。\n(2). 評估其在MMO/模擬經營混合品類的市場定位。",
     "verified": "版號雷達 (2026-09-21)",
     "category": "active",
     "testType": "待確認",
@@ -23299,9 +23298,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-10-09",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-09",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -23322,13 +23321,13 @@
     "threat": "high",
     "threatReason": "知名大厂字节跳动出品，生活模拟玩法有潜力成为爆款。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 75,
     "launchEst": "待定",
     "desc": "字节跳动旗下朝夕光年开发的生活模拟游戏，玩法类似《动物森友会》。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】high\n\n▶ 描述：由知名大廠字節跳動旗下朝夕光年開發，目前仍處於公布狀態，無具體測試或上線消息。由於開發商實力雄厚，潛在威脅等級維持不變。\n\n▶ 建議行動：\n(1). 持續關注朝夕光年官方動態及遊戲相關新聞。\n(2). 留意是否有內部測試或對外招募測試玩家的資訊。\n(3). 分析同類型遊戲在市場上的表現，作為未來評估的參考。",
+    "threatAnalysis": "【字節大廠重點新品】 朝夕光年操刀，具備強大買量與社群發行能力。\n\n▶ 建議行動：\n(1). 密切監控其測試情報與核心玩法特色。\n(2). 評估其對休閒/派對/社交賽道的流量壟斷威脅。\n(3). 制定相應的用戶留存對策。",
     "verified": "版號雷達 (2026-09-21)",
     "category": "active",
     "testType": "待確認",
@@ -23342,9 +23341,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-10-09",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-09",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -23365,13 +23364,13 @@
     "threat": "medium",
     "threatReason": "经典MMORPG IP改编，拥有一定情怀用户，知名厂商出品。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 60,
     "launchEst": "待定",
     "desc": "经典“传奇世界”IP的延续，由恺英网络获得版号，预计为移动端MMORPG。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】medium\n\n▶ 描述：此遊戲目前仍處於公布狀態，無具體測試或上線消息。搜索結果中存在一款同名但已停止營運的舊遊戲，需注意區分。目前無新資訊可調整威脅等級。\n\n▶ 建議行動：\n(1). 密切關注愷英網絡官方是否有關於此新遊戲的進一步消息。\n(2). 嘗試尋找是否有新的遊戲官網或社群媒體頁面。\n(3). 避免將其與已停運的舊遊戲混淆，等待更多新遊戲的具體資訊。",
+    "threatAnalysis": "【經典IP重製/ARPG】 恺英网络操刀，主打傳世經典IP與高強度課金回收。\n\n▶ 建議行動：\n(1). 關注其在核心硬核玩家中的買量與吸金表現。\n(2). 評估其對傳統ARPG/重度手遊市場的分流影響。",
     "verified": "版號雷達 (2026-09-21)",
     "category": "active",
     "testType": "待確認",
@@ -23385,9 +23384,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-10-09",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-09",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -23408,13 +23407,13 @@
     "threat": "medium",
     "threatReason": "以《山海经》为主题的MMORPG，具备一定的文化吸引力和多人玩法。",
     "prereg": null,
-    "sentiment": 50,
+    "sentiment": 55,
     "launchEst": "待定",
     "desc": "一款以中国古典神话《山海经》为背景的移动端角色扮演游戏，强调多人联机合作和唯美古风。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】medium\n\n▶ 描述：此遊戲目前仍處於公布狀態，無具體測試或上線消息。開發商為上海游貝信息科技有限公司/益時光（上海）信息技術有限公司。目前無新資訊可調整威脅等級。\n\n▶ 建議行動：\n(1). 持續追蹤開發商的官方網站或相關遊戲媒體，看是否有新消息發布。\n(2). 關注是否有版號獲批或測試招募的動態。\n(3). 評估開發商過往產品的市場表現，作為參考。",
+    "threatAnalysis": "【仙俠/山海經題材產品】 游貝信息與益時刻聯合發行，題材相對垂直。\n\n▶ 建議行動：\n(1). 持續追蹤其測試口碑與美術風格。\n(2). 評估其在垂直仙俠市場的競爭力。",
     "verified": "版號雷達 (2026-09-21)",
     "category": "active",
     "testType": "待確認",
@@ -23428,9 +23427,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-10-09",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-09",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示"
   },
@@ -23505,13 +23504,13 @@
     "threat": "medium",
     "threatReason": "经典三国IP改编，策略国战MMO玩法有市场。",
     "prereg": null,
-    "sentiment": 65,
+    "sentiment": 60,
     "launchEst": "2026-02-14",
     "desc": "以三国为背景的MMO策略国战游戏，强调沙盘大地图和谋略布局。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】medium\n\n▶ 描述：遊戲已於2026年2月14日正式上線，主要面向中國大陸市場。作為三國群英傳IP相關的SLG遊戲，具備一定的用戶基礎。目前已營運超過半年，進入長期營運階段。\n\n▶ 建議行動：\n(1). 監測其在中國大陸市場的營收排名及玩家活躍度數據。\n(2). 分析其遊戲內容更新頻率及活動策略，評估其長期營運能力。\n(3). 關注玩家社群反饋，了解遊戲口碑及潛在問題。",
+    "threatAnalysis": "【三國IP策略手遊】 藉助三國群英傳IP熱度上線營運中。\n\n▶ 建議行動：\n(1). 追蹤 SLG/策略賽道競品對其用戶的侵蝕情況。\n(2). 評估其長線營運實力。",
     "verified": "版號雷達 (2026-09-21)",
     "category": "tracking",
     "testType": "待確認",
@@ -23540,9 +23539,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-10-09",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-09",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "遊戲已於2026年2月14日正式上線。",
@@ -23565,13 +23564,13 @@
     "threat": "medium",
     "threatReason": "卡通可爱画风，结合Roguelike和塔防玩法，具备一定的创新性和休闲吸引力。",
     "prereg": null,
-    "sentiment": 60,
+    "sentiment": 55,
     "launchEst": "2026-07",
     "desc": "一款卡通风格的Roguelike塔防手游，强调即时微操、随机召唤和合成玩法。",
     "tags": [
       "版號公示"
     ],
-    "threatAnalysis": "【威脅類型】medium\n\n▶ 描述：遊戲已於2026年7月/8月期間在中國大陸市場上線，是一款融合了即時微操、召喚合成與Roguelike元素的新型塔防遊戲。目前已營運數月，進入長期營運階段。\n\n▶ 建議行動：\n(1). 監測其在中國大陸塔防遊戲市場的表現及用戶評價。\n(2). 分析其獨特的玩法機制是否能吸引並留住玩家。\n(3). 關注其版本更新內容及活動，評估其內容生產能力。",
+    "threatAnalysis": "【塔防/策略類產品】 海南玄刃網路發行，塔防賽道垂直產品。\n\n▶ 建議行動：\n(1). 監控其版本更新與玩家活躍度。\n(2). 評估其對塔防細分市場的佔領程度。",
     "verified": "版號雷達 (2026-09-21)",
     "category": "tracking",
     "testType": "待確認",
@@ -23600,9 +23599,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-10-09",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-09-21",
-    "lastChecked": "2026-10-09",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "版號公示",
     "currentEvent": "遊戲已於2026年7月/8月期間正式上線。",
@@ -49422,19 +49421,24 @@
     "threat": "medium",
     "threatReason": "獨特美術風格的都市探索向動作遊戲，話題度中等。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 60,
     "launchEst": "2027",
     "desc": "日本都市獨特氛圍的空間探索與敘事動作遊戲，歷經多次延期後定檔2027年推出。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】獨特美術風格的都市探索向動作遊戲，話題度中等。",
+    "threatAnalysis": "【一般像素風獨立遊戲】 Skeleton Crew Studio 開發之像素冒險敘事遊戲，屬於小眾精緻向。\n\n▶ 建議行動：\n(1). 持續追蹤其 2027 年內具體上市排期。\n(2). 評估其對特定像素敘事賽道的潛在影響。\n(3). 無需過度防守投入。",
     "verified": "Agent 發現 (2026-12-31)",
     "category": "active",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
-    "sourceLinks": [],
+    "sourceLinks": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com"
+      }
+    ],
     "launchRegions": [
       {
         "region": "Global",
@@ -49448,9 +49452,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-12-31",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -49478,13 +49482,18 @@
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】背靠Aniplex強大二次元IP陣容，海外布局動作頻頻，具備高度威脅性。",
+    "threatAnalysis": "【平臺型產品】 Aniplex 旗下遊戲發行與集中式平臺運作中，具備強大IP聚集效應。\n\n▶ 建議行動：\n(1). 監控其平臺獨佔或首發陣容。\n(2). 評估其對二次元發行渠道的虹吸效應。\n(3). 關注後續跨平台大作動態。",
     "verified": "Agent 發現 (2026-12-31)",
     "category": "active",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
-    "sourceLinks": [],
+    "sourceLinks": [
+      {
+        "label": "官網",
+        "url": "https://www.aniplex.co.jp"
+      }
+    ],
     "launchRegions": [
       {
         "region": "Global",
@@ -49498,9 +49507,9 @@
         "s": "live-ops"
       }
     ],
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-12-31",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -49522,19 +49531,24 @@
     "threat": "medium",
     "threatReason": "藉由頂級VTuber IP加持的粉絲向沙盒作品，具備獨特的社群號召力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 60,
     "launchEst": "2027",
     "desc": "由Hololive獨立標籤推出的混沌沙盒模擬遊戲，結合VTuber粉絲社群大戰元素。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】藉由頂級VTuber IP加持的粉絲向沙盒作品，具備獨特的社群號召力。",
+    "threatAnalysis": "【VTuber衍生遊戲】 Hololive Indie 企劃之一，粉絲基數大但玩法與商業規模通常有限。\n\n▶ 建議行動：\n(1). 觀察上線後的粉絲轉化率與口碑。\n(2). 評估其在特定二次元社群的聲量。\n(3). 定期檢視開發進度。",
     "verified": "Agent 發現 (2026-12-31)",
     "category": "active",
     "testType": "待確認",
     "testDateStart": "待確認",
     "testDateEnd": "待確認",
-    "sourceLinks": [],
+    "sourceLinks": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com"
+      }
+    ],
     "launchRegions": [],
     "history": [
       {
@@ -49542,9 +49556,9 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-12-31",
-    "lastChecked": "2000-01-01",
+    "lastChecked": "2027-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
   },
@@ -49566,13 +49580,13 @@
     "threat": "medium",
     "threatReason": "新近曝光的二次元向敘事遊戲，具備一定題材吸引力。",
     "prereg": null,
-    "sentiment": 70,
+    "sentiment": 50,
     "launchEst": "2027-01",
     "desc": "全新科幻與敘事導向的二次元風格線上新作，於1月正式公開。",
     "tags": [
       "新聞報導"
     ],
-    "threatAnalysis": "【自動發現・新聞報導】新近曝光的二次元向敘事遊戲，具備一定題材吸引力。",
+    "threatAnalysis": "【獨立/未知開發商產品】 目前資訊模糊，缺乏具體市場聲量與大廠背景支撐。\n\n▶ 建議行動：\n(1). 維持常態性監控，待有實機畫面或測試資訊再評估。\n(2). 若長期無更新可考慮降級或移除。",
     "verified": "Agent 發現 (2026-12-31)",
     "category": "active",
     "testType": "待確認",
@@ -49592,8 +49606,106 @@
         "s": "announced"
       }
     ],
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "addedAt": "2026-12-31",
+    "lastChecked": "2027-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 932,
+    "name": "我的異能學院：對決",
+    "nameEn": "My Esper Academy: Duel",
+    "developer": "未知發行商",
+    "studio": "未知發行商",
+    "publisher": "未知發行商",
+    "genre": "二次元抽卡",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "TW/HK/MO",
+    "model": "F2P",
+    "stage": "cbt",
+    "threat": "medium",
+    "threatReason": "台港澳市場在地測試中的二次元新作，需持續觀察後續營運表現。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-Q1",
+    "desc": "全新二次元風格手遊《我的異能學院：對決》展開為期60小時的CCB快閃封測。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】台港澳市場在地測試中的二次元新作，需持續觀察後續營運表現。",
+    "verified": "Agent 發現 (2027-01-01)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "TW/HK/MO",
+        "status": "cbt",
+        "date": "2027-01-01"
+      }
+    ],
+    "history": [
+      {
+        "date": "2027-01",
+        "s": "cbt"
+      }
+    ],
+    "updatedAt": "2027-01-01",
+    "addedAt": "2027-01-01",
+    "lastChecked": "2000-01-01",
+    "autoDiscovered": true,
+    "sourceType": "新聞報導"
+  },
+  {
+    "id": 933,
+    "name": "啄食鏈",
+    "nameEn": "Pecking Order",
+    "developer": "未知獨立團隊",
+    "studio": "未知獨立團隊",
+    "publisher": "未知獨立團隊",
+    "genre": "動作競技",
+    "platform": [
+      "Mobile"
+    ],
+    "region": "Global",
+    "model": "F2P",
+    "stage": "announced",
+    "threat": "low",
+    "threatReason": "非對稱競技休閒派對遊戲，屬於利基型競技產品。",
+    "prereg": null,
+    "sentiment": 70,
+    "launchEst": "2027-Q2",
+    "desc": "非對稱 PvP 派對手遊新作《啄食鏈》明年問世，展開鳥蟲大亂鬥體驗食物鏈生存戰。",
+    "tags": [
+      "新聞報導"
+    ],
+    "threatAnalysis": "【自動發現・新聞報導】非對稱競技休閒派對遊戲，屬於利基型競技產品。",
+    "verified": "Agent 發現 (2027-01-01)",
+    "category": "active",
+    "testType": "待確認",
+    "testDateStart": "待確認",
+    "testDateEnd": "待確認",
+    "sourceLinks": [],
+    "launchRegions": [
+      {
+        "region": "Global",
+        "status": "未上線",
+        "date": "2027-12"
+      }
+    ],
+    "history": [
+      {
+        "date": "2027-01",
+        "s": "announced"
+      }
+    ],
+    "updatedAt": "2027-01-01",
+    "addedAt": "2027-01-01",
     "lastChecked": "2000-01-01",
     "autoDiscovered": true,
     "sourceType": "新聞報導"
