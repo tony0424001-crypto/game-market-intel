@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2027-01-01T07:22:59.798498+00:00",
-  "fetchCount": 232,
+  "lastUpdated": "2027-01-02T06:52:56.219252+00:00",
+  "fetchCount": 233,
   "items": [
+    {
+      "id": "brief-20270102-55638b08",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "緋染天空迎春活動",
+      "detail": "舉辦2027迎春特別活動登入送3000石英",
+      "action": "上線領取獎勵",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2027-01-02T06:52:56.219252+00:00"
+    },
+    {
+      "id": "brief-20270102-96961f94",
+      "priority": "urgent",
+      "icon": "🚨",
+      "title": "三國謀定天下聯動",
+      "detail": "攜手錢都日式涮涮鍋推出限定聯名鍋物與活動",
+      "action": "參與元旦活動",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2027-01-02T06:52:56.219252+00:00"
+    },
     {
       "id": "brief-20270101-a41cc7a3",
       "priority": "urgent",
@@ -157,70 +179,48 @@
       "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
     },
     {
-      "id": "brief-20261228-72e8ff9b",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "妮姬PC版啟動器網域異常",
-      "detail": "妮姬PC版啟動器部分網域不在管理範圍內，官方已展開資安檢查。",
-      "action": "留意官方公告與資安",
-      "platform": "mobile",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-28T07:06:21.687260+00:00"
-    },
-    {
-      "id": "brief-20261227-66375f01",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "失落之魂手遊版（新發現・高威脅）",
-      "detail": "頂級次世代動作演出水準，對動作遊戲硬核玩家市場有高度吸引力。",
-      "action": "加入追蹤並評估上線時程",
-      "platform": "mobile",
-      "source": "模型知識推論",
-      "fetchedAt": "2026-12-27T06:11:09.730856+00:00"
-    },
-    {
-      "id": "brief-20261227-e15a3fc7",
-      "priority": "urgent",
-      "icon": "🚨",
-      "title": "妮姬PC啟動器網域異常",
-      "detail": "妮姬PC啟動器部分網域異常，官方已展開資安檢查並採取防範措施。",
-      "action": "留意官方後續公告",
-      "platform": "pc",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2026-12-27T06:11:00.433479+00:00"
-    },
-    {
-      "id": "brief-20270101-5eb0b708",
+      "id": "brief-20270102-1b3b2336",
       "priority": "watch",
       "icon": "👁",
-      "title": "FF14玩家取名挨罰敗訴",
-      "detail": "角色命名帶性暗示遭停權3天求償48萬敗訴",
+      "title": "Switch 13款期待遊戲",
+      "detail": "電玩瘋特輯公開2027年Switch期待遊戲陣容",
+      "action": "關注發售日期",
+      "platform": "console",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2027-01-02T06:52:56.219252+00:00"
+    },
+    {
+      "id": "brief-20270102-c2f62d5c",
+      "priority": "watch",
+      "icon": "👁",
+      "title": "絕區零3.5版本上線",
+      "detail": "全新版本「在我們的時代裡」將於1/13推出",
+      "action": "準備迎接更新",
+      "platform": "mobile",
+      "source": "巴哈姆特GNN",
+      "fetchedAt": "2027-01-02T06:52:56.219252+00:00"
+    },
+    {
+      "id": "brief-20270102-0be9112c",
+      "priority": "info",
+      "icon": "ℹ️",
+      "title": "FF XIV命名遭停權",
+      "detail": "玩家因角色名稱遭停權求償48萬元敗訴",
       "action": "注意命名規範",
       "platform": "console",
       "source": "巴哈姆特GNN",
-      "fetchedAt": "2027-01-01T07:22:59.798498+00:00"
+      "fetchedAt": "2027-01-02T06:52:56.219252+00:00"
     },
     {
-      "id": "brief-20270101-fa212153",
+      "id": "brief-20270102-c97e0b7e",
       "priority": "info",
       "icon": "ℹ️",
-      "title": "總統萬歲7豪華版將發售",
-      "detail": "PS5中文實體盒裝版預定1月28日正式推出",
-      "action": "預購遊戲實體",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2027-01-01T07:22:59.798498+00:00"
-    },
-    {
-      "id": "brief-20270101-ba6e86cb",
-      "priority": "info",
-      "icon": "ℹ️",
-      "title": "GTA6遭演員指控侵權",
-      "detail": "美國百老匯演員指控未經授權使用肖像提訴訟",
-      "action": "關注後續發展",
-      "platform": "console",
-      "source": "巴哈姆特GNN",
-      "fetchedAt": "2027-01-01T07:22:59.798498+00:00"
+      "title": "無職轉生第三季",
+      "detail": "動畫第三季第二季度確定將於今年7月開播",
+      "action": "關注播出時間",
+      "platform": "mobile",
+      "source": "4Gamers",
+      "fetchedAt": "2027-01-02T06:52:56.219252+00:00"
     }
   ]
 }
